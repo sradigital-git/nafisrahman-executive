@@ -90,13 +90,25 @@
 
         <!-- Navigation Links -->
         <nav aria-label="Admin sections" class="flex flex-col gap-1">
-          <button type="button" data-tab="overview" class="nav-tab-btn flex items-center gap-3 w-full rounded-lg px-3 py-2.5 text-left font-label text-label-lg bg-primary text-on-primary transition-colors duration-state-change">
-            <span class="material-symbols-outlined text-xl">dashboard</span>
-            <span>Overview &amp; Themes</span>
+          <button type="button" data-tab="home" class="nav-tab-btn flex items-center gap-3 w-full rounded-lg px-3 py-2.5 text-left font-label text-label-lg bg-primary text-on-primary transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-xl">home</span>
+            <span>Home</span>
           </button>
-          <button type="button" data-tab="profile" class="nav-tab-btn flex items-center gap-3 w-full rounded-lg px-3 py-2.5 text-left font-label text-label-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors duration-state-change">
-            <span class="material-symbols-outlined text-xl">person</span>
-            <span>Profile &amp; Bio</span>
+          <button type="button" data-tab="education" class="nav-tab-btn flex items-center gap-3 w-full rounded-lg px-3 py-2.5 text-left font-label text-label-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-xl">school</span>
+            <span>Education</span>
+          </button>
+          <button type="button" data-tab="skills" class="nav-tab-btn flex items-center gap-3 w-full rounded-lg px-3 py-2.5 text-left font-label text-label-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-xl">code</span>
+            <span>Skills</span>
+          </button>
+          <button type="button" data-tab="experience" class="nav-tab-btn flex items-center gap-3 w-full rounded-lg px-3 py-2.5 text-left font-label text-label-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-xl">work</span>
+            <span>Experience</span>
+          </button>
+          <button type="button" data-tab="achievements" class="nav-tab-btn flex items-center gap-3 w-full rounded-lg px-3 py-2.5 text-left font-label text-label-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-xl">emoji_events</span>
+            <span>Achievements</span>
           </button>
           <button type="button" data-tab="projects" class="nav-tab-btn flex items-center gap-3 w-full rounded-lg px-3 py-2.5 text-left font-label text-label-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors duration-state-change">
             <span class="material-symbols-outlined text-xl">folder_open</span>
@@ -104,17 +116,18 @@
           </button>
           <button type="button" data-tab="seminars" class="nav-tab-btn flex items-center gap-3 w-full rounded-lg px-3 py-2.5 text-left font-label text-label-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors duration-state-change">
             <span class="material-symbols-outlined text-xl">event</span>
-            <span>Seminars &amp; Events</span>
+            <span>Seminars</span>
           </button>
-          <button type="button" data-tab="education" class="nav-tab-btn flex items-center gap-3 w-full rounded-lg px-3 py-2.5 text-left font-label text-label-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors duration-state-change">
-            <span class="material-symbols-outlined text-xl">school</span>
-            <span>Education &amp; Skills</span>
+          <button type="button" data-tab="contact" class="nav-tab-btn flex items-center gap-3 w-full rounded-lg px-3 py-2.5 text-left font-label text-label-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-xl">mail</span>
+            <span>Contact</span>
           </button>
-          <button type="button" data-tab="achievements" class="nav-tab-btn flex items-center gap-3 w-full rounded-lg px-3 py-2.5 text-left font-label text-label-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors duration-state-change">
-            <span class="material-symbols-outlined text-xl">emoji_events</span>
-            <span>Achievements &amp; Inbox</span>
+          <div class="my-2 border-t border-outline"></div>
+          <button type="button" data-tab="theme" class="nav-tab-btn flex items-center gap-3 w-full rounded-lg px-3 py-2.5 text-left font-label text-label-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-xl">palette</span>
+            <span>Theme</span>
           </button>
-        <button type="button" data-tab="text" class="nav-tab-btn w-full rounded-lg px-3 py-2.5 text-left font-label text-label-lg text-on-surface-variant">Site text &amp; links</button>
+          <button type="button" data-tab="text" class="nav-tab-btn w-full rounded-lg px-3 py-2.5 text-left font-label text-label-lg text-on-surface-variant">Site text &amp; links</button>
 </nav>
       </div>
 
@@ -161,20 +174,23 @@
 
       <!-- Mobile Quick Tab Strip (Easy access on 390px) -->
       <div class="lg:hidden bg-surface border-b border-outline px-4 py-2 flex items-center gap-2 overflow-x-auto">
-        <button type="button" data-tab="overview" class="mobile-tab-btn shrink-0 rounded-full px-3 py-1.5 font-label text-label-sm bg-primary text-on-primary">Overview</button>
-        <button type="button" data-tab="profile" class="mobile-tab-btn shrink-0 rounded-full px-3 py-1.5 font-label text-label-sm bg-surface-container-low text-on-surface-variant">Profile</button>
+        <button type="button" data-tab="home" class="mobile-tab-btn shrink-0 rounded-full px-3 py-1.5 font-label text-label-sm bg-primary text-on-primary">Home</button>
+        <button type="button" data-tab="education" class="mobile-tab-btn shrink-0 rounded-full px-3 py-1.5 font-label text-label-sm bg-surface-container-low text-on-surface-variant">Education</button>
+        <button type="button" data-tab="skills" class="mobile-tab-btn shrink-0 rounded-full px-3 py-1.5 font-label text-label-sm bg-surface-container-low text-on-surface-variant">Skills</button>
+        <button type="button" data-tab="experience" class="mobile-tab-btn shrink-0 rounded-full px-3 py-1.5 font-label text-label-sm bg-surface-container-low text-on-surface-variant">Experience</button>
+        <button type="button" data-tab="achievements" class="mobile-tab-btn shrink-0 rounded-full px-3 py-1.5 font-label text-label-sm bg-surface-container-low text-on-surface-variant">Achievements</button>
         <button type="button" data-tab="projects" class="mobile-tab-btn shrink-0 rounded-full px-3 py-1.5 font-label text-label-sm bg-surface-container-low text-on-surface-variant">Projects</button>
         <button type="button" data-tab="seminars" class="mobile-tab-btn shrink-0 rounded-full px-3 py-1.5 font-label text-label-sm bg-surface-container-low text-on-surface-variant">Seminars</button>
-        <button type="button" data-tab="education" class="mobile-tab-btn shrink-0 rounded-full px-3 py-1.5 font-label text-label-sm bg-surface-container-low text-on-surface-variant">Education</button>
-        <button type="button" data-tab="achievements" class="mobile-tab-btn shrink-0 rounded-full px-3 py-1.5 font-label text-label-sm bg-surface-container-low text-on-surface-variant">Inbox</button>
+        <button type="button" data-tab="contact" class="mobile-tab-btn shrink-0 rounded-full px-3 py-1.5 font-label text-label-sm bg-surface-container-low text-on-surface-variant">Contact</button>
+        <button type="button" data-tab="theme" class="mobile-tab-btn shrink-0 rounded-full px-3 py-1.5 font-label text-label-sm bg-surface-container-low text-on-surface-variant">Theme</button>
+        <button type="button" data-tab="text" class="mobile-tab-btn shrink-0 rounded-full px-3 py-1.5 font-label text-label-sm bg-surface-container-low text-on-surface-variant">Site text</button>
       </div>
 
-      <button type="button" data-tab="text" class="mobile-tab-btn lg:hidden rounded-full px-3 py-1.5 font-label text-label-sm bg-surface-container-low">Site text &amp; links</button>
-<!-- Main Workspace -->
+      <!-- Main Workspace -->
       <main class="flex-1 p-4 sm:p-6 max-w-6xl w-full mx-auto flex flex-col gap-gutter-lg">
 
         <!-- TAB 1: OVERVIEW & THEMES -->
-        <section id="tab-overview" class="tab-panel flex flex-col gap-gutter-lg">
+        <section id="tab-theme" class="tab-panel hidden flex-col gap-gutter-lg">
 
           <!-- Analytics KPI Row -->
           <div class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-gutter-md">
@@ -326,7 +342,7 @@
                   <span class="material-symbols-outlined text-on-surface-variant">chevron_right</span>
                 </button>
 
-                <button type="button" data-jump="profile" class="flex items-center justify-between gap-3 rounded-lg border border-outline p-3 text-left hover:bg-surface-container-low transition-colors duration-state-change">
+                <button type="button" data-jump="home" class="flex items-center justify-between gap-3 rounded-lg border border-outline p-3 text-left hover:bg-surface-container-low transition-colors duration-state-change">
                   <div class="flex items-center gap-3 min-w-0">
                     <span class="material-symbols-outlined text-primary">badge</span>
                     <div class="min-w-0">
@@ -342,13 +358,13 @@
         </section>
 
         <!-- TAB 2: PROFILE & BIO -->
-        <section id="tab-profile" class="tab-panel hidden flex-col gap-gutter-lg">
+        <section id="tab-home" class="tab-panel hidden flex-col gap-gutter-lg">
           <div class="grid grid-cols-1 lg:grid-cols-3 gap-gutter-lg">
             <!-- Profile Form -->
             <div class="lg:col-span-2 rounded-xl bg-surface border border-outline p-5 flex flex-col gap-gutter-md">
               <div class="flex items-center justify-between gap-2">
                 <h2 class="font-headline text-title-lg text-on-surface">Personal &amp; Academic Identity</h2>
-                <span class="font-label text-label-sm text-on-surface-variant">Synced to Hero &amp; Contact</span>
+                <span class="font-label text-label-sm text-on-surface-variant">Shown in the Home section</span>
               </div>
 
               <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
@@ -372,18 +388,9 @@
                   <span class="font-label text-label-sm text-on-surface">Availability Badge</span>
                   <input id="input-availability" type="text" class="rounded-lg border-outline bg-surface text-on-surface font-body text-body-md focus:border-primary focus:ring-primary">
                 </label>
-                <label class="flex flex-col gap-1.5">
-                  <span class="font-label text-label-sm text-on-surface">Location</span>
-                  <input id="input-location" type="text" class="rounded-lg border-outline bg-surface text-on-surface font-body text-body-md focus:border-primary focus:ring-primary">
-                </label>
-                <label class="flex flex-col gap-1.5">
-                  <span class="font-label text-label-sm text-on-surface">Email Address</span>
-                  <input id="input-email" type="email" class="rounded-lg border-outline bg-surface text-on-surface font-body text-body-md focus:border-primary focus:ring-primary">
-                </label>
-                <label class="flex flex-col gap-1.5">
-                  <span class="font-label text-label-sm text-on-surface">Phone / WhatsApp</span>
-                  <input id="input-phone" type="text" class="rounded-lg border-outline bg-surface text-on-surface font-body text-body-md focus:border-primary focus:ring-primary">
-                </label>
+                
+                
+                
                 <label class="sm:col-span-2 flex flex-col gap-1.5">
                   <span class="font-label text-label-sm text-on-surface">CV / Resume Link</span>
                   <input id="input-cv" type="url" class="rounded-lg border-outline bg-surface text-on-surface font-body text-body-md focus:border-primary focus:ring-primary">
@@ -501,18 +508,33 @@
         </section>
 
         <!-- TAB 4: SEMINARS, EVENTS & EXPERIENCE -->
+                <section id="tab-experience" class="tab-panel hidden flex-col gap-gutter-lg">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 rounded-xl bg-surface border border-outline p-5">
+            <div>
+              <h2 class="font-headline text-title-lg text-on-surface">Experience</h2>
+              <p class="font-body text-body-sm text-on-surface-variant">Competitions, volunteering, work and practice entries. Text only, no photos.</p>
+            </div>
+            <button id="toggle-experience-form-btn" type="button" class="inline-flex items-center justify-center gap-1.5 rounded-lg bg-primary px-4 py-2 font-label text-label-lg text-on-primary shrink-0">
+              <span class="material-symbols-outlined text-lg">add</span>
+              <span>Add Experience</span>
+            </button>
+          </div>
+          <div id="sem-form-slot-experience"></div>
+          <div id="experience-list" class="flex flex-col gap-gutter-md"></div>
+        </section>
+
         <section id="tab-seminars" class="tab-panel hidden flex-col gap-gutter-lg">
           <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 rounded-xl bg-surface border border-outline p-5">
             <div>
-              <h2 class="font-headline text-title-lg text-on-surface">Seminars, Events &amp; Experience</h2>
-              <p class="font-body text-body-sm text-on-surface-variant">Add seminars, workshops, competitions, or volunteering entries with photos and descriptions.</p>
+              <h2 class="font-headline text-title-lg text-on-surface">Seminars</h2>
+              <p class="font-body text-body-sm text-on-surface-variant">Seminars, forums and summits you attended, with a photo for each.</p>
             </div>
             <button id="toggle-seminar-form-btn" type="button" class="inline-flex items-center justify-center gap-1.5 rounded-lg bg-primary px-4 py-2 font-label text-label-lg text-on-primary shrink-0">
               <span class="material-symbols-outlined text-lg">add_a_photo</span>
-              <span>Add Seminar / Event</span>
+              <span>Add Seminar</span>
             </button>
           </div>
-
+          <div id="sem-form-slot-seminars">
           <!-- Add / Edit Seminar Form -->
           <form id="seminar-form" class="hidden rounded-xl bg-surface border border-outline p-5 flex flex-col gap-gutter-md">
             <div class="flex items-center justify-between gap-2">
@@ -522,27 +544,28 @@
             <input id="sem-edit-index" type="hidden" value="-1">
             <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
               <label class="flex flex-col gap-1.5">
-                <span class="font-label text-label-sm text-on-surface">Seminar / Event Title</span>
+                <span class="font-label text-label-sm text-on-surface">Title</span>
                 <input id="sem-title" type="text" required placeholder="e.g. AI &amp; Modern Web Architecture Seminar" class="rounded-lg border-outline bg-surface text-on-surface font-body text-body-md focus:border-primary focus:ring-primary">
               </label>
               <label class="flex flex-col gap-1.5">
-                <span class="font-label text-label-sm text-on-surface">Organizer / Venue</span>
+                <span class="font-label text-label-sm text-on-surface">Organisation / Venue</span>
                 <input id="sem-org" type="text" required placeholder="e.g. CSE Dept, University of Dhaka" class="rounded-lg border-outline bg-surface text-on-surface font-body text-body-md focus:border-primary focus:ring-primary">
               </label>
+              <input id="sem-section" type="hidden" value="seminars">
               <label class="flex flex-col gap-1.5">
-                <span class="font-label text-label-sm text-on-surface">Category</span>
-                <select id="sem-type" class="rounded-lg border-outline bg-surface text-on-surface font-body text-body-md focus:border-primary focus:ring-primary"><option value="Experience">Experience</option><option value="Seminars">Seminars</option></select>
+                <span class="font-label text-label-sm text-on-surface">Label on card (optional)</span>
+                <input id="sem-label" type="text" placeholder="e.g. Model UN, Competition" class="rounded-lg border-outline bg-surface text-on-surface font-body text-body-md focus:border-primary focus:ring-primary">
               </label>
               <label class="flex flex-col gap-1.5">
                 <span class="font-label text-label-sm text-on-surface">Date / Duration</span>
                 <input id="sem-date" type="text" placeholder="e.g. March 2026" class="rounded-lg border-outline bg-surface text-on-surface font-body text-body-md focus:border-primary focus:ring-primary">
               </label>
               <label class="sm:col-span-2 flex flex-col gap-1.5">
-                <span class="font-label text-label-sm text-on-surface">Event Description</span>
+                <span class="font-label text-label-sm text-on-surface">Description</span>
                 <textarea id="sem-desc" rows="2" placeholder="Key takeaways, role, or topics covered..." class="rounded-lg border-outline bg-surface text-on-surface font-body text-body-md focus:border-primary focus:ring-primary"></textarea>
               </label>
-              <div class="sm:col-span-2 flex flex-col gap-2">
-                <span class="font-label text-label-sm text-on-surface">Seminar / Event Photo</span>
+              <div id="sem-photo-block" class="sm:col-span-2 flex flex-col gap-2">
+                <span class="font-label text-label-sm text-on-surface">Seminar Photo</span>
                 <div class="flex flex-wrap items-center gap-3">
                   <img id="sem-photo-preview" src="images/seminar-bunmun.webp" alt="Seminar photo preview" width="80" height="56" class="w-20 h-14 rounded-lg object-cover border border-outline shrink-0">
                   <select id="sem-image-select" class="rounded-lg border-outline bg-surface text-on-surface font-body text-body-sm focus:border-primary focus:ring-primary"><option value="images/seminar-bunmun.webp">BUNMUN</option><option value="images/seminar-bupf.webp">BUPF</option><option value="images/seminar-buys.webp">BUYS</option></select>
@@ -558,16 +581,14 @@
               <button type="submit" class="rounded-lg bg-primary px-4 py-2 font-label text-label-lg text-on-primary">Save Seminar / Event</button>
             </div>
           </form>
-
-          <!-- Seminars List -->
-          <div id="seminars-list" class="flex flex-col gap-gutter-md">
-            <!-- Populated by JS -->
           </div>
+          <div id="seminars-list" class="flex flex-col gap-gutter-md"></div>
         </section>
+
 
         <!-- TAB 5: EDUCATION & SKILLS -->
         <section id="tab-education" class="tab-panel hidden flex-col gap-gutter-lg">
-          <div class="grid grid-cols-1 lg:grid-cols-2 gap-gutter-lg">
+          <div class="grid grid-cols-1 gap-gutter-lg">
             <!-- Education Column -->
             <div class="rounded-xl bg-surface border border-outline p-5 flex flex-col gap-gutter-md">
               <div class="flex items-center justify-between gap-2">
@@ -587,7 +608,11 @@
                 <!-- Populated by JS -->
               </div>
             </div>
+          </div>
+        </section>
 
+        <section id="tab-skills" class="tab-panel hidden flex-col gap-gutter-lg">
+          <div class="grid grid-cols-1 gap-gutter-lg">
             <!-- Skills & Software Column -->
             <div class="rounded-xl bg-surface border border-outline p-5 flex flex-col gap-gutter-md">
               <h2 class="font-headline text-title-lg text-on-surface">Skills &amp; Software Categories</h2>
@@ -600,7 +625,7 @@
 
         <!-- TAB 6: ACHIEVEMENTS & INBOX -->
         <section id="tab-achievements" class="tab-panel hidden flex-col gap-gutter-lg">
-          <div class="grid grid-cols-1 lg:grid-cols-2 gap-gutter-lg">
+          <div class="grid grid-cols-1 gap-gutter-lg">
             <!-- Achievements -->
             <div class="rounded-xl bg-surface border border-outline p-5 flex flex-col gap-gutter-md">
               <div class="flex items-center justify-between gap-2">
@@ -616,6 +641,27 @@
               </div>
             </div>
 
+            </div>
+        </section>
+
+              <!-- CONTACT -->
+        <section id="tab-contact" class="tab-panel hidden flex-col gap-gutter-lg">
+          <div class="grid grid-cols-1 lg:grid-cols-2 gap-gutter-lg">
+            <div class="rounded-xl bg-surface border border-outline p-5 flex flex-col gap-gutter-md">
+              <h2 class="font-headline text-title-lg text-on-surface">Contact Details</h2>
+              <div class="grid grid-cols-1 gap-4">
+<label class="flex flex-col gap-1.5">
+                  <span class="font-label text-label-sm text-on-surface">Location</span>
+                  <input id="input-location" type="text" class="rounded-lg border-outline bg-surface text-on-surface font-body text-body-md focus:border-primary focus:ring-primary">
+                </label><label class="flex flex-col gap-1.5">
+                  <span class="font-label text-label-sm text-on-surface">Email Address</span>
+                  <input id="input-email" type="email" class="rounded-lg border-outline bg-surface text-on-surface font-body text-body-md focus:border-primary focus:ring-primary">
+                </label><label class="flex flex-col gap-1.5">
+                  <span class="font-label text-label-sm text-on-surface">Phone / WhatsApp</span>
+                  <input id="input-phone" type="text" class="rounded-lg border-outline bg-surface text-on-surface font-body text-body-md focus:border-primary focus:ring-primary">
+                </label>
+              </div>
+            </div>
             <!-- Contact Inquiries Inbox -->
             <div class="rounded-xl bg-surface border border-outline p-5 flex flex-col gap-gutter-md">
               <div class="flex items-center justify-between gap-2">
@@ -701,13 +747,9 @@
 
       // Navigation & Tabs
       const TAB_TITLES = {
-        overview: 'Overview & Themes',
-        profile: 'Profile & Bio',
-        projects: 'Projects Manager',
-        seminars: 'Seminars & Events',
-        education: 'Education & Skills',
-        achievements: 'Achievements & Inbox',
-        text: 'Site text & links'
+        home: 'Home', education: 'Education', skills: 'Skills', experience: 'Experience',
+        achievements: 'Achievements', projects: 'Projects', seminars: 'Seminars', contact: 'Contact',
+        theme: 'Theme', text: 'Site text & links'
       };
 
       function switchTab(tabId) {
@@ -976,16 +1018,15 @@
       });
 
       // Render Seminars & Events
-      function renderSeminars() {
-        document.getElementById('kpi-seminars-count').textContent = String(state.seminars.length);
-        const list = document.getElementById('seminars-list');
-        list.innerHTML = esc(state.seminars).map((sem, idx) => `
+      const isExp = s => s.section ? s.section === 'experience' : /experience|competition|volunteer|work|practice/i.test(s.type || '');
+      function semCard(sem, idx, withImage) {
+        return `
           <article class="rounded-xl bg-surface border border-outline p-4 flex flex-col sm:flex-row gap-4 items-start">
-            <img src="${sem.image}" alt="${sem.title}" width="160" height="112" class="w-full sm:w-40 h-36 sm:h-28 rounded-lg object-cover border border-outline shrink-0" />
+            ${withImage ? `<img src="${sem.image}" alt="${sem.title}" width="160" height="112" class="w-full sm:w-40 h-36 sm:h-28 rounded-lg object-cover border border-outline shrink-0" />` : ''}
             <div class="flex-1 min-w-0 flex flex-col gap-1.5">
               <div class="flex flex-wrap items-center justify-between gap-2">
                 <div class="flex items-center gap-2">
-                  <span class="rounded-full bg-surface-container-low border border-outline px-2.5 py-0.5 font-label text-label-sm text-primary">${sem.type}</span>
+                  ${sem.type ? `<span class="rounded-full bg-surface-container-low border border-outline px-2.5 py-0.5 font-label text-label-sm text-primary">${sem.type}</span>` : ''}
                   <span class="font-label text-label-sm text-on-surface-variant">${sem.duration}</span>
                 </div>
                 <div class="flex items-center gap-3">
@@ -997,43 +1038,55 @@
               <p class="font-label text-label-sm text-on-surface-variant">${sem.organisation}</p>
               <p class="font-body text-body-sm text-on-surface-variant">${sem.description}</p>
             </div>
-          </article>
-        `).join('');
-
-        list.querySelectorAll('[data-edit-sem]').forEach(btn => {
+          </article>`;
+      }
+      function renderSeminars() {
+        document.getElementById('kpi-seminars-count').textContent = String(state.seminars.length);
+        const safe = esc(state.seminars);
+        const pick = exp => safe.map((sem, idx) => isExp(state.seminars[idx]) === exp ? semCard(sem, idx, !exp) : '').join('');
+        document.getElementById('experience-list').innerHTML = pick(true);
+        document.getElementById('seminars-list').innerHTML = pick(false);
+        document.querySelectorAll('#experience-list [data-edit-sem], #seminars-list [data-edit-sem]').forEach(btn => {
           btn.addEventListener('click', () => {
             const idx = Number(btn.dataset.editSem);
             const s = state.seminars[idx];
+            openSemForm(isExp(s) ? 'experience' : 'seminars');
             document.getElementById('sem-edit-index').value = idx;
-            document.getElementById('seminar-form-title').textContent = 'Edit Seminar / Event';
+            document.getElementById('seminar-form-title').textContent = 'Edit entry';
             document.getElementById('sem-title').value = s.title;
             document.getElementById('sem-org').value = s.organisation;
-            document.getElementById('sem-type').value = /experience|competition|volunteer|work|practice/i.test(s.type) ? 'Experience' : 'Seminars';
+            document.getElementById('sem-label').value = s.type || '';
             document.getElementById('sem-date').value = s.duration;
             document.getElementById('sem-desc').value = s.description;
-            document.getElementById('sem-photo-preview').src = s.image;
-            customSeminarImage = s.image;
-            document.getElementById('seminar-form').classList.remove('hidden');
+            if (!isExp(s)) {
+              document.getElementById('sem-photo-preview').src = s.image;
+              customSeminarImage = s.image;
+            }
           });
         });
-
-        list.querySelectorAll('[data-del-sem]').forEach(btn => {
+        document.querySelectorAll('#experience-list [data-del-sem], #seminars-list [data-del-sem]').forEach(btn => {
           btn.addEventListener('click', () => {
             state.seminars.splice(Number(btn.dataset.delSem), 1);
             renderSeminars();
-            saveState('Seminar entry removed.');
+            saveState('Entry removed.');
           });
         });
       }
 
-      document.getElementById('toggle-seminar-form-btn').addEventListener('click', () => {
-        document.getElementById('seminar-form').reset();
+      function openSemForm(section) {
+        const form = document.getElementById('seminar-form');
+        document.getElementById('sem-form-slot-' + section).appendChild(form);
+        form.reset();
+        document.getElementById('sem-section').value = section;
         document.getElementById('sem-edit-index').value = '-1';
-        document.getElementById('seminar-form-title').textContent = 'Add Seminar or Event';
+        document.getElementById('seminar-form-title').textContent = section === 'experience' ? 'Add Experience' : 'Add Seminar';
+        document.getElementById('sem-photo-block').style.display = section === 'experience' ? 'none' : '';
         customSeminarImage = '';
         document.getElementById('sem-photo-preview').src = document.getElementById('sem-image-select').value;
-        document.getElementById('seminar-form').classList.toggle('hidden');
-      });
+        form.classList.remove('hidden');
+      }
+      document.getElementById('toggle-seminar-form-btn').addEventListener('click', () => openSemForm('seminars'));
+      document.getElementById('toggle-experience-form-btn').addEventListener('click', () => openSemForm('experience'));
 
       document.getElementById('cancel-seminar-btn').addEventListener('click', () => {
         document.getElementById('seminar-form').classList.add('hidden');
@@ -1050,29 +1103,27 @@
         uploadImage(file, url => {
           customSeminarImage = url;
           document.getElementById('sem-photo-preview').src = url;
-          showToast('Event photo ready.');
+          showToast('Photo ready.');
         });
       });
 
       document.getElementById('seminar-form').addEventListener('submit', (e) => {
         e.preventDefault();
         const idx = Number(document.getElementById('sem-edit-index').value);
+        const section = document.getElementById('sem-section').value;
         const item = {
           title: document.getElementById('sem-title').value.trim(),
           organisation: document.getElementById('sem-org').value.trim(),
-          type: document.getElementById('sem-type').value,
+          type: document.getElementById('sem-label').value.trim() || (section === 'experience' ? 'Experience' : 'Seminar'),
+          section,
           duration: document.getElementById('sem-date').value.trim(),
           description: document.getElementById('sem-desc').value.trim(),
-          image: customSeminarImage || document.getElementById('sem-image-select').value
+          image: section === 'experience' ? '' : (customSeminarImage || document.getElementById('sem-image-select').value)
         };
-        if (idx >= 0) {
-          state.seminars[idx] = item;
-        } else {
-          state.seminars.unshift(item);
-        }
+        if (idx >= 0) state.seminars[idx] = item; else state.seminars.unshift(item);
         document.getElementById('seminar-form').classList.add('hidden');
         renderSeminars();
-        saveState('Seminar / event saved.');
+        saveState('Entry saved.');
       });
 
       // Render Education & Skills
@@ -1252,6 +1303,7 @@
         if (error) return fail(error.message);
         state = data.data;
         renderAll();
+        switchTab('home');
         gate.style.display = 'none';
       }
       document.getElementById('login-form').addEventListener('submit', async e => {

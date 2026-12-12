@@ -62,7 +62,7 @@ function list(root, o, n, key) {
     fill(el, map);
   });
 }
-const exp = x => /experience|competition|volunteer|work|practice/i.test(x.type);
+const exp = x => x.section ? x.section === 'experience' : /experience|competition|volunteer|work|practice/i.test(x.type);
 list($('education'), O.education, d.education, 'institution');
 list($('experience'), O.seminars.filter(exp), d.seminars.filter(exp), 'title');
 list($('seminars'), O.seminars.filter(x => !exp(x)), d.seminars.filter(x => !exp(x)), 'title');
