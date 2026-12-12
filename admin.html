@@ -1,0 +1,1271 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nafis Rahman — Common Portfolio Admin Dashboard</title>
+  <style>
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  
+*, ::before, ::after{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/* ! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com */*,::after,::before{box-sizing:border-box;border-width:0;border-style:solid;border-color:#e5e7eb}::after,::before{--tw-content:''}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;tab-size:4;font-family:ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0;padding:0}legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}[type='text'],input:where(:not([type])),[type='email'],[type='url'],[type='password'],[type='number'],[type='date'],[type='datetime-local'],[type='month'],[type='search'],[type='tel'],[type='time'],[type='week'],[multiple],textarea,select{-webkit-appearance:none;appearance:none;background-color:#fff;border-color:#6b7280;border-width:1px;border-radius:0px;padding-top:0.5rem;padding-right:0.75rem;padding-bottom:0.5rem;padding-left:0.75rem;font-size:1rem;line-height:1.5rem;--tw-shadow:0 0 #0000;}[type='text']:focus, input:where(:not([type])):focus, [type='email']:focus, [type='url']:focus, [type='password']:focus, [type='number']:focus, [type='date']:focus, [type='datetime-local']:focus, [type='month']:focus, [type='search']:focus, [type='tel']:focus, [type='time']:focus, [type='week']:focus, [multiple]:focus, textarea:focus, select:focus{outline:2px solid transparent;outline-offset:2px;--tw-ring-inset:var(--tw-empty,/*!*/ /*!*/);--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:#2563eb;--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(1px + var(--tw-ring-offset-width)) var(--tw-ring-color);box-shadow:var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);border-color:#2563eb}input::placeholder,textarea::placeholder{color:#6b7280;opacity:1}::-webkit-datetime-edit-fields-wrapper{padding:0}::-webkit-date-and-time-value{min-height:1.5em;text-align:inherit}::-webkit-datetime-edit{display:inline-flex}::-webkit-datetime-edit,::-webkit-datetime-edit-year-field,::-webkit-datetime-edit-month-field,::-webkit-datetime-edit-day-field,::-webkit-datetime-edit-hour-field,::-webkit-datetime-edit-minute-field,::-webkit-datetime-edit-second-field,::-webkit-datetime-edit-millisecond-field,::-webkit-datetime-edit-meridiem-field{padding-top:0;padding-bottom:0}select{background-image:url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3e%3cpath stroke='%236b7280' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M6 8l4 4 4-4'/%3e%3c/svg%3e");background-position:right 0.5rem center;background-repeat:no-repeat;background-size:1.5em 1.5em;padding-right:2.5rem;print-color-adjust:exact}[multiple],[size]:where(select:not([size="1"])){background-image:initial;background-position:initial;background-repeat:unset;background-size:initial;padding-right:0.75rem;print-color-adjust:unset}[type='checkbox'],[type='radio']{-webkit-appearance:none;appearance:none;padding:0;print-color-adjust:exact;display:inline-block;vertical-align:middle;background-origin:border-box;-webkit-user-select:none;user-select:none;flex-shrink:0;height:1rem;width:1rem;color:#2563eb;background-color:#fff;border-color:#6b7280;border-width:1px;--tw-shadow:0 0 #0000}[type='checkbox']{border-radius:0px}[type='radio']{border-radius:100%}[type='checkbox']:focus,[type='radio']:focus{outline:2px solid transparent;outline-offset:2px;--tw-ring-inset:var(--tw-empty,/*!*/ /*!*/);--tw-ring-offset-width:2px;--tw-ring-offset-color:#fff;--tw-ring-color:#2563eb;--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(2px + var(--tw-ring-offset-width)) var(--tw-ring-color);box-shadow:var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow)}[type='checkbox']:checked,[type='radio']:checked{border-color:transparent;background-color:currentColor;background-size:100% 100%;background-position:center;background-repeat:no-repeat}[type='checkbox']:checked{background-image:url("data:image/svg+xml,%3csvg viewBox='0 0 16 16' fill='white' xmlns='http://www.w3.org/2000/svg'%3e%3cpath d='M12.207 4.793a1 1 0 010 1.414l-5 5a1 1 0 01-1.414 0l-2-2a1 1 0 011.414-1.414L6.5 9.086l4.293-4.293a1 1 0 011.414 0z'/%3e%3c/svg%3e");}@media (forced-colors: active) {[type='checkbox']:checked{-webkit-appearance:auto;appearance:auto}}[type='radio']:checked{background-image:url("data:image/svg+xml,%3csvg viewBox='0 0 16 16' fill='white' xmlns='http://www.w3.org/2000/svg'%3e%3ccircle cx='8' cy='8' r='3'/%3e%3c/svg%3e");}@media (forced-colors: active) {[type='radio']:checked{-webkit-appearance:auto;appearance:auto}}[type='checkbox']:checked:hover,[type='checkbox']:checked:focus,[type='radio']:checked:hover,[type='radio']:checked:focus{border-color:transparent;background-color:currentColor}[type='checkbox']:indeterminate{background-image:url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 16 16'%3e%3cpath stroke='white' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='M4 8h8'/%3e%3c/svg%3e");border-color:transparent;background-color:currentColor;background-size:100% 100%;background-position:center;background-repeat:no-repeat;}@media (forced-colors: active) {[type='checkbox']:indeterminate{-webkit-appearance:auto;appearance:auto}}[type='checkbox']:indeterminate:hover,[type='checkbox']:indeterminate:focus{border-color:transparent;background-color:currentColor}[type='file']{background:unset;border-color:inherit;border-width:0;border-radius:0;padding:0;font-size:unset;line-height:inherit}[type='file']:focus{outline:1px solid ButtonText;outline:1px auto -webkit-focus-ring-color}.fixed{position:fixed}.sticky{position:sticky}.inset-0{inset:0px}.inset-y-0{top:0px;bottom:0px}.bottom-5{bottom:1.25rem}.left-0{left:0px}.right-5{right:1.25rem}.top-0{top:0px}.z-30{z-index:30}.z-40{z-index:40}.z-50{z-index:50}.mx-auto{margin-left:auto;margin-right:auto}.-ml-1{margin-left:-0.25rem}.flex{display:flex}.inline-flex{display:inline-flex}.grid{display:grid}.hidden{display:none}.h-10{height:2.5rem}.h-12{height:3rem}.h-14{height:3.5rem}.h-16{height:4rem}.h-20{height:5rem}.h-24{height:6rem}.h-28{height:7rem}.h-36{height:9rem}.h-full{height:100%}.h-3{height:0.75rem}.h-44{height:11rem}.min-h-screen{min-height:1024px}.w-10{width:2.5rem}.w-20{width:5rem}.w-72{width:18rem}.w-full{width:100%}.w-3{width:0.75rem}.min-w-0{min-width:0px}.max-w-6xl{max-width:72rem}.max-w-8{max-width:2rem}.flex-1{flex:1 1 0%}.shrink-0{flex-shrink:0}.cursor-pointer{cursor:pointer}.grid-cols-1{grid-template-columns:repeat(1, minmax(0, 1fr))}.grid-cols-3{grid-template-columns:repeat(3, minmax(0, 1fr))}.grid-cols-5{grid-template-columns:repeat(5, minmax(0, 1fr))}.grid-cols-7{grid-template-columns:repeat(7, minmax(0, 1fr))}.grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.flex-col{flex-direction:column}.flex-wrap{flex-wrap:wrap}.items-start{align-items:flex-start}.items-end{align-items:flex-end}.items-center{align-items:center}.items-baseline{align-items:baseline}.justify-end{justify-content:flex-end}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-1{gap:0.25rem}.gap-1\.5{gap:0.375rem}.gap-2{gap:0.5rem}.gap-2\.5{gap:0.625rem}.gap-3{gap:0.75rem}.gap-4{gap:1rem}.gap-gutter-lg{gap:24px}.gap-gutter-md{gap:16px}.gap-gutter-sm{gap:8px}.overflow-hidden{overflow:hidden}.overflow-x-auto{overflow-x:auto}.truncate{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.break-words{overflow-wrap:break-word}.rounded-full{border-radius:9999px}.rounded-lg{border-radius:10px}.rounded-md{border-radius:8px}.rounded-xl{border-radius:12px}.rounded-t{border-top-left-radius:6px;border-top-right-radius:6px}.border{border-width:1px}.border-2{border-width:2px}.border-b{border-bottom-width:1px}.border-r{border-right-width:1px}.border-t{border-top-width:1px}.border-outline{--tw-border-opacity:1;border-color:rgb(213 220 228 / var(--tw-border-opacity, 1))}.border-primary{--tw-border-opacity:1;border-color:rgb(20 43 74 / var(--tw-border-opacity, 1))}.bg-primary{--tw-bg-opacity:1;background-color:rgb(20 43 74 / var(--tw-bg-opacity, 1))}.bg-primary\/40{background-color:rgb(20 43 74 / 0.4)}.bg-secondary\/40{background-color:rgb(85 127 166 / 0.4)}.bg-secondary\/50{background-color:rgb(85 127 166 / 0.5)}.bg-secondary\/60{background-color:rgb(85 127 166 / 0.6)}.bg-secondary\/70{background-color:rgb(85 127 166 / 0.7)}.bg-secondary\/80{background-color:rgb(85 127 166 / 0.8)}.bg-success{--tw-bg-opacity:1;background-color:rgb(22 101 52 / var(--tw-bg-opacity, 1))}.bg-surface{--tw-bg-opacity:1;background-color:rgb(255 255 255 / var(--tw-bg-opacity, 1))}.bg-surface-container-low{--tw-bg-opacity:1;background-color:rgb(241 244 247 / var(--tw-bg-opacity, 1))}.object-cover{object-fit:cover}.p-2{padding:0.5rem}.p-3{padding:0.75rem}.p-4{padding:1rem}.p-5{padding:1.25rem}.p-3\.5{padding:0.875rem}.px-2{padding-left:0.5rem;padding-right:0.5rem}.px-2\.5{padding-left:0.625rem;padding-right:0.625rem}.px-3{padding-left:0.75rem;padding-right:0.75rem}.px-4{padding-left:1rem;padding-right:1rem}.py-0\.5{padding-top:0.125rem;padding-bottom:0.125rem}.py-1{padding-top:0.25rem;padding-bottom:0.25rem}.py-1\.5{padding-top:0.375rem;padding-bottom:0.375rem}.py-2{padding-top:0.5rem;padding-bottom:0.5rem}.py-2\.5{padding-top:0.625rem;padding-bottom:0.625rem}.py-3{padding-top:0.75rem;padding-bottom:0.75rem}.py-3\.5{padding-top:0.875rem;padding-bottom:0.875rem}.px-3\.5{padding-left:0.875rem;padding-right:0.875rem}.pb-2{padding-bottom:0.5rem}.pt-1{padding-top:0.25rem}.pt-4{padding-top:1rem}.pt-0\.5{padding-top:0.125rem}.text-left{text-align:left}.text-center{text-align:center}.font-body{font-family:"Lato", sans-serif}.font-headline{font-family:"Inter", sans-serif}.font-label{font-family:"Inter", sans-serif}.text-base{font-size:1rem;line-height:1.5rem}.text-body-md{font-size:15px;line-height:23px;letter-spacing:0px;font-weight:400}.text-body-sm{font-size:13px;line-height:19px;letter-spacing:0px;font-weight:400}.text-headline-md{font-size:22px;line-height:30px;letter-spacing:0px;font-weight:600}.text-label-lg{font-size:14px;line-height:20px;letter-spacing:0.1px;font-weight:600}.text-label-sm{font-size:12px;line-height:16px;letter-spacing:0.2px;font-weight:600}.text-lg{font-size:1.125rem;line-height:1.75rem}.text-title-lg{font-size:18px;line-height:26px;letter-spacing:0px;font-weight:600}.text-title-md{font-size:16px;line-height:24px;letter-spacing:0px;font-weight:700}.text-xl{font-size:1.25rem;line-height:1.75rem}.tabular-nums{--tw-numeric-spacing:tabular-nums;font-variant-numeric:var(--tw-ordinal) var(--tw-slashed-zero) var(--tw-numeric-figure) var(--tw-numeric-spacing) var(--tw-numeric-fraction)}.text-on-primary{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.text-on-success{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.text-on-surface{--tw-text-opacity:1;color:rgb(31 41 55 / var(--tw-text-opacity, 1))}.text-on-surface-variant{--tw-text-opacity:1;color:rgb(82 97 116 / var(--tw-text-opacity, 1))}.text-primary{--tw-text-opacity:1;color:rgb(20 43 74 / var(--tw-text-opacity, 1))}.text-success{--tw-text-opacity:1;color:rgb(22 101 52 / var(--tw-text-opacity, 1))}.antialiased{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}.shadow-lg{--tw-shadow:0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 10px 15px -3px var(--tw-shadow-color), 0 4px 6px -4px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.transition-colors{transition-property:color, background-color, border-color, fill, stroke, -webkit-text-decoration-color;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, -webkit-text-decoration-color;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.transition-opacity{transition-property:opacity;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.duration-state-change{transition-duration:140ms}.selection\:bg-primary *::selection{--tw-bg-opacity:1;background-color:rgb(20 43 74 / var(--tw-bg-opacity, 1))}.selection\:text-on-primary *::selection{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.selection\:bg-primary::selection{--tw-bg-opacity:1;background-color:rgb(20 43 74 / var(--tw-bg-opacity, 1))}.selection\:text-on-primary::selection{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.hover\:bg-surface-container:hover{--tw-bg-opacity:1;background-color:rgb(228 233 239 / var(--tw-bg-opacity, 1))}.hover\:bg-surface-container-low:hover{--tw-bg-opacity:1;background-color:rgb(241 244 247 / var(--tw-bg-opacity, 1))}.hover\:text-on-surface:hover{--tw-text-opacity:1;color:rgb(31 41 55 / var(--tw-text-opacity, 1))}.hover\:underline:hover{-webkit-text-decoration-line:underline;text-decoration-line:underline}.hover\:opacity-90:hover{opacity:0.9}.focus\:border-primary:focus{--tw-border-opacity:1;border-color:rgb(20 43 74 / var(--tw-border-opacity, 1))}.focus\:ring-primary:focus{--tw-ring-opacity:1;--tw-ring-color:rgb(20 43 74 / var(--tw-ring-opacity, 1))}@media (min-width: 640px){.sm\:col-span-2{grid-column:span 2 / span 2}.sm\:block{display:block}.sm\:inline-flex{display:inline-flex}.sm\:h-28{height:7rem}.sm\:w-40{width:10rem}.sm\:grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.sm\:flex-row{flex-direction:row}.sm\:items-center{align-items:center}.sm\:p-6{padding:1.5rem}.sm\:px-6{padding-left:1.5rem;padding-right:1.5rem}.sm\:text-left{text-align:left}.sm\:text-headline-md{font-size:22px;line-height:30px;letter-spacing:0px;font-weight:600}}@media (min-width: 768px){.md\:grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}}@media (min-width: 1024px){.lg\:static{position:static}.lg\:col-span-2{grid-column:span 2 / span 2}.lg\:flex{display:flex}.lg\:hidden{display:none}.lg\:grid-cols-3{grid-template-columns:repeat(3, minmax(0, 1fr))}.lg\:grid-cols-4{grid-template-columns:repeat(4, minmax(0, 1fr))}.lg\:grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.lg\:flex-row{flex-direction:row}}@media (min-width: 1280px){.xl\:grid-cols-4{grid-template-columns:repeat(4, minmax(0, 1fr))}}</style>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Lato:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-surface-container-low text-on-surface font-body antialiased selection:bg-primary selection:text-on-primary">
+<div id="login-gate" class="bg-surface-container-low" style="position:fixed;inset:0;z-index:100;display:flex;align-items:center;justify-content:center;padding:16px">
+  <form id="login-form" class="rounded-xl bg-surface border border-outline p-5 flex flex-col gap-3" style="width:100%;max-width:360px">
+    <h2 class="font-headline text-title-lg text-on-surface">Admin login</h2>
+    <p class="rounded-lg bg-surface-container-low border border-outline p-3 font-body text-body-sm">Demo login: username <b>admin</b>, password <b>admin</b></p>
+    <input id="login-user" required autocomplete="username" placeholder="Username" aria-label="Username" class="rounded-lg border-outline bg-surface text-on-surface font-body text-body-md">
+    <input id="login-pass" type="password" required autocomplete="current-password" placeholder="Password" aria-label="Password" class="rounded-lg border-outline bg-surface text-on-surface font-body text-body-md">
+    <p id="login-error" role="alert" class="font-body text-body-sm" style="color:#b91c1c"></p>
+    <button type="submit" class="rounded-lg bg-primary px-4 py-2 font-label text-label-lg text-on-primary">Log in</button>
+  </form>
+</div>
+
+  <!-- Toast Notification -->
+  <div id="toast" role="status" aria-live="polite" class="hidden fixed bottom-5 right-5 z-50 flex items-center gap-gutter-sm rounded-lg bg-primary px-4 py-3 text-on-primary shadow-lg border border-outline">
+    <span class="material-symbols-outlined text-lg" style="font-variation-settings: &#39;FILL&#39; 1;">check_circle</span>
+    <span id="toast-message" class="font-label text-label-lg">Changes saved to portfolio workspace.</span>
+  </div>
+
+  <!-- Mobile Drawer Backdrop -->
+  <div id="drawer-backdrop" class="hidden fixed inset-0 z-40 bg-primary/40 lg:hidden" aria-hidden="true"></div>
+
+  <div class="min-h-[1024px] flex flex-col lg:flex-row" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Persistent Sidebar (Desktop) / Slide-over Drawer (Mobile) -->
+    <aside id="admin-sidebar" class="hidden lg:flex fixed lg:static inset-y-0 left-0 z-50 w-72 shrink-0 flex-col justify-between bg-surface border-r border-outline min-h-[1024px]" data-stitch-vh="min-h-[1024px]===min-h-screen">
+      <div class="flex flex-col gap-gutter-lg p-5">
+        <!-- Brand Header -->
+        <div class="flex items-center justify-between gap-gutter-sm">
+          <div class="flex items-center gap-3 min-w-0">
+            <div class="w-10 h-10 rounded-lg bg-primary text-on-primary flex items-center justify-center font-headline text-title-md shrink-0">
+              NR
+            </div>
+            <div class="min-w-0">
+              <p class="font-headline text-title-md text-on-surface truncate">Nafis Rahman</p>
+              <p class="font-label text-label-sm text-on-surface-variant truncate">Portfolio Admin CMS</p>
+            </div>
+          </div>
+          <button id="close-drawer-btn" type="button" class="lg:hidden p-2 rounded-md text-on-surface-variant hover:bg-surface-container-low" aria-label="Close navigation menu">
+            <span class="material-symbols-outlined">close</span>
+          </button>
+        </div>
+
+        <!-- Active Theme Indicator -->
+        <div class="rounded-lg bg-surface-container-low border border-outline p-3 flex flex-col gap-1">
+          <span class="font-label text-label-sm text-on-surface-variant">Active Public Theme</span>
+          <div class="flex items-center justify-between gap-2">
+            <span id="sidebar-active-theme" class="font-label text-label-lg text-primary truncate">01. The Innovator</span>
+            <span class="inline-flex items-center gap-1 rounded-full bg-success px-2 py-0.5 text-on-success font-label text-label-sm shrink-0">Live</span>
+          </div>
+        </div>
+
+        <!-- Navigation Links -->
+        <nav aria-label="Admin sections" class="flex flex-col gap-1">
+          <button type="button" data-tab="overview" class="nav-tab-btn flex items-center gap-3 w-full rounded-lg px-3 py-2.5 text-left font-label text-label-lg bg-primary text-on-primary transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-xl">dashboard</span>
+            <span>Overview &amp; Themes</span>
+          </button>
+          <button type="button" data-tab="profile" class="nav-tab-btn flex items-center gap-3 w-full rounded-lg px-3 py-2.5 text-left font-label text-label-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-xl">person</span>
+            <span>Profile &amp; Bio</span>
+          </button>
+          <button type="button" data-tab="projects" class="nav-tab-btn flex items-center gap-3 w-full rounded-lg px-3 py-2.5 text-left font-label text-label-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-xl">folder_open</span>
+            <span>Projects</span>
+          </button>
+          <button type="button" data-tab="seminars" class="nav-tab-btn flex items-center gap-3 w-full rounded-lg px-3 py-2.5 text-left font-label text-label-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-xl">event</span>
+            <span>Seminars &amp; Events</span>
+          </button>
+          <button type="button" data-tab="education" class="nav-tab-btn flex items-center gap-3 w-full rounded-lg px-3 py-2.5 text-left font-label text-label-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-xl">school</span>
+            <span>Education &amp; Skills</span>
+          </button>
+          <button type="button" data-tab="achievements" class="nav-tab-btn flex items-center gap-3 w-full rounded-lg px-3 py-2.5 text-left font-label text-label-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-xl">emoji_events</span>
+            <span>Achievements &amp; Inbox</span>
+          </button>
+        <button type="button" data-tab="text" class="nav-tab-btn w-full rounded-lg px-3 py-2.5 text-left font-label text-label-lg text-on-surface-variant">Site text &amp; links</button>
+</nav>
+      </div>
+
+      <!-- Sidebar Footer Actions -->
+      <div class="p-5 border-t border-outline flex flex-col gap-2">
+        <a id="sidebar-preview-link" href="../nafisrahman-innovator/" class="flex items-center justify-center gap-2 w-full rounded-lg border border-outline bg-surface px-3 py-2 font-label text-label-lg text-on-surface hover:bg-surface-container-low transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-lg">open_in_new</span>
+          <span>Preview Active Site</span>
+        </a>
+        <button id="logout-btn" type="button" class="w-full rounded-lg border border-outline bg-surface px-3 py-2 font-label text-label-sm">Log out</button>
+        <button id="export-json-btn" type="button" class="flex items-center justify-center gap-2 w-full rounded-lg bg-surface-container-low px-3 py-2 font-label text-label-sm text-on-surface-variant hover:text-on-surface transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-base">data_object</span>
+          <span>Copy Content JSON</span>
+        </button>
+      </div>
+    </aside>
+
+    <!-- Main Content Area -->
+    <div class="flex-1 min-w-0 flex flex-col">
+
+      <!-- Top Header Bar -->
+      <header class="sticky top-0 z-30 bg-surface border-b border-outline px-4 sm:px-6 py-3.5 flex items-center justify-between gap-3">
+        <div class="flex items-center gap-3 min-w-0">
+          <button id="open-drawer-btn" type="button" class="lg:hidden p-2 -ml-1 rounded-md border border-outline bg-surface text-on-surface hover:bg-surface-container-low" aria-label="Open navigation menu" aria-controls="admin-sidebar">
+            <span class="material-symbols-outlined">menu</span>
+          </button>
+          <div class="min-w-0">
+            <h1 id="page-title" class="font-headline text-title-lg sm:text-headline-md text-on-surface truncate">Overview &amp; Themes</h1>
+            <p class="hidden sm:block font-body text-body-sm text-on-surface-variant truncate">Manage shared portfolio content and switch between all 8 website templates.</p>
+          </div>
+        </div>
+
+        <div class="flex items-center gap-2 shrink-0">
+          <button id="reset-demo-btn" type="button" class="hidden sm:inline-flex items-center gap-1.5 rounded-lg border border-outline bg-surface px-3 py-2 font-label text-label-sm text-on-surface-variant hover:bg-surface-container-low transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-base">restart_alt</span>
+            <span>Reset Defaults</span>
+          </button>
+          <button id="save-all-btn" type="button" class="inline-flex items-center gap-1.5 rounded-lg bg-primary px-4 py-2 font-label text-label-lg text-on-primary hover:opacity-90 transition-opacity duration-state-change">
+            <span class="material-symbols-outlined text-lg">save</span>
+            <span>Save Changes</span>
+          </button>
+        </div>
+      </header>
+
+      <!-- Mobile Quick Tab Strip (Easy access on 390px) -->
+      <div class="lg:hidden bg-surface border-b border-outline px-4 py-2 flex items-center gap-2 overflow-x-auto">
+        <button type="button" data-tab="overview" class="mobile-tab-btn shrink-0 rounded-full px-3 py-1.5 font-label text-label-sm bg-primary text-on-primary">Overview</button>
+        <button type="button" data-tab="profile" class="mobile-tab-btn shrink-0 rounded-full px-3 py-1.5 font-label text-label-sm bg-surface-container-low text-on-surface-variant">Profile</button>
+        <button type="button" data-tab="projects" class="mobile-tab-btn shrink-0 rounded-full px-3 py-1.5 font-label text-label-sm bg-surface-container-low text-on-surface-variant">Projects</button>
+        <button type="button" data-tab="seminars" class="mobile-tab-btn shrink-0 rounded-full px-3 py-1.5 font-label text-label-sm bg-surface-container-low text-on-surface-variant">Seminars</button>
+        <button type="button" data-tab="education" class="mobile-tab-btn shrink-0 rounded-full px-3 py-1.5 font-label text-label-sm bg-surface-container-low text-on-surface-variant">Education</button>
+        <button type="button" data-tab="achievements" class="mobile-tab-btn shrink-0 rounded-full px-3 py-1.5 font-label text-label-sm bg-surface-container-low text-on-surface-variant">Inbox</button>
+      </div>
+
+      <button type="button" data-tab="text" class="mobile-tab-btn lg:hidden rounded-full px-3 py-1.5 font-label text-label-sm bg-surface-container-low">Site text &amp; links</button>
+<!-- Main Workspace -->
+      <main class="flex-1 p-4 sm:p-6 max-w-6xl w-full mx-auto flex flex-col gap-gutter-lg">
+
+        <!-- TAB 1: OVERVIEW & THEMES -->
+        <section id="tab-overview" class="tab-panel flex flex-col gap-gutter-lg">
+
+          <!-- Analytics KPI Row -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-gutter-md">
+            <article class="rounded-xl bg-surface border border-outline p-4 flex flex-col gap-2">
+              <div class="flex items-center justify-between text-on-surface-variant">
+                <span class="font-label text-label-sm">Total Portfolio Views</span>
+                <span class="material-symbols-outlined text-lg text-primary">visibility</span>
+              </div>
+              <div class="flex items-baseline justify-between gap-2">
+                <span class="font-headline text-headline-md text-on-surface tabular-nums">2,840</span>
+                <span class="font-label text-label-sm text-success tabular-nums">+18.4%</span>
+              </div>
+              <p class="font-body text-body-sm text-on-surface-variant">Across all 8 template routes</p>
+            </article>
+
+            <article class="rounded-xl bg-surface border border-outline p-4 flex flex-col gap-2">
+              <div class="flex items-center justify-between text-on-surface-variant">
+                <span class="font-label text-label-sm">Active Template</span>
+                <span class="material-symbols-outlined text-lg text-primary">palette</span>
+              </div>
+              <div class="flex items-baseline justify-between gap-2">
+                <span id="kpi-active-theme" class="font-headline text-title-lg text-primary truncate">01. The Innovator</span>
+              </div>
+              <p class="font-body text-body-sm text-on-surface-variant">Synced with shared content</p>
+            </article>
+
+            <article class="rounded-xl bg-surface border border-outline p-4 flex flex-col gap-2">
+              <div class="flex items-center justify-between text-on-surface-variant">
+                <span class="font-label text-label-sm">Published Projects</span>
+                <span class="material-symbols-outlined text-lg text-primary">code</span>
+              </div>
+              <div class="flex items-baseline justify-between gap-2">
+                <span id="kpi-projects-count" class="font-headline text-headline-md text-on-surface tabular-nums">3</span>
+                <button type="button" data-jump="projects" class="font-label text-label-sm text-primary hover:underline">Manage</button>
+              </div>
+              <p class="font-body text-body-sm text-on-surface-variant">Featured on all themes</p>
+            </article>
+
+            <article class="rounded-xl bg-surface border border-outline p-4 flex flex-col gap-2">
+              <div class="flex items-center justify-between text-on-surface-variant">
+                <span class="font-label text-label-sm">Seminars &amp; Events</span>
+                <span class="material-symbols-outlined text-lg text-primary">campaign</span>
+              </div>
+              <div class="flex items-baseline justify-between gap-2">
+                <span id="kpi-seminars-count" class="font-headline text-headline-md text-on-surface tabular-nums">5</span>
+                <button type="button" data-jump="seminars" class="font-label text-label-sm text-primary hover:underline">Add Event</button>
+              </div>
+              <p class="font-body text-body-sm text-on-surface-variant">With photos &amp; descriptions</p>
+            </article>
+          </div>
+
+          <!-- 8-Theme Switcher Panel -->
+          <div class="rounded-xl bg-surface border border-outline p-5 flex flex-col gap-gutter-md">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+              <div>
+                <h2 class="font-headline text-title-lg text-on-surface">Theme Switcher (8 Portfolio Templates)</h2>
+                <p class="font-body text-body-sm text-on-surface-variant">Select the active public theme. All 8 templates automatically share your updated profile, projects, and seminars.</p>
+              </div>
+              <span class="font-label text-label-sm text-on-surface-variant shrink-0">8 themes ready</span>
+            </div>
+
+            <div id="theme-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
+              <!-- Populated by JS -->
+            </div>
+          </div>
+
+          <!-- Analytics Breakdown & Quick Actions -->
+          <div class="grid grid-cols-1 lg:grid-cols-3 gap-gutter-md">
+            <div class="lg:col-span-2 rounded-xl bg-surface border border-outline p-5 flex flex-col gap-gutter-md">
+              <div class="flex items-center justify-between gap-2">
+                <div>
+                  <h2 class="font-headline text-title-lg text-on-surface">Visitor Engagement</h2>
+                  <p class="font-body text-body-sm text-on-surface-variant">Weekly portfolio visits &amp; top referral channels</p>
+                </div>
+                <span class="rounded-md bg-surface-container-low px-2.5 py-1 font-label text-label-sm text-on-surface-variant">Last 7 days</span>
+              </div>
+
+              <!-- Clean Responsive Bar Chart -->
+              <div class="grid grid-cols-7 gap-2 items-end h-36 pt-4 border-b border-outline pb-2">
+                <div class="flex flex-col items-center gap-1 h-full justify-end">
+                  <div class="w-full max-w-8 rounded-t bg-secondary/40 h-12"></div>
+                  <span class="font-label text-label-sm text-on-surface-variant">Mon</span>
+                </div>
+                <div class="flex flex-col items-center gap-1 h-full justify-end">
+                  <div class="w-full max-w-8 rounded-t bg-secondary/50 h-16"></div>
+                  <span class="font-label text-label-sm text-on-surface-variant">Tue</span>
+                </div>
+                <div class="flex flex-col items-center gap-1 h-full justify-end">
+                  <div class="w-full max-w-8 rounded-t bg-secondary/60 h-14"></div>
+                  <span class="font-label text-label-sm text-on-surface-variant">Wed</span>
+                </div>
+                <div class="flex flex-col items-center gap-1 h-full justify-end">
+                  <div class="w-full max-w-8 rounded-t bg-secondary/80 h-20"></div>
+                  <span class="font-label text-label-sm text-on-surface-variant">Thu</span>
+                </div>
+                <div class="flex flex-col items-center gap-1 h-full justify-end">
+                  <div class="w-full max-w-8 rounded-t bg-primary h-28"></div>
+                  <span class="font-label text-label-sm text-primary">Fri</span>
+                </div>
+                <div class="flex flex-col items-center gap-1 h-full justify-end">
+                  <div class="w-full max-w-8 rounded-t bg-secondary/70 h-24"></div>
+                  <span class="font-label text-label-sm text-on-surface-variant">Sat</span>
+                </div>
+                <div class="flex flex-col items-center gap-1 h-full justify-end">
+                  <div class="w-full max-w-8 rounded-t bg-secondary/50 h-16"></div>
+                  <span class="font-label text-label-sm text-on-surface-variant">Sun</span>
+                </div>
+              </div>
+
+              <div class="grid grid-cols-3 gap-3 text-center sm:text-left">
+                <div>
+                  <p class="font-label text-label-sm text-on-surface-variant">LinkedIn</p>
+                  <p class="font-headline text-title-md text-on-surface tabular-nums">46%</p>
+                </div>
+                <div>
+                  <p class="font-label text-label-sm text-on-surface-variant">GitHub</p>
+                  <p class="font-headline text-title-md text-on-surface tabular-nums">32%</p>
+                </div>
+                <div>
+                  <p class="font-label text-label-sm text-on-surface-variant">Direct / QR</p>
+                  <p class="font-headline text-title-md text-on-surface tabular-nums">22%</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Quick Content Actions -->
+            <div class="rounded-xl bg-surface border border-outline p-5 flex flex-col gap-gutter-md">
+              <h2 class="font-headline text-title-lg text-on-surface">Quick Actions</h2>
+              <div class="flex flex-col gap-2.5">
+                <button type="button" data-jump="projects" class="flex items-center justify-between gap-3 rounded-lg border border-outline p-3 text-left hover:bg-surface-container-low transition-colors duration-state-change">
+                  <div class="flex items-center gap-3 min-w-0">
+                    <span class="material-symbols-outlined text-primary">add_box</span>
+                    <div class="min-w-0">
+                      <p class="font-label text-label-lg text-on-surface truncate">Add New Project</p>
+                      <p class="font-body text-body-sm text-on-surface-variant truncate">Photo, role, stack &amp; links</p>
+                    </div>
+                  </div>
+                  <span class="material-symbols-outlined text-on-surface-variant">chevron_right</span>
+                </button>
+
+                <button type="button" data-jump="seminars" class="flex items-center justify-between gap-3 rounded-lg border border-outline p-3 text-left hover:bg-surface-container-low transition-colors duration-state-change">
+                  <div class="flex items-center gap-3 min-w-0">
+                    <span class="material-symbols-outlined text-primary">photo_camera</span>
+                    <div class="min-w-0">
+                      <p class="font-label text-label-lg text-on-surface truncate">Add Seminar / Event</p>
+                      <p class="font-body text-body-sm text-on-surface-variant truncate">Upload photo &amp; description</p>
+                    </div>
+                  </div>
+                  <span class="material-symbols-outlined text-on-surface-variant">chevron_right</span>
+                </button>
+
+                <button type="button" data-jump="profile" class="flex items-center justify-between gap-3 rounded-lg border border-outline p-3 text-left hover:bg-surface-container-low transition-colors duration-state-change">
+                  <div class="flex items-center gap-3 min-w-0">
+                    <span class="material-symbols-outlined text-primary">badge</span>
+                    <div class="min-w-0">
+                      <p class="font-label text-label-lg text-on-surface truncate">Edit Profile &amp; Bio</p>
+                      <p class="font-body text-body-sm text-on-surface-variant truncate">Title, university &amp; portrait</p>
+                    </div>
+                  </div>
+                  <span class="material-symbols-outlined text-on-surface-variant">chevron_right</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- TAB 2: PROFILE & BIO -->
+        <section id="tab-profile" class="tab-panel hidden flex-col gap-gutter-lg">
+          <div class="grid grid-cols-1 lg:grid-cols-3 gap-gutter-lg">
+            <!-- Profile Form -->
+            <div class="lg:col-span-2 rounded-xl bg-surface border border-outline p-5 flex flex-col gap-gutter-md">
+              <div class="flex items-center justify-between gap-2">
+                <h2 class="font-headline text-title-lg text-on-surface">Personal &amp; Academic Identity</h2>
+                <span class="font-label text-label-sm text-on-surface-variant">Synced to Hero &amp; Contact</span>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <label class="flex flex-col gap-1.5">
+                  <span class="font-label text-label-sm text-on-surface">Full Name</span>
+                  <input id="input-name" type="text" class="rounded-lg border-outline bg-surface text-on-surface font-body text-body-md focus:border-primary focus:ring-primary">
+                </label>
+                <label class="flex flex-col gap-1.5">
+                  <span class="font-label text-label-sm text-on-surface">Primary Designation / Title</span>
+                  <input id="input-title" type="text" class="rounded-lg border-outline bg-surface text-on-surface font-body text-body-md focus:border-primary focus:ring-primary">
+                </label>
+                <label class="flex flex-col gap-1.5">
+                  <span class="font-label text-label-sm text-on-surface">Department</span>
+                  <input id="input-department" type="text" class="rounded-lg border-outline bg-surface text-on-surface font-body text-body-md focus:border-primary focus:ring-primary">
+                </label>
+                <label class="flex flex-col gap-1.5">
+                  <span class="font-label text-label-sm text-on-surface">University</span>
+                  <input id="input-university" type="text" class="rounded-lg border-outline bg-surface text-on-surface font-body text-body-md focus:border-primary focus:ring-primary">
+                </label>
+                <label class="flex flex-col gap-1.5">
+                  <span class="font-label text-label-sm text-on-surface">Availability Badge</span>
+                  <input id="input-availability" type="text" class="rounded-lg border-outline bg-surface text-on-surface font-body text-body-md focus:border-primary focus:ring-primary">
+                </label>
+                <label class="flex flex-col gap-1.5">
+                  <span class="font-label text-label-sm text-on-surface">Location</span>
+                  <input id="input-location" type="text" class="rounded-lg border-outline bg-surface text-on-surface font-body text-body-md focus:border-primary focus:ring-primary">
+                </label>
+                <label class="flex flex-col gap-1.5">
+                  <span class="font-label text-label-sm text-on-surface">Email Address</span>
+                  <input id="input-email" type="email" class="rounded-lg border-outline bg-surface text-on-surface font-body text-body-md focus:border-primary focus:ring-primary">
+                </label>
+                <label class="flex flex-col gap-1.5">
+                  <span class="font-label text-label-sm text-on-surface">Phone / WhatsApp</span>
+                  <input id="input-phone" type="text" class="rounded-lg border-outline bg-surface text-on-surface font-body text-body-md focus:border-primary focus:ring-primary">
+                </label>
+                <label class="sm:col-span-2 flex flex-col gap-1.5">
+                  <span class="font-label text-label-sm text-on-surface">CV / Resume Link</span>
+                  <input id="input-cv" type="url" class="rounded-lg border-outline bg-surface text-on-surface font-body text-body-md focus:border-primary focus:ring-primary">
+                </label>
+                <label class="sm:col-span-2 flex flex-col gap-1.5">
+                  <span class="font-label text-label-sm text-on-surface">Short Bio / Motto</span>
+                  <textarea id="input-motto" rows="2" class="rounded-lg border-outline bg-surface text-on-surface font-body text-body-md focus:border-primary focus:ring-primary"></textarea>
+                </label>
+              </div>
+            </div>
+
+            <!-- Portrait & Hero Stack -->
+            <div class="flex flex-col gap-gutter-md">
+              <div class="rounded-xl bg-surface border border-outline p-5 flex flex-col gap-3">
+                <h2 class="font-headline text-title-lg text-on-surface">Portrait Photo</h2>
+                <div class="flex items-center gap-4">
+                  <img id="profile-portrait-preview" src="images/portrait.jpg" alt="Nafis Rahman portrait preview" width="80" height="80" class="w-20 h-20 rounded-xl object-cover border border-outline shrink-0">
+                  <div class="min-w-0 flex flex-col gap-2">
+                    <p class="font-body text-body-sm text-on-surface-variant">Choose a studio/campus photo or upload a custom image.</p>
+                    <label class="inline-flex items-center gap-1.5 cursor-pointer rounded-lg border border-outline bg-surface-container-low px-3 py-1.5 font-label text-label-sm text-on-surface hover:bg-surface-container">
+                      <span class="material-symbols-outlined text-base">upload</span>
+                      <span>Upload Photo</span>
+                      <input id="upload-portrait-input" type="file" accept="image/*" class="hidden">
+                    </label>
+                  </div>
+                </div>
+                
+              </div>
+
+              <!-- Hero Core Stack Tags -->
+              <div class="rounded-xl bg-surface border border-outline p-5 flex flex-col gap-3">
+                <h2 class="font-headline text-title-lg text-on-surface">Hero Software &amp; Stack</h2>
+                <div id="hero-stack-list" class="flex flex-wrap gap-2">
+                  <!-- Populated by JS -->
+                </div>
+                <div class="flex gap-2">
+                  <input id="new-stack-input" type="text" placeholder="Add tool (e.g. Docker)" class="flex-1 min-w-0 rounded-lg border-outline bg-surface text-on-surface font-body text-body-sm focus:border-primary focus:ring-primary">
+                  <button id="add-stack-btn" type="button" class="rounded-lg bg-primary px-3 py-2 font-label text-label-sm text-on-primary shrink-0">Add</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- TAB 3: PROJECTS MANAGER -->
+        <section id="tab-projects" class="tab-panel hidden flex-col gap-gutter-lg">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 rounded-xl bg-surface border border-outline p-5">
+            <div>
+              <h2 class="font-headline text-title-lg text-on-surface">Portfolio Projects</h2>
+              <p class="font-body text-body-sm text-on-surface-variant">Add, edit, or reorder projects displayed across all 8 portfolio templates.</p>
+            </div>
+            <button id="toggle-project-form-btn" type="button" class="inline-flex items-center justify-center gap-1.5 rounded-lg bg-primary px-4 py-2 font-label text-label-lg text-on-primary shrink-0">
+              <span class="material-symbols-outlined text-lg">add</span>
+              <span>Add Project</span>
+            </button>
+          </div>
+
+          <!-- Add / Edit Project Form -->
+          <form id="project-form" class="hidden rounded-xl bg-surface border border-outline p-5 flex flex-col gap-gutter-md">
+            <div class="flex items-center justify-between gap-2">
+              <h3 id="project-form-title" class="font-headline text-title-md text-on-surface">Add New Project</h3>
+              <button id="cancel-project-btn" type="button" class="font-label text-label-sm text-on-surface-variant hover:text-on-surface">Cancel</button>
+            </div>
+            <input id="proj-edit-index" type="hidden" value="-1">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <label class="flex flex-col gap-1.5">
+                <span class="font-label text-label-sm text-on-surface">Project Title</span>
+                <input id="proj-title" type="text" required placeholder="e.g. CampusConnect" class="rounded-lg border-outline bg-surface text-on-surface font-body text-body-md focus:border-primary focus:ring-primary">
+              </label>
+              <label class="flex flex-col gap-1.5">
+                <span class="font-label text-label-sm text-on-surface">Category</span>
+                <input id="proj-category" type="text" required placeholder="e.g. Web Application" class="rounded-lg border-outline bg-surface text-on-surface font-body text-body-md focus:border-primary focus:ring-primary">
+              </label>
+              <label class="flex flex-col gap-1.5">
+                <span class="font-label text-label-sm text-on-surface">Your Role</span>
+                <input id="proj-role" type="text" required placeholder="e.g. Full Stack &amp; UI Developer" class="rounded-lg border-outline bg-surface text-on-surface font-body text-body-md focus:border-primary focus:ring-primary">
+              </label>
+              <label class="flex flex-col gap-1.5">
+                <span class="font-label text-label-sm text-on-surface">Tech Stack (comma separated)</span>
+                <input id="proj-stack" type="text" required placeholder="React, Node.js, CSS" class="rounded-lg border-outline bg-surface text-on-surface font-body text-body-md focus:border-primary focus:ring-primary">
+              </label>
+              <label class="flex flex-col gap-1.5">
+                <span class="font-label text-label-sm text-on-surface">Live Demo URL</span>
+                <input id="proj-demo" type="url" placeholder="https://example.com/demo" class="rounded-lg border-outline bg-surface text-on-surface font-body text-body-md focus:border-primary focus:ring-primary">
+              </label>
+              <label class="flex flex-col gap-1.5">
+                <span class="font-label text-label-sm text-on-surface">Source Code URL</span>
+                <input id="proj-code" type="url" placeholder="https://github.com/..." class="rounded-lg border-outline bg-surface text-on-surface font-body text-body-md focus:border-primary focus:ring-primary">
+              </label>
+              <label class="sm:col-span-2 flex flex-col gap-1.5">
+                <span class="font-label text-label-sm text-on-surface">Short Description</span>
+                <textarea id="proj-desc" rows="2" required placeholder="Describe what the project solves..." class="rounded-lg border-outline bg-surface text-on-surface font-body text-body-md focus:border-primary focus:ring-primary"></textarea>
+              </label>
+              <div class="sm:col-span-2 flex flex-col gap-2">
+                <span class="font-label text-label-sm text-on-surface">Project Cover Photo</span>
+                <div class="flex flex-wrap items-center gap-3">
+                  <select id="proj-image-select" class="rounded-lg border-outline bg-surface text-on-surface font-body text-body-sm focus:border-primary focus:ring-primary"><option value="images/campusconnect.jpg">CampusConnect</option><option value="images/greensteps.jpg">GreenSteps</option><option value="images/studymate.jpg">StudyMate</option></select>
+                  <label class="inline-flex items-center gap-1.5 cursor-pointer rounded-lg border border-outline bg-surface-container-low px-3 py-2 font-label text-label-sm text-on-surface hover:bg-surface-container">
+                    <span class="material-symbols-outlined text-base">upload</span>
+                    <span>Upload Custom Image</span>
+                    <input id="proj-image-upload" type="file" accept="image/*" class="hidden">
+                  </label>
+                </div>
+              </div>
+            </div>
+            <div class="flex justify-end gap-2">
+              <button type="submit" class="rounded-lg bg-primary px-4 py-2 font-label text-label-lg text-on-primary">Save Project</button>
+            </div>
+          </form>
+
+          <!-- Projects List -->
+          <div id="projects-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter-md">
+            <!-- Populated by JS -->
+          </div>
+        </section>
+
+        <!-- TAB 4: SEMINARS, EVENTS & EXPERIENCE -->
+        <section id="tab-seminars" class="tab-panel hidden flex-col gap-gutter-lg">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 rounded-xl bg-surface border border-outline p-5">
+            <div>
+              <h2 class="font-headline text-title-lg text-on-surface">Seminars, Events &amp; Experience</h2>
+              <p class="font-body text-body-sm text-on-surface-variant">Add seminars, workshops, competitions, or volunteering entries with photos and descriptions.</p>
+            </div>
+            <button id="toggle-seminar-form-btn" type="button" class="inline-flex items-center justify-center gap-1.5 rounded-lg bg-primary px-4 py-2 font-label text-label-lg text-on-primary shrink-0">
+              <span class="material-symbols-outlined text-lg">add_a_photo</span>
+              <span>Add Seminar / Event</span>
+            </button>
+          </div>
+
+          <!-- Add / Edit Seminar Form -->
+          <form id="seminar-form" class="hidden rounded-xl bg-surface border border-outline p-5 flex flex-col gap-gutter-md">
+            <div class="flex items-center justify-between gap-2">
+              <h3 id="seminar-form-title" class="font-headline text-title-md text-on-surface">Add Seminar or Event</h3>
+              <button id="cancel-seminar-btn" type="button" class="font-label text-label-sm text-on-surface-variant hover:text-on-surface">Cancel</button>
+            </div>
+            <input id="sem-edit-index" type="hidden" value="-1">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <label class="flex flex-col gap-1.5">
+                <span class="font-label text-label-sm text-on-surface">Seminar / Event Title</span>
+                <input id="sem-title" type="text" required placeholder="e.g. AI &amp; Modern Web Architecture Seminar" class="rounded-lg border-outline bg-surface text-on-surface font-body text-body-md focus:border-primary focus:ring-primary">
+              </label>
+              <label class="flex flex-col gap-1.5">
+                <span class="font-label text-label-sm text-on-surface">Organizer / Venue</span>
+                <input id="sem-org" type="text" required placeholder="e.g. CSE Dept, University of Dhaka" class="rounded-lg border-outline bg-surface text-on-surface font-body text-body-md focus:border-primary focus:ring-primary">
+              </label>
+              <label class="flex flex-col gap-1.5">
+                <span class="font-label text-label-sm text-on-surface">Category</span>
+                <select id="sem-type" class="rounded-lg border-outline bg-surface text-on-surface font-body text-body-md focus:border-primary focus:ring-primary"><option value="Competition">Competition</option><option value="Volunteering">Volunteering</option><option value="Work / Practice">Work / Practice</option><option value="Model UN">Model UN</option><option value="Policy Forum">Policy Forum</option><option value="Youth Summit">Youth Summit</option><option value="Seminar">Seminar</option><option value="Workshop">Workshop</option></select>
+              </label>
+              <label class="flex flex-col gap-1.5">
+                <span class="font-label text-label-sm text-on-surface">Date / Duration</span>
+                <input id="sem-date" type="text" placeholder="e.g. March 2026" class="rounded-lg border-outline bg-surface text-on-surface font-body text-body-md focus:border-primary focus:ring-primary">
+              </label>
+              <label class="sm:col-span-2 flex flex-col gap-1.5">
+                <span class="font-label text-label-sm text-on-surface">Event Description</span>
+                <textarea id="sem-desc" rows="2" placeholder="Key takeaways, role, or topics covered..." class="rounded-lg border-outline bg-surface text-on-surface font-body text-body-md focus:border-primary focus:ring-primary"></textarea>
+              </label>
+              <div class="sm:col-span-2 flex flex-col gap-2">
+                <span class="font-label text-label-sm text-on-surface">Seminar / Event Photo</span>
+                <div class="flex flex-wrap items-center gap-3">
+                  <img id="sem-photo-preview" src="images/seminar-bunmun.webp" alt="Seminar photo preview" width="80" height="56" class="w-20 h-14 rounded-lg object-cover border border-outline shrink-0">
+                  <select id="sem-image-select" class="rounded-lg border-outline bg-surface text-on-surface font-body text-body-sm focus:border-primary focus:ring-primary"><option value="images/seminar-bunmun.webp">BUNMUN</option><option value="images/seminar-bupf.webp">BUPF</option><option value="images/seminar-buys.webp">BUYS</option></select>
+                  <label class="inline-flex items-center gap-1.5 cursor-pointer rounded-lg border border-outline bg-surface-container-low px-3 py-2 font-label text-label-sm text-on-surface hover:bg-surface-container">
+                    <span class="material-symbols-outlined text-base">upload</span>
+                    <span>Upload Event Photo</span>
+                    <input id="sem-image-upload" type="file" accept="image/*" class="hidden">
+                  </label>
+                </div>
+              </div>
+            </div>
+            <div class="flex justify-end gap-2">
+              <button type="submit" class="rounded-lg bg-primary px-4 py-2 font-label text-label-lg text-on-primary">Save Seminar / Event</button>
+            </div>
+          </form>
+
+          <!-- Seminars List -->
+          <div id="seminars-list" class="flex flex-col gap-gutter-md">
+            <!-- Populated by JS -->
+          </div>
+        </section>
+
+        <!-- TAB 5: EDUCATION & SKILLS -->
+        <section id="tab-education" class="tab-panel hidden flex-col gap-gutter-lg">
+          <div class="grid grid-cols-1 lg:grid-cols-2 gap-gutter-lg">
+            <!-- Education Column -->
+            <div class="rounded-xl bg-surface border border-outline p-5 flex flex-col gap-gutter-md">
+              <div class="flex items-center justify-between gap-2">
+                <h2 class="font-headline text-title-lg text-on-surface">Education History</h2>
+                <button id="toggle-edu-form-btn" type="button" class="rounded-lg border border-outline bg-surface-container-low px-3 py-1.5 font-label text-label-sm text-on-surface hover:bg-surface-container">+ Add Entry</button>
+              </div>
+              <form id="edu-form" class="hidden rounded-lg bg-surface-container-low border border-outline p-4 flex flex-col gap-3">
+                <input id="edu-inst" type="text" required placeholder="Institution Name" class="rounded-lg border-outline bg-surface text-on-surface font-body text-body-sm">
+                <input id="edu-deg" type="text" required placeholder="Degree / Certificate" class="rounded-lg border-outline bg-surface text-on-surface font-body text-body-sm">
+                <div class="grid grid-cols-2 gap-2">
+                  <input id="edu-dur" type="text" required placeholder="Year / Duration" class="rounded-lg border-outline bg-surface text-on-surface font-body text-body-sm">
+                  <input id="edu-res" type="text" placeholder="Result / Status" class="rounded-lg border-outline bg-surface text-on-surface font-body text-body-sm">
+                </div>
+                <button type="submit" class="rounded-lg bg-primary px-3 py-2 font-label text-label-sm text-on-primary">Save Education</button>
+              </form>
+              <div id="education-list" class="flex flex-col gap-3">
+                <!-- Populated by JS -->
+              </div>
+            </div>
+
+            <!-- Skills & Software Column -->
+            <div class="rounded-xl bg-surface border border-outline p-5 flex flex-col gap-gutter-md">
+              <h2 class="font-headline text-title-lg text-on-surface">Skills &amp; Software Categories</h2>
+              <div id="skills-list" class="flex flex-col gap-4">
+                <!-- Populated by JS -->
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- TAB 6: ACHIEVEMENTS & INBOX -->
+        <section id="tab-achievements" class="tab-panel hidden flex-col gap-gutter-lg">
+          <div class="grid grid-cols-1 lg:grid-cols-2 gap-gutter-lg">
+            <!-- Achievements -->
+            <div class="rounded-xl bg-surface border border-outline p-5 flex flex-col gap-gutter-md">
+              <div class="flex items-center justify-between gap-2">
+                <h2 class="font-headline text-title-lg text-on-surface">Achievements &amp; Honors</h2>
+              </div>
+              <form id="ach-form" class="flex gap-2">
+                <input id="ach-title" type="text" required placeholder="Award or competition honor" class="flex-1 min-w-0 rounded-lg border-outline bg-surface text-on-surface font-body text-body-sm">
+                <input id="ach-year" type="text" required placeholder="2026" class="w-20 rounded-lg border-outline bg-surface text-on-surface font-body text-body-sm">
+                <button type="submit" class="rounded-lg bg-primary px-3 py-2 font-label text-label-sm text-on-primary shrink-0">Add</button>
+              </form>
+              <div id="achievements-list" class="flex flex-col gap-2">
+                <!-- Populated by JS -->
+              </div>
+            </div>
+
+            <!-- Contact Inquiries Inbox -->
+            <div class="rounded-xl bg-surface border border-outline p-5 flex flex-col gap-gutter-md">
+              <div class="flex items-center justify-between gap-2">
+                <h2 class="font-headline text-title-lg text-on-surface">Recent Contact Inquiries</h2>
+                <span class="rounded-full bg-primary px-2.5 py-0.5 font-label text-label-sm text-on-primary">2 New</span>
+              </div>
+              <div class="flex flex-col gap-3">
+                <article class="rounded-lg border border-outline bg-surface-container-low p-3.5 flex flex-col gap-1.5">
+                  <div class="flex items-center justify-between gap-2">
+                    <span class="font-label text-label-lg text-on-surface">Tanvir Ahmed • Tech Lead</span>
+                    <span class="font-label text-label-sm text-on-surface-variant">2h ago</span>
+                  </div>
+                  <p class="font-body text-body-sm text-on-surface-variant break-words">Saw your CampusConnect project. Would love to discuss a summer Full Stack internship with our engineering team.</p>
+                </article>
+                <article class="rounded-lg border border-outline bg-surface-container-low p-3.5 flex flex-col gap-1.5">
+                  <div class="flex items-center justify-between gap-2">
+                    <span class="font-label text-label-lg text-on-surface">DU CSE Tech Club</span>
+                    <span class="font-label text-label-sm text-on-surface-variant">Yesterday</span>
+                  </div>
+                  <p class="font-body text-body-sm text-on-surface-variant break-words">Invitation to speak at the upcoming Freshman Web Development Seminar next Thursday.</p>
+                </article>
+              </div>
+            </div>
+          </div>
+        </section>
+
+      <section id="tab-text" class="tab-panel hidden flex-col gap-gutter-md"><p class="font-body text-body-sm">Every other word and link on the sites. Edit, then press Save Changes.</p><div id="text-list" class="flex flex-col gap-3"></div></section>
+</main>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
+<script src="supabase-config.js"></script>
+<script>
+    (function () {
+      const STORAGE_KEY = 'nafis_portfolio_admin_v1';
+
+      const THEMES = [
+        { id: 'tech-enthusiast', num: '01', name: 'The Innovator', subtitle: 'Tech Enthusiast', colors: ['#0F172A', '#2563EB', '#38BDF8'], href: '../nafisrahman-innovator/' },
+        { id: 'nature-lover', num: '02', name: 'The Earthbound', subtitle: 'Nature Lover', colors: ['#1B4332', '#40916C', '#F4F7F2'], href: '../nafisrahman-earthbound/' },
+        { id: 'joyful-energetic', num: '03', name: 'The Vibrant', subtitle: 'Joyful & Energetic', colors: ['#FF6B35', '#F7B801', '#FFFBF5'], href: '../nafisrahman-vibrant/' },
+        { id: 'elegant-sophisticated', num: '04', name: 'The Classic', subtitle: 'Elegant & Classic', colors: ['#1C1917', '#9A7B4F', '#FAF8F5'], href: '../nafisrahman-classic/' },
+        { id: 'dreamy-imaginative', num: '05', name: 'The Creative', subtitle: 'Dreamy & Creative', colors: ['#5B21B6', '#EC4899', '#FAF5FF'], href: '../nafisrahman-creative/' },
+        { id: 'corporate-professional', num: '06', name: 'The Executive', subtitle: 'Corporate Pro', colors: ['#142B4A', '#557FA6', '#F1F4F7'], href: '../nafisrahman-executive/' },
+        { id: 'minimal-contemporary', num: '07', name: 'The Minimalist', subtitle: 'Minimal & Clean', colors: ['#111827', '#6B7280', '#FFFFFF'], href: '../nafisrahman-minimalist/' },
+        { id: 'the-developer', num: '08', name: 'The Developer', subtitle: 'Terminal & Code', colors: ['#0D1117', '#22C55E', '#161B22'], href: '../nafisrahman-developer/' }
+      ];
+
+      const DEFAULT_STATE = {"activeTheme": "tech-enthusiast", "person": {"name": "Nafis Rahman", "title": "Full Stack Developer", "department": "Department of Computer Science & Engineering", "university": "University of Dhaka", "availability": "Open to Full Stack Roles & Internships", "location": "Dhaka, Bangladesh", "email": "nafis.rahman.demo@example.com", "phone": "+880 1700 123456", "cvUrl": "https://example.com/files/nafis-rahman-cv.pdf", "motto": "Learn continuously. Build thoughtfully. Create impact.", "portrait": "images/portrait.jpg", "heroStack": ["React", "Node.js", "Python", "JavaScript", "MySQL", "Git", "Figma", "Visual Studio Code"]}, "projects": [{"title": "CampusConnect", "category": "Web Application", "role": "Full Stack & UI Developer", "description": "A student-focused platform bringing campus announcements, resources, and event schedules into one clean workspace.", "stack": ["React", "Node.js", "CSS"], "image": "images/campusconnect.jpg", "liveDemo": "https://example.com/campusconnect", "sourceCode": "https://github.com/nafis-rahman-demo/campusconnect"}, {"title": "GreenSteps", "category": "Sustainability / Social Impact", "role": "Full Stack Concept & Interface", "description": "An interactive sustainability tracker encouraging students to build eco-friendly daily habits through challenges.", "stack": ["HTML", "CSS", "JavaScript"], "image": "images/greensteps.jpg", "liveDemo": "https://example.com/greensteps", "sourceCode": "https://github.com/nafis-rahman-demo/greensteps"}, {"title": "StudyMate", "category": "Productivity Tool", "role": "Front-End & UX Developer", "description": "A streamlined weekly study planner helping students organise coursework, goals, and revision sprints.", "stack": ["JavaScript", "HTML", "CSS"], "image": "images/studymate.jpg", "liveDemo": "https://example.com/studymate", "sourceCode": "https://github.com/nafis-rahman-demo/studymate"}], "seminars": [{"title": "Contestant — University Programming Contest", "type": "Competition", "organisation": "University of Dhaka", "duration": "2025", "description": "Solved algorithmic and data-structure problems under timed contest conditions, placing as a Top 20 Finalist.", "image": ""}, {"title": "Student Volunteer", "type": "Volunteering", "organisation": "University Tech Community", "duration": "2025–Present", "description": "Organise beginner-friendly coding sessions, coordinate tech events, and mentor peers in collaborative builds.", "image": ""}, {"title": "Project Presenter — Science & Technology Fair", "type": "Competition", "organisation": "Inter-College Technology Fair", "duration": "2023", "description": "Built and pitched a student web prototype before technical judges, earning Project Presentation Recognition.", "image": ""}, {"title": "Full Stack Practice & Open-Source Builds", "type": "Work / Practice", "organisation": "Independent Development", "duration": "2023–Present", "description": "Building responsive web applications with React, Node.js, Python, and MySQL while refining UI/UX craft.", "image": ""}, {"title": "BUNMUN", "type": "Model UN", "organisation": "Bangladesh University National Model United Nations", "duration": "", "description": "", "image": "images/seminar-bunmun.webp"}, {"title": "BUPF", "type": "Policy Forum", "organisation": "Bangladesh University Policy Forum", "duration": "", "description": "", "image": "images/seminar-bupf.webp"}, {"title": "BUYS", "type": "Youth Summit", "organisation": "Bangladesh University Youth Summit", "duration": "", "description": "", "image": "images/seminar-buys.webp"}], "education": [{"institution": "University of Dhaka", "degree": "Bachelor of Science (BSc) in Computer Science and Engineering (CSE)", "duration": "2024–2028", "result": "Currently studying"}, {"institution": "Dhaka College", "degree": "Higher Secondary Certificate (HSC) • Science Group", "duration": "2023", "result": "GPA 5.00"}, {"institution": "Government Laboratory High School", "degree": "Secondary School Certificate (SSC) • Science Group", "duration": "2021", "result": "GPA 5.00"}], "skills": [{"category": "Programming", "items": ["Python", "JavaScript", "C", "C++"]}, {"category": "Web Development", "items": ["React", "Node.js", "HTML", "CSS", "Responsive Web Design"]}, {"category": "Software & Tools", "items": ["Visual Studio Code", "Git", "GitHub", "Figma", "MySQL"]}, {"category": "Professional Skills", "items": ["Problem-solving", "Teamwork", "Communication", "Time management", "Critical thinking"]}], "achievements": [{"title": "University Programming Contest — Top 20 Finalist", "year": "2025"}, {"title": "Inter-College Science & Technology Fair — Project Presentation Award", "year": "2023"}, {"title": "HSC Academic Result — GPA 5.00 (Science)", "year": "2023"}, {"title": "SSC Academic Result — GPA 5.00 (Science)", "year": "2021"}], "text": {"Home": "Home", "Education": "Education", "Skills": "Skills", "Experience": "Experience", "Achievements": "Achievements", "Projects": "Projects", "Seminars": "Seminars", "Contact": "Contact", "Admin": "Admin", "Download CV": "Download CV", "Admin Login": "Admin Login", "Hello, I'm": "Hello, I'm", "Core Stack & Software": "Core Stack & Software", "View My Work": "View My Work", "https://www.linkedin.com/in/nafis-rahman-demo": "https://www.linkedin.com/in/nafis-rahman-demo", "https://github.com/nafis-rahman-demo": "https://github.com/nafis-rahman-demo", "https://www.facebook.com/nafis.rahman.demo": "https://www.facebook.com/nafis.rahman.demo", "https://www.instagram.com/nafis.rahman.demo": "https://www.instagram.com/nafis.rahman.demo", "https://nafisrahman.example.com": "https://nafisrahman.example.com", "Full Stack": "Full Stack", "Developer & Builder": "Developer & Builder", "BSc in CSE, Univ. of Dhaka": "BSc in CSE, Univ. of Dhaka", "SSC & HSC (Science)": "SSC & HSC (Science)", "3 Projects": "3 Projects", "Live & Open Source": "Live & Open Source", "01 — Education": "01 — Education", "University, college, and school academic background.": "University, college, and school academic background.", "Studying core computer science, algorithms, databases, and full-stack software engineering.": "Studying core computer science, algorithms, databases, and full-stack software engineering.", "02 — Skills & Software": "02 — Skills & Software", "Skills & Software": "Skills & Software", "Languages, frameworks, software tools, and core strengths.": "Languages, frameworks, software tools, and core strengths.", "04 — Achievements & Certifications": "04 — Achievements & Certifications", "Achievements & Certifications": "Achievements & Certifications", "Certifications": "Certifications", "freeCodeCamp": "freeCodeCamp", "Online Course": "Online Course", "2024": "2024", "05 — Featured Projects": "05 — Featured Projects", "Featured Projects": "Featured Projects", "Selected full-stack and front-end builds with short overviews.": "Selected full-stack and front-end builds with short overviews.", "Role:": "Role:", "Live Demo": "Live Demo", "Source Code": "Source Code", "06 — Seminars Attended": "06 — Seminars Attended", "Seminars Attended": "Seminars Attended", "Forums and summits I have attended.": "Forums and summits I have attended.", "07 — Let's Build Something Meaningful.": "07 — Let's Build Something Meaningful.", "Let's Build Something Meaningful.": "Let's Build Something Meaningful.", "Have an opportunity, project idea, or collaboration in mind? Send a message below.": "Have an opportunity, project idea, or collaboration in mind? Send a message below.", "Email": "Email", "Phone": "Phone", "WhatsApp": "WhatsApp", "Location": "Location", "Your Name": "Your Name", "Your Email": "Your Email", "Subject": "Subject", "Your Message": "Your Message", "Send Message": "Send Message", "Prototype form (demo preview only)": "Prototype form (demo preview only)", "Thank you! Your message preview has been recorded in this interactive prototype.": "Thank you! Your message preview has been recorded in this interactive prototype.", "Designed with care by SRA Digital.": "Designed with care by SRA Digital.", "> Hello, I'm": "> Hello, I'm", "nafis@du-cse:~": "nafis@du-cse:~", "01": "01", "2028": "2028", "02": "02", "03": "03", "04": "04", "05": "05", "campusconnect.app": "campusconnect.app", "greensteps.eco": "greensteps.eco", "studymate.dev": "studymate.dev", "06": "06", "seminar/bunmun": "seminar/bunmun", "seminar/bupf": "seminar/bupf", "seminar/buys": "seminar/buys", "07": "07", "Category": "Category", "Role": "Role", "Stack": "Stack", "Participation": "Participation", "Attended": "Attended", "01 / Education": "01 / Education", "02 / Skills & Software": "02 / Skills & Software", "04 / Achievements & Certifications": "04 / Achievements & Certifications", "05 / Featured Projects": "05 / Featured Projects", "06 / Seminars Attended": "06 / Seminars Attended", "Skills &": "Skills &", "Software": "Software", "Experience &": "Experience &", "Achievements &": "Achievements &", "Featured": "Featured", "Let's Build Something": "Let's Build Something", "Meaningful.": "Meaningful."}};
+
+      const db = window.supabase.createClient(window.SUPABASE_URL, window.SUPABASE_ANON_KEY);
+      const esc = v => JSON.parse(JSON.stringify(v), (k, x) => typeof x === 'string' ? x.replace(/[&<>"']/g, c => '&#' + c.charCodeAt(0) + ';') : x);
+      const loadState = () => JSON.parse(JSON.stringify(DEFAULT_STATE));
+
+      async function uploadImage(file, done) {
+        showToast('Uploading photo…');
+        const path = Date.now() + '-' + file.name.replace(/[^\w.-]/g, '_');
+        const { error } = await db.storage.from('portfolio').upload(path, file);
+        if (error) return showToast('Upload failed: ' + error.message);
+        done(db.storage.from('portfolio').getPublicUrl(path).data.publicUrl);
+        showToast('Photo uploaded. Save to publish it.');
+      }
+
+      let state = loadState();
+      let customProjectImage = '';
+      let customSeminarImage = '';
+
+      async function saveState(message) {
+        const { data, error } = await db.from('portfolio_content')
+          .update({ data: state, updated_at: new Date().toISOString() }).eq('id', 'main').select('id');
+        if (error || !data.length) return showToast('Save failed: ' + (error ? error.message : 'log in as admin again.'));
+        showToast(message || 'Changes saved.');
+      }
+
+      function showToast(msg) {
+        const toast = document.getElementById('toast');
+        const toastMsg = document.getElementById('toast-message');
+        toastMsg.textContent = msg;
+        toast.classList.remove('hidden');
+        clearTimeout(window.__toastTimer);
+        window.__toastTimer = setTimeout(() => toast.classList.add('hidden'), 2800);
+      }
+
+      // Navigation & Tabs
+      const TAB_TITLES = {
+        overview: 'Overview & Themes',
+        profile: 'Profile & Bio',
+        projects: 'Projects Manager',
+        seminars: 'Seminars & Events',
+        education: 'Education & Skills',
+        achievements: 'Achievements & Inbox',
+        text: 'Site text & links'
+      };
+
+      function switchTab(tabId) {
+        document.querySelectorAll('.tab-panel').forEach(p => {
+          p.classList.add('hidden');
+          p.classList.remove('flex');
+        });
+        const target = document.getElementById('tab-' + tabId);
+        if (target) {
+          target.classList.remove('hidden');
+          target.classList.add('flex');
+        }
+        document.getElementById('page-title').textContent = TAB_TITLES[tabId] || 'Dashboard';
+
+        document.querySelectorAll('.nav-tab-btn').forEach(btn => {
+          const active = btn.dataset.tab === tabId;
+          btn.classList.toggle('bg-primary', active);
+          btn.classList.toggle('text-on-primary', active);
+          btn.classList.toggle('text-on-surface-variant', !active);
+          btn.classList.toggle('hover:bg-surface-container-low', !active);
+        });
+
+        document.querySelectorAll('.mobile-tab-btn').forEach(btn => {
+          const active = btn.dataset.tab === tabId;
+          btn.classList.toggle('bg-primary', active);
+          btn.classList.toggle('text-on-primary', active);
+          btn.classList.toggle('bg-surface-container-low', !active);
+          btn.classList.toggle('text-on-surface-variant', !active);
+        });
+
+        closeDrawer();
+      }
+
+      function openDrawer() {
+        const sidebar = document.getElementById('admin-sidebar');
+        const backdrop = document.getElementById('drawer-backdrop');
+        sidebar.classList.remove('hidden');
+        sidebar.classList.add('flex');
+        backdrop.classList.remove('hidden');
+      }
+
+      function closeDrawer() {
+        const sidebar = document.getElementById('admin-sidebar');
+        const backdrop = document.getElementById('drawer-backdrop');
+        if (window.innerWidth < 1024) {
+          sidebar.classList.add('hidden');
+          sidebar.classList.remove('flex');
+        }
+        backdrop.classList.add('hidden');
+      }
+
+      document.getElementById('open-drawer-btn').addEventListener('click', openDrawer);
+      document.getElementById('close-drawer-btn').addEventListener('click', closeDrawer);
+      document.getElementById('drawer-backdrop').addEventListener('click', closeDrawer);
+
+      document.querySelectorAll('.nav-tab-btn, .mobile-tab-btn').forEach(btn => {
+        btn.addEventListener('click', () => switchTab(btn.dataset.tab));
+      });
+      document.querySelectorAll('[data-jump]').forEach(btn => {
+        btn.addEventListener('click', () => switchTab(btn.dataset.jump));
+      });
+
+      // Render Themes
+      function renderThemes() {
+        const grid = document.getElementById('theme-grid');
+        const activeThemeObj = THEMES.find(t => t.id === state.activeTheme) || THEMES[0];
+        document.getElementById('sidebar-active-theme').textContent = `${activeThemeObj.num}. ${activeThemeObj.name}`;
+        document.getElementById('kpi-active-theme').textContent = `${activeThemeObj.num}. ${activeThemeObj.name}`;
+        document.getElementById('sidebar-preview-link').href = activeThemeObj.href;
+
+        grid.innerHTML = THEMES.map(t => {
+          const isActive = t.id === state.activeTheme;
+          return `
+            <div class="rounded-lg border ${isActive ? 'border-primary bg-surface-container-low' : 'border-outline bg-surface'} p-3.5 flex flex-col justify-between gap-3">
+              <div class="flex items-start justify-between gap-2">
+                <div class="min-w-0">
+                  <p class="font-label text-label-sm text-on-surface-variant">${t.num} • ${t.subtitle}</p>
+                  <p class="font-headline text-title-md text-on-surface truncate">${t.name}</p>
+                </div>
+                <div class="flex items-center gap-1 shrink-0 pt-0.5">
+                  ${t.colors.map(c => `<span class="w-3 h-3 rounded-full border border-outline" style="background-color: ${c};"></span>`).join('')}
+                </div>
+              </div>
+              <div class="flex items-center justify-between gap-2 pt-1">
+                <button type="button" data-activate-theme="${t.id}" class="flex-1 rounded-md px-2.5 py-1.5 font-label text-label-sm ${isActive ? 'bg-primary text-on-primary' : 'border border-outline bg-surface text-on-surface hover:bg-surface-container-low'}">
+                  ${isActive ? 'Active Theme' : 'Activate'}
+                </button>
+                <a href="${t.href}" class="rounded-md border border-outline bg-surface px-2.5 py-1.5 font-label text-label-sm text-on-surface-variant hover:text-on-surface" title="Preview ${t.name}">
+                  Preview
+                </a>
+              </div>
+            </div>
+          `;
+        }).join('');
+
+        grid.querySelectorAll('[data-activate-theme]').forEach(btn => {
+          btn.addEventListener('click', () => {
+            state.activeTheme = btn.dataset.activateTheme;
+            renderThemes();
+            const chosen = THEMES.find(t => t.id === state.activeTheme);
+            saveState(`Switched active theme to ${chosen.num}. ${chosen.name}`);
+          });
+        });
+      }
+
+      // Render Profile
+      function renderProfile() {
+        const p = state.person;
+        document.getElementById('input-name').value = p.name;
+        document.getElementById('input-title').value = p.title;
+        document.getElementById('input-department').value = p.department;
+        document.getElementById('input-university').value = p.university;
+        document.getElementById('input-availability').value = p.availability;
+        document.getElementById('input-location').value = p.location;
+        document.getElementById('input-email').value = p.email;
+        document.getElementById('input-phone').value = p.phone;
+        document.getElementById('input-cv').value = p.cvUrl;
+        document.getElementById('input-motto').value = p.motto;
+        document.getElementById('profile-portrait-preview').src = p.portrait;
+
+        const stackList = document.getElementById('hero-stack-list');
+        stackList.innerHTML = esc(p.heroStack).map((item, idx) => `
+          <span class="inline-flex items-center gap-1.5 rounded-full bg-surface-container-low border border-outline px-3 py-1 font-label text-label-sm text-on-surface">
+            <span>${item}</span>
+            <button type="button" data-remove-stack="${idx}" class="text-on-surface-variant hover:text-on-surface" aria-label="Remove ${item}">&times;</button>
+          </span>
+        `).join('');
+
+        stackList.querySelectorAll('[data-remove-stack]').forEach(btn => {
+          btn.addEventListener('click', () => {
+            state.person.heroStack.splice(Number(btn.dataset.removeStack), 1);
+            renderProfile();
+          });
+        });
+      }
+
+      document.getElementById('add-stack-btn').addEventListener('click', () => {
+        const input = document.getElementById('new-stack-input');
+        const val = input.value.trim();
+        if (val) {
+          state.person.heroStack.push(val);
+          input.value = '';
+          renderProfile();
+        }
+      });
+
+      document.querySelectorAll('.portrait-pick').forEach(btn => {
+        btn.addEventListener('click', () => {
+          state.person.portrait = btn.dataset.portrait;
+          document.getElementById('profile-portrait-preview').src = state.person.portrait;
+          document.querySelectorAll('.portrait-pick').forEach(b => {
+            b.classList.remove('border-2', 'border-primary');
+            b.classList.add('border', 'border-outline');
+          });
+          btn.classList.remove('border', 'border-outline');
+          btn.classList.add('border-2', 'border-primary');
+        });
+      });
+
+      document.getElementById('upload-portrait-input').addEventListener('change', (e) => {
+        const file = e.target.files[0];
+        if (!file) return;
+        uploadImage(file, url => {
+          state.person.portrait = url;
+          document.getElementById('profile-portrait-preview').src = url;
+          showToast('Portrait preview updated.');
+        });
+      });
+
+      // Render Projects
+      function renderProjects() {
+        document.getElementById('kpi-projects-count').textContent = String(state.projects.length);
+        const grid = document.getElementById('projects-grid');
+        grid.innerHTML = esc(state.projects).map((proj, idx) => `
+          <article class="rounded-xl bg-surface border border-outline overflow-hidden flex flex-col justify-between">
+            <div>
+              <img src="${proj.image}" alt="${proj.title}" width="400" height="220" class="w-full h-44 object-cover border-b border-outline" />
+              <div class="p-4 flex flex-col gap-2">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="font-label text-label-sm text-primary">${proj.category}</span>
+                </div>
+                <h3 class="font-headline text-title-md text-on-surface">${proj.title}</h3>
+                <p class="font-label text-label-sm text-on-surface-variant">${proj.role}</p>
+                <p class="font-body text-body-sm text-on-surface-variant">${proj.description}</p>
+                <div class="flex flex-wrap gap-1.5 pt-1">
+                  ${proj.stack.map(s => `<span class="rounded-md bg-surface-container-low px-2 py-0.5 font-label text-label-sm text-on-surface">${s}</span>`).join('')}
+                </div>
+              </div>
+            </div>
+            <div class="px-4 py-3 border-t border-outline bg-surface-container-low flex items-center justify-between gap-2">
+              <button type="button" data-edit-proj="${idx}" class="font-label text-label-sm text-primary hover:underline">Edit Details</button>
+              <button type="button" data-del-proj="${idx}" class="font-label text-label-sm text-on-surface-variant hover:text-on-surface">Remove</button>
+            </div>
+          </article>
+        `).join('');
+
+        grid.querySelectorAll('[data-edit-proj]').forEach(btn => {
+          btn.addEventListener('click', () => {
+            const idx = Number(btn.dataset.editProj);
+            const p = state.projects[idx];
+            document.getElementById('proj-edit-index').value = idx;
+            document.getElementById('project-form-title').textContent = 'Edit Project';
+            document.getElementById('proj-title').value = p.title;
+            document.getElementById('proj-category').value = p.category;
+            document.getElementById('proj-role').value = p.role;
+            document.getElementById('proj-stack').value = p.stack.join(', ');
+            document.getElementById('proj-demo').value = p.liveDemo || '';
+            document.getElementById('proj-code').value = p.sourceCode || '';
+            document.getElementById('proj-desc').value = p.description;
+            customProjectImage = p.image;
+            document.getElementById('project-form').classList.remove('hidden');
+          });
+        });
+
+        grid.querySelectorAll('[data-del-proj]').forEach(btn => {
+          btn.addEventListener('click', () => {
+            state.projects.splice(Number(btn.dataset.delProj), 1);
+            renderProjects();
+            saveState('Project removed.');
+          });
+        });
+      }
+
+      document.getElementById('toggle-project-form-btn').addEventListener('click', () => {
+        document.getElementById('project-form').reset();
+        document.getElementById('proj-edit-index').value = '-1';
+        document.getElementById('project-form-title').textContent = 'Add New Project';
+        customProjectImage = '';
+        document.getElementById('project-form').classList.toggle('hidden');
+      });
+
+      document.getElementById('cancel-project-btn').addEventListener('click', () => {
+        document.getElementById('project-form').classList.add('hidden');
+      });
+
+      document.getElementById('proj-image-upload').addEventListener('change', (e) => {
+        const file = e.target.files[0];
+        if (!file) return;
+        uploadImage(file, url => {
+          customProjectImage = url;
+          showToast('Project photo attached.');
+        });
+      });
+
+      document.getElementById('project-form').addEventListener('submit', (e) => {
+        e.preventDefault();
+        const idx = Number(document.getElementById('proj-edit-index').value);
+        const item = {
+          title: document.getElementById('proj-title').value.trim(),
+          category: document.getElementById('proj-category').value.trim(),
+          role: document.getElementById('proj-role').value.trim(),
+          stack: document.getElementById('proj-stack').value.split(',').map(s => s.trim()).filter(Boolean),
+          liveDemo: document.getElementById('proj-demo').value.trim(),
+          sourceCode: document.getElementById('proj-code').value.trim(),
+          description: document.getElementById('proj-desc').value.trim(),
+          image: customProjectImage || document.getElementById('proj-image-select').value
+        };
+        if (idx >= 0) {
+          state.projects[idx] = item;
+        } else {
+          state.projects.unshift(item);
+        }
+        document.getElementById('project-form').classList.add('hidden');
+        renderProjects();
+        saveState('Project saved.');
+      });
+
+      // Render Seminars & Events
+      function renderSeminars() {
+        document.getElementById('kpi-seminars-count').textContent = String(state.seminars.length);
+        const list = document.getElementById('seminars-list');
+        list.innerHTML = esc(state.seminars).map((sem, idx) => `
+          <article class="rounded-xl bg-surface border border-outline p-4 flex flex-col sm:flex-row gap-4 items-start">
+            <img src="${sem.image}" alt="${sem.title}" width="160" height="112" class="w-full sm:w-40 h-36 sm:h-28 rounded-lg object-cover border border-outline shrink-0" />
+            <div class="flex-1 min-w-0 flex flex-col gap-1.5">
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <div class="flex items-center gap-2">
+                  <span class="rounded-full bg-surface-container-low border border-outline px-2.5 py-0.5 font-label text-label-sm text-primary">${sem.type}</span>
+                  <span class="font-label text-label-sm text-on-surface-variant">${sem.duration}</span>
+                </div>
+                <div class="flex items-center gap-3">
+                  <button type="button" data-edit-sem="${idx}" class="font-label text-label-sm text-primary hover:underline">Edit</button>
+                  <button type="button" data-del-sem="${idx}" class="font-label text-label-sm text-on-surface-variant hover:text-on-surface">Remove</button>
+                </div>
+              </div>
+              <h3 class="font-headline text-title-md text-on-surface">${sem.title}</h3>
+              <p class="font-label text-label-sm text-on-surface-variant">${sem.organisation}</p>
+              <p class="font-body text-body-sm text-on-surface-variant">${sem.description}</p>
+            </div>
+          </article>
+        `).join('');
+
+        list.querySelectorAll('[data-edit-sem]').forEach(btn => {
+          btn.addEventListener('click', () => {
+            const idx = Number(btn.dataset.editSem);
+            const s = state.seminars[idx];
+            document.getElementById('sem-edit-index').value = idx;
+            document.getElementById('seminar-form-title').textContent = 'Edit Seminar / Event';
+            document.getElementById('sem-title').value = s.title;
+            document.getElementById('sem-org').value = s.organisation;
+            document.getElementById('sem-type').value = s.type;
+            document.getElementById('sem-date').value = s.duration;
+            document.getElementById('sem-desc').value = s.description;
+            document.getElementById('sem-photo-preview').src = s.image;
+            customSeminarImage = s.image;
+            document.getElementById('seminar-form').classList.remove('hidden');
+          });
+        });
+
+        list.querySelectorAll('[data-del-sem]').forEach(btn => {
+          btn.addEventListener('click', () => {
+            state.seminars.splice(Number(btn.dataset.delSem), 1);
+            renderSeminars();
+            saveState('Seminar entry removed.');
+          });
+        });
+      }
+
+      document.getElementById('toggle-seminar-form-btn').addEventListener('click', () => {
+        document.getElementById('seminar-form').reset();
+        document.getElementById('sem-edit-index').value = '-1';
+        document.getElementById('seminar-form-title').textContent = 'Add Seminar or Event';
+        customSeminarImage = '';
+        document.getElementById('sem-photo-preview').src = document.getElementById('sem-image-select').value;
+        document.getElementById('seminar-form').classList.toggle('hidden');
+      });
+
+      document.getElementById('cancel-seminar-btn').addEventListener('click', () => {
+        document.getElementById('seminar-form').classList.add('hidden');
+      });
+
+      document.getElementById('sem-image-select').addEventListener('change', (e) => {
+        customSeminarImage = '';
+        document.getElementById('sem-photo-preview').src = e.target.value;
+      });
+
+      document.getElementById('sem-image-upload').addEventListener('change', (e) => {
+        const file = e.target.files[0];
+        if (!file) return;
+        uploadImage(file, url => {
+          customSeminarImage = url;
+          document.getElementById('sem-photo-preview').src = url;
+          showToast('Event photo ready.');
+        });
+      });
+
+      document.getElementById('seminar-form').addEventListener('submit', (e) => {
+        e.preventDefault();
+        const idx = Number(document.getElementById('sem-edit-index').value);
+        const item = {
+          title: document.getElementById('sem-title').value.trim(),
+          organisation: document.getElementById('sem-org').value.trim(),
+          type: document.getElementById('sem-type').value,
+          duration: document.getElementById('sem-date').value.trim(),
+          description: document.getElementById('sem-desc').value.trim(),
+          image: customSeminarImage || document.getElementById('sem-image-select').value
+        };
+        if (idx >= 0) {
+          state.seminars[idx] = item;
+        } else {
+          state.seminars.unshift(item);
+        }
+        document.getElementById('seminar-form').classList.add('hidden');
+        renderSeminars();
+        saveState('Seminar / event saved.');
+      });
+
+      // Render Education & Skills
+      function renderEducationAndSkills() {
+        const eduList = document.getElementById('education-list');
+        eduList.innerHTML = esc(state.education).map((e, idx) => `
+          <div class="rounded-lg border border-outline bg-surface-container-low p-3.5 flex items-start justify-between gap-2">
+            <div class="min-w-0">
+              <p class="font-headline text-title-md text-on-surface">${e.institution}</p>
+              <p class="font-body text-body-sm text-on-surface-variant">${e.degree}</p>
+              <p class="font-label text-label-sm text-primary pt-1">${e.duration} • ${e.result}</p>
+            </div>
+            <button type="button" data-edit="edu:${idx}" class="font-label text-label-sm text-primary">Edit</button><button type="button" data-del-edu="${idx}" class="font-label text-label-sm text-on-surface-variant hover:text-on-surface shrink-0">Remove</button>
+          </div>
+        `).join('');
+
+        eduList.querySelectorAll('[data-del-edu]').forEach(btn => {
+          btn.addEventListener('click', () => {
+            state.education.splice(Number(btn.dataset.delEdu), 1);
+            renderEducationAndSkills();
+            saveState('Education entry removed.');
+          });
+        });
+
+        const skillsList = document.getElementById('skills-list');
+        skillsList.innerHTML = esc(state.skills).map((cat, cIdx) => `
+          <div class="rounded-lg border border-outline bg-surface-container-low p-3.5 flex flex-col gap-2">
+            <p class="font-label text-label-lg text-on-surface">${cat.category}</p>
+            <div class="flex flex-wrap gap-1.5">
+              ${cat.items.map((item, iIdx) => `
+                <span class="inline-flex items-center gap-1 rounded-md bg-surface border border-outline px-2.5 py-1 font-label text-label-sm text-on-surface">
+                  <span>${item}</span>
+                  <button type="button" data-del-skill="${cIdx}:${iIdx}" class="text-on-surface-variant hover:text-on-surface">&times;</button>
+                </span>
+              `).join('')}
+            </div>
+            <input data-add-skill="${cIdx}" placeholder="Add skill, press Enter" class="rounded-lg border-outline bg-surface font-body text-body-sm">
+          </div>
+        `).join('');
+
+        skillsList.querySelectorAll('[data-del-skill]').forEach(btn => {
+          btn.addEventListener('click', () => {
+            const [cIdx, iIdx] = btn.dataset.delSkill.split(':').map(Number);
+            state.skills[cIdx].items.splice(iIdx, 1);
+            renderEducationAndSkills();
+          });
+        });
+      }
+
+      document.getElementById('toggle-edu-form-btn').addEventListener('click', () => {
+        document.getElementById('edu-form').classList.toggle('hidden');
+      });
+
+      document.getElementById('edu-form').addEventListener('submit', (e) => {
+        e.preventDefault();
+        put(state.education, 'edu', {
+          institution: document.getElementById('edu-inst').value.trim(),
+          degree: document.getElementById('edu-deg').value.trim(),
+          duration: document.getElementById('edu-dur').value.trim(),
+          result: document.getElementById('edu-res').value.trim() || 'Completed'
+        });
+        e.target.reset();
+        e.target.classList.add('hidden');
+        renderEducationAndSkills();
+        saveState('Education entry added.');
+      });
+
+      // Render Achievements
+      function renderAchievements() {
+        const list = document.getElementById('achievements-list');
+        list.innerHTML = esc(state.achievements).map((a, idx) => `
+          <div class="rounded-lg border border-outline bg-surface-container-low px-3.5 py-2.5 flex items-center justify-between gap-2">
+            <div class="min-w-0">
+              <p class="font-body text-body-sm text-on-surface">${a.title}</p>
+              <p class="font-label text-label-sm text-primary">${a.year}</p>
+            </div>
+            <button type="button" data-edit="ach:${idx}" class="font-label text-label-sm text-primary">Edit</button><button type="button" data-del-ach="${idx}" class="font-label text-label-sm text-on-surface-variant hover:text-on-surface shrink-0">Remove</button>
+          </div>
+        `).join('');
+
+        list.querySelectorAll('[data-del-ach]').forEach(btn => {
+          btn.addEventListener('click', () => {
+            state.achievements.splice(Number(btn.dataset.delAch), 1);
+            renderAchievements();
+          });
+        });
+      }
+
+      document.getElementById('ach-form').addEventListener('submit', (e) => {
+        e.preventDefault();
+        put(state.achievements, 'ach', {
+          title: document.getElementById('ach-title').value.trim(),
+          year: document.getElementById('ach-year').value.trim()
+        });
+        e.target.reset();
+        renderAchievements();
+        saveState('Achievement added.');
+      });
+
+      // Save All Button
+      document.getElementById('save-all-btn').addEventListener('click', () => {
+        state.person.name = document.getElementById('input-name').value.trim() || state.person.name;
+        state.person.title = document.getElementById('input-title').value.trim() || state.person.title;
+        state.person.department = document.getElementById('input-department').value.trim() || state.person.department;
+        state.person.university = document.getElementById('input-university').value.trim() || state.person.university;
+        state.person.availability = document.getElementById('input-availability').value.trim() || state.person.availability;
+        state.person.location = document.getElementById('input-location').value.trim() || state.person.location;
+        state.person.email = document.getElementById('input-email').value.trim() || state.person.email;
+        state.person.phone = document.getElementById('input-phone').value.trim() || state.person.phone;
+        state.person.cvUrl = document.getElementById('input-cv').value.trim() || state.person.cvUrl;
+        state.person.motto = document.getElementById('input-motto').value.trim() || state.person.motto;
+        saveState('All portfolio changes saved.');
+      });
+
+      document.getElementById('reset-demo-btn').addEventListener('click', () => {
+        if (!confirm('Replace all saved content with the demo defaults?')) return;
+        state = loadState();
+        renderAll();
+        saveState('Demo defaults restored.');
+      });
+
+      document.getElementById('export-json-btn').addEventListener('click', () => {
+        const json = JSON.stringify(state, null, 2);
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(json).then(() => showToast('Portfolio JSON copied to clipboard.')).catch(() => showToast('JSON prepared in memory.'));
+        } else {
+          showToast('JSON prepared in memory.');
+        }
+      });
+
+      function renderText() {
+        document.getElementById('text-list').replaceChildren(...Object.entries(state.text).map(([k, v]) => {
+          const l = document.createElement('label'), t = document.createElement('textarea');
+          l.className = 'flex flex-col gap-1.5 font-label text-label-sm';
+          t.className = 'rounded-lg border-outline bg-surface font-body text-body-sm';
+          t.rows = 1; t.value = v; t.oninput = () => { state.text[k] = t.value; };
+          l.append(k, t);
+          return l;
+        }));
+      }
+
+      const editing = { edu: -1, ach: -1 };
+      const put = (list, key, item) => { list.splice(Math.max(editing[key], 0), editing[key] < 0 ? 0 : 1, item); editing[key] = -1; };
+      document.addEventListener('click', e => {
+        const b = e.target.closest('[data-edit]');
+        if (!b) return;
+        const [key, i] = b.dataset.edit.split(':');
+        const x = state[key === 'edu' ? 'education' : 'achievements'][i];
+        editing[key] = +i;
+        const ids = key === 'edu' ? { 'edu-inst': x.institution, 'edu-deg': x.degree, 'edu-dur': x.duration, 'edu-res': x.result } : { 'ach-title': x.title, 'ach-year': x.year };
+        for (const id in ids) document.getElementById(id).value = ids[id];
+        document.getElementById(key + '-form').classList.remove('hidden');
+      });
+      document.addEventListener('keydown', e => {
+        const i = e.target.dataset.addSkill;
+        if (i === undefined || e.key !== 'Enter' || !e.target.value.trim()) return;
+        state.skills[i].items.push(e.target.value.trim());
+        renderEducationAndSkills();
+      });
+
+      function renderAll() {
+        renderText();
+        renderThemes();
+        renderProfile();
+        renderProjects();
+        renderSeminars();
+        renderEducationAndSkills();
+        renderAchievements();
+      }
+
+      const gate = document.getElementById('login-gate');
+      const fail = m => { document.getElementById('login-error').textContent = m; };
+      async function enter() {
+        const { data: ok } = await db.rpc('is_admin');
+        if (!ok) { await db.auth.signOut(); return fail('This account is not an admin.'); }
+        const { data, error } = await db.from('portfolio_content').select('data').eq('id', 'main').single();
+        if (error) return fail(error.message);
+        state = data.data;
+        renderAll();
+        gate.style.display = 'none';
+      }
+      document.getElementById('login-form').addEventListener('submit', async e => {
+        e.preventDefault();
+        fail('');
+        const user = document.getElementById('login-user').value.trim().toLowerCase();
+        const password = document.getElementById('login-pass').value;
+        const { error } = await db.auth.signInWithPassword({ email: user + '@nafisrahman.example.com', password });
+        if (error) return fail('Login failed: ' + error.message);
+        enter();
+      });
+      document.getElementById('logout-btn').addEventListener('click', async () => { await db.auth.signOut(); location.reload(); });
+      db.auth.getSession().then(({ data }) => { if (data.session) enter(); });
+    })();
+  </script>
+
+
+</body></html>
