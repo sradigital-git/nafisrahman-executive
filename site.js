@@ -18,7 +18,7 @@ form.addEventListener('submit', async e => {
   e.preventDefault();
   status.classList.remove('hidden'); status.textContent = 'Signing in…';
   const { error } = await db.auth.signInWithPassword({ email: user.value.trim().toLowerCase() + '@nafisrahman.example.com', password: pass.value });
-  if (error) status.textContent = 'Login failed: ' + error.message; else location.href = 'admin.html';
+  if (error) status.textContent = 'Login failed: ' + error.message; else { status.textContent = 'Signed in. Opening dashboard…'; form.querySelectorAll('input,button').forEach(x => x.disabled = true); location.href = 'admin.html'; }
 });
 
 const { data: row } = await db.from('portfolio_content').select('data').eq('id', 'main').single();
@@ -62,7 +62,7 @@ function list(root, o, n, key) {
     fill(el, map);
   });
 }
-const exp = x => /competition|volunteer|work|practice/i.test(x.type);
+const exp = x => /experience|competition|volunteer|work|practice/i.test(x.type);
 list($('education'), O.education, d.education, 'institution');
 list($('experience'), O.seminars.filter(exp), d.seminars.filter(exp), 'title');
 list($('seminars'), O.seminars.filter(x => !exp(x)), d.seminars.filter(x => !exp(x)), 'title');
