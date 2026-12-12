@@ -122,6 +122,7 @@
           <button type="button" data-tab="contact" class="nav-tab-btn flex items-center gap-3 w-full rounded-lg px-3 py-2.5 text-left font-label text-label-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors duration-state-change">
             <span class="material-symbols-outlined text-xl">mail</span>
             <span>Contact</span>
+            <span id="inbox-badge" style="display:none;margin-left:auto" class="rounded-full bg-primary text-on-primary px-2 text-label-sm"></span>
           </button>
           <div class="my-2 border-t border-outline"></div>
           <button type="button" data-tab="theme" class="nav-tab-btn flex items-center gap-3 w-full rounded-lg px-3 py-2.5 text-left font-label text-label-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors duration-state-change">
@@ -666,25 +667,14 @@
             <!-- Contact Inquiries Inbox -->
             <div class="rounded-xl bg-surface border border-outline p-5 flex flex-col gap-gutter-md">
               <div class="flex items-center justify-between gap-2">
-                <h2 class="font-headline text-title-lg text-on-surface">Recent Contact Inquiries</h2>
-                <span class="rounded-full bg-primary px-2.5 py-0.5 font-label text-label-sm text-on-primary">2 New</span>
+                <h2 class="font-headline text-title-lg text-on-surface">Messages</h2>
+                <div class="flex items-center gap-2">
+                  <span id="inbox-count" class="rounded-full bg-primary px-2.5 py-0.5 font-label text-label-sm text-on-primary">0 new</span>
+                  <button id="inbox-refresh" type="button" class="font-label text-label-sm text-primary hover:underline">Refresh</button>
+                </div>
               </div>
-              <div class="flex flex-col gap-3">
-                <article class="rounded-lg border border-outline bg-surface-container-low p-3.5 flex flex-col gap-1.5">
-                  <div class="flex items-center justify-between gap-2">
-                    <span class="font-label text-label-lg text-on-surface">Tanvir Ahmed • Tech Lead</span>
-                    <span class="font-label text-label-sm text-on-surface-variant">2h ago</span>
-                  </div>
-                  <p class="font-body text-body-sm text-on-surface-variant break-words">Saw your CampusConnect project. Would love to discuss a summer Full Stack internship with our engineering team.</p>
-                </article>
-                <article class="rounded-lg border border-outline bg-surface-container-low p-3.5 flex flex-col gap-1.5">
-                  <div class="flex items-center justify-between gap-2">
-                    <span class="font-label text-label-lg text-on-surface">DU CSE Tech Club</span>
-                    <span class="font-label text-label-sm text-on-surface-variant">Yesterday</span>
-                  </div>
-                  <p class="font-body text-body-sm text-on-surface-variant break-words">Invitation to speak at the upcoming Freshman Web Development Seminar next Thursday.</p>
-                </article>
-              </div>
+              <p class="font-body text-body-sm text-on-surface-variant">Messages sent through the contact form on any of your 8 websites.</p>
+              <div id="inbox-list" class="flex flex-col gap-3"></div>
             </div>
           </div>
         </section>
@@ -753,6 +743,40 @@
         theme: 'Theme', text: 'Site text & links'
       };
 
+
+      const h = v => String(v == null ? '' : v).replace(/[&<>"']/g, c => '&#' + c.charCodeAt(0) + ';');
+      async function loadInbox() {
+        const list = document.getElementById('inbox-list');
+        const { data, error } = await db.from('messages').select('*').order('created_at', { ascending: false }).limit(200);
+        if (error) { list.innerHTML = '<p class="font-body text-body-sm text-on-surface-variant">Could not load messages: ' + h(error.message) + '. Run messages.sql in Supabase if you have not yet.</p>'; return; }
+        const unread = data.filter(m => !m.is_read).length;
+        document.getElementById('inbox-count').textContent = unread + ' new';
+        const badge = document.getElementById('inbox-badge');
+        if (badge) { badge.textContent = unread; badge.style.display = unread ? '' : 'none'; }
+        list.innerHTML = data.length ? data.map(m => `
+          <article class="rounded-lg border border-outline ${m.is_read ? 'bg-surface' : 'bg-surface-container-low'} p-3.5 flex flex-col gap-1.5">
+            <div class="flex items-center justify-between gap-2">
+              <span class="font-label text-label-lg text-on-surface">${m.is_read ? '' : '● '}${h(m.name)}</span>
+              <span class="font-label text-label-sm text-on-surface-variant">${h(new Date(m.created_at).toLocaleString())}</span>
+            </div>
+            <a href="mailto:${h(m.email)}" class="font-label text-label-sm text-primary hover:underline break-all">${h(m.email)}</a>
+            <p class="font-label text-label-sm text-on-surface">${h(m.subject)}</p>
+            <p class="font-body text-body-sm text-on-surface-variant break-words whitespace-pre-wrap">${h(m.message)}</p>
+            <div class="flex items-center gap-3 pt-1">
+              <button type="button" data-msg-read="${m.id}" data-to="${m.is_read ? 'false' : 'true'}" class="font-label text-label-sm text-primary hover:underline">${m.is_read ? 'Mark unread' : 'Mark read'}</button>
+              <button type="button" data-msg-del="${m.id}" class="font-label text-label-sm text-on-surface-variant hover:text-on-surface">Delete</button>
+            </div>
+          </article>`).join('') : '<p class="font-body text-body-sm text-on-surface-variant">No messages yet.</p>';
+        list.querySelectorAll('[data-msg-read]').forEach(b => b.addEventListener('click', async () => {
+          await db.from('messages').update({ is_read: b.dataset.to === 'true' }).eq('id', b.dataset.msgRead); loadInbox();
+        }));
+        list.querySelectorAll('[data-msg-del]').forEach(b => b.addEventListener('click', async () => {
+          if (!window.confirm('Delete this message?')) return;
+          await db.from('messages').delete().eq('id', b.dataset.msgDel); loadInbox();
+        }));
+      }
+      document.getElementById('inbox-refresh').addEventListener('click', loadInbox);
+
       function switchTab(tabId) {
         document.querySelectorAll('.tab-panel').forEach(p => {
           p.classList.add('hidden');
@@ -781,6 +805,7 @@
           btn.classList.toggle('text-on-surface-variant', !active);
         });
 
+        if (tabId === 'contact') loadInbox();
         closeDrawer();
       }
 
@@ -1305,6 +1330,7 @@
         state = data.data;
         renderAll();
         switchTab('home');
+        loadInbox();
         gate.style.display = 'none';
       }
       document.getElementById('login-form').addEventListener('submit', async e => {

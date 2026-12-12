@@ -21,9 +21,34 @@ form.addEventListener('submit', async e => {
   if (error) status.textContent = 'Login failed: ' + error.message; else { status.textContent = 'Signed in. Opening dashboard…'; form.querySelectorAll('input,button').forEach(x => x.disabled = true); location.href = 'admin.html'; }
 });
 
+const cf0 = $('contact-form');
+if (cf0) {
+  const cf = cf0.cloneNode(true); cf0.replaceWith(cf);
+  const ok = $('form-success'); let okPrev = null;
+  const trap = document.createElement('input');
+  trap.type = 'text'; trap.name = 'website'; trap.tabIndex = -1; trap.autocomplete = 'off';
+  trap.setAttribute('aria-hidden', 'true'); trap.style.cssText = 'position:absolute;left:-9999px;width:1px;height:1px;opacity:0';
+  cf.append(trap);
+  cf.addEventListener('submit', async e => {
+    e.preventDefault();
+    const f = cf.elements, btn = cf.querySelector('[type=submit]');
+    if (btn) btn.disabled = true;
+    let failed = false;
+    if (!trap.value) {
+      const { error } = await db.from('messages').insert({ name: f.name.value.trim(), email: f.email.value.trim(), subject: f.subject.value.trim(), message: f.message.value.trim() });
+      failed = !!error;
+    }
+    if (btn) btn.disabled = false;
+    if (ok) { if (failed) { if (okPrev === null) okPrev = ok.innerHTML; ok.textContent = 'Sorry, your message could not be sent. Please try again or email me directly.'; } else if (okPrev !== null) { ok.innerHTML = okPrev; okPrev = null; } ok.classList.remove('hidden'); }
+    if (!failed) cf.reset();
+  });
+}
+
 const { data: row } = await db.from('portfolio_content').select('data').eq('id', 'main').single();
 if (!row || !row.data.text) return;
 const d = row.data;
+const OLD = { 'Thank you! Your message preview has been recorded in this interactive prototype.': 'Thank you! Your message has been sent.', 'Prototype form (demo preview only)': 'Your message goes straight to my inbox.' };
+for (const k in OLD) if (d.text[k] === k) d.text[k] = OLD[k];
 const texts = root => { const w = document.createTreeWalker(root, 4), a = []; while (w.nextNode()) if (!w.currentNode.parentElement.closest('script,style,#admin-modal')) a.push(w.currentNode); return a; };
 const safe = v => /^\s*(javascript|data|vbscript):/i.test(v) ? '#' : v;
 function fill(root, map) {
