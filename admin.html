@@ -36,6 +36,19 @@
     }
     [hidden] { display: none !important; }
   </style>
+<style id="mobile-polish">
+/* Mobile polish: full-height on phones without a 1024px minimum, bigger tap targets, no iOS zoom on inputs */
+.min-h-screen{min-height:100vh;min-height:100dvh}
+#login-form{width:100%;max-width:360px}
+@media (max-width:640px){
+  input,select,textarea{font-size:16px!important}
+  .mobile-tab-btn{min-height:40px;padding-top:.5rem;padding-bottom:.5rem}
+  #toast{left:12px;right:12px;bottom:calc(env(safe-area-inset-bottom,0px) + 12px)}
+  button.font-label.text-label-sm{min-height:36px;padding-left:.625rem;padding-right:.625rem}
+  button[data-remove-stack],button[data-del-skill]{padding:8px 10px;margin:-8px -10px -8px -4px}
+  button.flex-1.rounded-md,a.rounded-md.border{min-height:40px}
+}
+</style>
 </head>
 <body class="bg-surface-container-low text-on-surface font-body antialiased selection:bg-primary selection:text-on-primary">
 <div id="login-gate" class="bg-surface-container-low" style="position:fixed;inset:0;z-index:100;display:flex;align-items:center;justify-content:center;padding:16px">
@@ -1349,4 +1362,8 @@
   </script>
 
 
+<script>
+/* keep the active tab in view in the horizontal tab strip on phones */
+document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('.mobile-tab-btn');if(b&&b.scrollIntoView)b.scrollIntoView({inline:'center',block:'nearest'})});
+</script>
 </body></html>
