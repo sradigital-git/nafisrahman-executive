@@ -144,7 +144,7 @@
   var tabs = document.createElement('nav');
   tabs.id = 'fit-tabs'; tabs.setAttribute('aria-label', 'Main menu');
   tabs.innerHTML = ids.map(function (id) { return '<a href="#' + id + '" data-p="' + id + '">' + LABEL[id] + '</a>'; }).join('');
-  bar.after(tabs);
+  header.appendChild(tabs); /* menu sits at the top, inside the header */
   var dotsEl = bar.querySelector('#fit-dots');
   dotsEl.innerHTML = ids.map(function (id) { return '<a href="#' + id + '" data-p="' + id + '" aria-label="' + LABEL[id] + '"><i></i></a>'; }).join('');
 
