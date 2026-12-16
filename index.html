@@ -123,6 +123,58 @@ body:has(#home.pl-current) #page-pager{padding-top:0!important;padding-bottom:4p
 body:has(#home.pl-current) #page-pager a{min-height:36px}
 }
 </style>
+<style id="mobile-pages">
+/* Phones: every other tab fits one screen. Cards that don't fit stacked become a swipe row. */
+html.mf body>footer,html.mf body>div:empty:not([id]):not([class*="fixed"]){display:none}
+html.mf main{min-height:0!important}
+html.mf main>div:not(#page-pager):not(.mf){display:none}
+html.mf main>section.mf{padding:8px 0!important;overflow:hidden;box-sizing:border-box}
+html.mf .mf-wrap{height:100%;display:flex!important;flex-direction:column;gap:8px!important;padding-left:14px!important;padding-right:14px!important;box-sizing:border-box;min-height:0}
+html.mf .mf-head{gap:2px!important;flex:none}
+html.mf .mf-head>span{font-size:12px;line-height:16px}
+html.mf .mf-head h2{font-size:19px!important;line-height:24px!important;margin:0}
+html.mf .mf-head>div{display:none}
+html.mf .mf-head p{font-size:12px!important;line-height:16px!important;margin:0}
+html.mf .mf-list{display:flex!important;flex-direction:column;gap:8px!important;flex:1;min-height:0;margin:0!important;padding:0!important;border:0!important}
+html.mf .mf-list .mf-flat{display:contents}
+html.mf .mf-list>*,html.mf .mf-list .mf-flat>*{min-width:0;flex:none;height:auto!important;padding-top:0;padding-left:0}
+html.mf .mf-list article{padding-top:8px!important;padding-bottom:8px!important}
+html.mf .mf-list article:not(:has(img)),html.mf .mf-list>div[class*="p-4"],html.mf .mf-list article>div:not(.mf-flat),html.mf form#contact-form{gap:6px!important}
+html.mf .mf-list [class*="p-4"]{padding:10px!important}
+html.mf .mf-list [class*="gap-gutter"]{gap:6px!important}
+html.mf .mf-list [class*="pb-3"]{padding-bottom:6px!important}
+html.mf .mf-list [class*="pt-3"]{padding-top:6px!important}
+html.mf .mf-list h3{font-size:15px!important;line-height:20px!important}
+html.mf .mf-list :is(p,li){font-size:12.5px!important;line-height:17px!important}
+html.mf .mf-list article>span[class*="absolute"]{display:none}
+html.mf .mf-list>:not(.mf-footer) img{height:17vh!important;width:100%;object-fit:contain}
+html.mf .mf-list [class*="aspect-"]:has(img){aspect-ratio:auto!important;height:auto!important}
+html.mf .mf-list div:has(>[class*="aspect-"] img),html.mf .mf-list div:has(>img:not([width])){padding:6px!important}
+html.mf #contact-form label{gap:2px!important}
+html.mf #contact-form label span{font-size:12px;line-height:16px}
+html.mf #contact-form :is(input,textarea){padding:6px 10px!important}
+html.mf #contact-form textarea{height:64px}
+html.mf .mf-list,html.mf .mf-list *{transition:none!important;animation:none!important}
+/* swipe pages: as many cards per screen as fit */
+html.mf .mf-list.mf-swipe{flex-flow:column wrap;align-content:flex-start;column-gap:8px!important;row-gap:8px!important;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior-x:contain}
+html.mf .mf-list.mf-swipe::-webkit-scrollbar{display:none}
+html.mf .mf-swipe>*,html.mf .mf-swipe>.mf-flat>*{width:100%!important;max-height:100%;overflow-y:auto;scroll-snap-align:start;box-sizing:border-box}
+html.mf .mf-swipe>.mf-flat{display:contents}
+html.mf .mf-footer{border-radius:8px;padding:16px 4px!important}
+html.mf #page-pager{padding:4px 66px 6px 12px!important;gap:6px!important;min-height:46px}
+html.mf #page-pager a{min-height:36px;padding:0 9px;font-size:12px;white-space:nowrap}
+html.mf #page-pager a.pl-empty{padding:0;width:0;border:0;overflow:hidden}
+html.mf #page-pager>a:first-child{order:1}
+html.mf #page-pager>a:nth-child(2){order:3}
+html.mf .mf-count{order:2;font-size:12px;white-space:nowrap;min-height:36px;padding:0 8px;background:none;border:0;color:inherit;font-weight:600}
+html.mf [aria-label*="top" i]{display:none!important}
+@media (max-height:700px){
+html.mf .mf-list>:not(.mf-footer) img{height:12vh!important}
+html.mf .mf-list [class*="p-4"]{padding:8px!important}
+html.mf .mf-list [class*="gap-"]{gap:4px!important}
+html.mf #contact-form textarea{height:52px}
+}
+</style>
 </head>
 <body class="min-h-[1024px] bg-surface text-on-surface font-body antialiased selection:bg-primary selection:text-on-primary" data-stitch-vh="min-h-[1024px]===min-h-screen">
 
@@ -790,6 +842,66 @@ document.addEventListener('keydown',function(e){
 });
 route();
 window.addEventListener('load',function(){if(!location.hash||pages[decodeURIComponent(location.hash.slice(1))])setTimeout(function(){window.scrollTo(0,0);},0);});
+})();
+</script>
+<script id="mobile-pages-js">
+(function(){
+var mq=matchMedia('(max-width:767px) and (min-height:560px) and (orientation:portrait)');
+var main=document.querySelector('main'),root=document.documentElement,count,list,width=root.clientWidth,seen=new WeakSet();
+if(!main)return;
+function slides(){return [].slice.call(list.querySelectorAll(':scope>:not(.mf-flat),:scope>.mf-flat>*'));}
+function update(){
+  if(!list)return;
+  var step=list.clientWidth+8,n=Math.max(1,Math.round((list.scrollWidth+8)/step)),i=Math.min(n,Math.round(list.scrollLeft/step)+1);
+  count.textContent='Swipe '+i+'/'+n+' ›';
+}
+function reset(){
+  root.classList.remove('mf');
+  [].forEach.call(main.querySelectorAll('.mf,.mf-wrap,.mf-head,.mf-list,.mf-flat,.mf-swipe'),function(e){e.classList.remove('mf','mf-wrap','mf-head','mf-list','mf-flat','mf-swipe');});
+  [].forEach.call(main.querySelectorAll('.mf-footer,.mf-count'),function(e){e.remove();});
+  [].forEach.call(main.querySelectorAll(':scope>section'),function(s){s.style.height='';});
+  list=null;
+}
+function fit(){
+  reset();
+  var s=main.querySelector(':scope>section.pl-current');
+  if(!mq.matches||!s||s.id==='home')return;
+  var wrap=s.querySelector(':scope>div:not([aria-hidden])');
+  if(!wrap)return;
+  root.classList.add('mf');s.classList.add('mf');wrap.classList.add('mf-wrap');
+  if(s.id==='contact'){
+    list=wrap;
+    var f=document.querySelector('body>footer');
+    if(f){var c=document.createElement('div');c.className='mf-footer '+f.className;c.innerHTML=f.innerHTML;list.appendChild(c);}
+  }else{
+    var head=wrap.firstElementChild;list=head&&head.nextElementSibling;
+    if(!list)return;
+    head.classList.add('mf-head');
+    while(list.children.length===1&&list.firstElementChild.children.length>1)list=list.firstElementChild;
+    if(s.id==='education')[].forEach.call(list.children,function(e){if(e.tagName==='DIV')e.classList.add('mf-flat');});
+  }
+  list.classList.add('mf-list');
+  var header=document.querySelector('body>header'),pager=document.getElementById('page-pager');
+  s.style.height=(innerHeight-header.offsetHeight-pager.offsetHeight-1)+'px';
+  var items=slides(),bottom=list.getBoundingClientRect().bottom;
+  if(items.some(function(e){return e.getBoundingClientRect().bottom>bottom+1;})){
+    list.classList.add('mf-swipe');
+    count=document.createElement('button');count.type='button';count.className='mf-count';
+    count.setAttribute('aria-label','Next card');
+    count.onclick=function(){var end=list.scrollLeft+list.clientWidth>=list.scrollWidth-4;list.scrollTo({left:end?0:list.scrollLeft+list.clientWidth+8,behavior:'smooth'});};
+    pager.appendChild(count);
+    list.onscroll=update;list.scrollLeft=0;update();
+    s.style.height=(innerHeight-header.offsetHeight-pager.offsetHeight-1)+'px';
+  }
+  scrollTo(0,0);
+}
+addEventListener('hashchange',fit);
+/* width only: the on-screen keyboard changes height and must not rebuild the form */
+addEventListener('resize',function(){if(root.clientWidth!==width){width=root.clientWidth;fit();}});
+addEventListener('load',fit);
+/* late images change card heights */
+main.addEventListener('load',function(e){if(!seen.has(e.target)){seen.add(e.target);if(list&&!list.classList.contains('mf-swipe'))fit();}},true);
+fit();
 })();
 </script>
 </body></html>
