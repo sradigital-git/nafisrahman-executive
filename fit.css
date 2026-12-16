@@ -1,0 +1,221 @@
+/* ===== fit.css — one-screen layout shared by all 8 themes =====
+   Pages never scroll. Home / Education / Skills / Experience / Contact are scaled to fit.
+   Achievements / Projects / Seminars are horizontal snap carousels with clear controls.
+   All colours come from each theme's own tokens (currentColor + --fit-* set by fit.js). */
+
+html.fit,html.fit body{height:100%;overflow:hidden;overscroll-behavior:none}
+html.fit body{display:flex;flex-direction:column;height:100dvh;min-height:0!important}
+html.fit header{position:relative!important;top:auto!important;flex:none;z-index:60}
+html.fit header>div:first-child{height:clamp(48px,7.5vh,60px)!important}
+html.fit body>footer,html.fit main>*:not(section[data-page]){display:none!important}
+html.fit [aria-label*="top" i]{display:none!important}
+html.fit div.fixed.bottom-4.right-4{bottom:calc(env(safe-area-inset-bottom,0px) + 6px)!important;right:10px!important}
+html.fit div.fixed.bottom-4.right-4>*{width:40px!important;height:40px!important}
+html.fit input,html.fit select,html.fit textarea{font-size:16px}
+
+html.fit main{flex:1 1 0;min-height:0!important;display:flex;flex-direction:column;position:relative;overflow:hidden}
+html.fit main>section[data-page]{display:none!important;padding:0!important;border:0!important;margin:0!important;min-height:0!important}
+html.fit main>section[data-page].fit-current{display:flex!important;flex-direction:column;justify-content:center;flex:1 1 0;overflow:hidden;position:relative}
+html.fit main>section[aria-label="Quick Facts"].fit-current{flex:none;justify-content:flex-start}
+
+/* inner wrapper of each page */
+html.fit .fit-wrap{width:100%;max-width:1140px;margin-inline:auto!important;box-sizing:border-box;
+  padding:clamp(6px,1.6vh,22px) clamp(14px,3vw,28px)!important;gap:clamp(8px,1.8vh,22px)!important}
+html.fit .fit-head{gap:2px!important;flex:none}
+html.fit .fit-head>span{font-size:clamp(11px,1.5vh,14px);line-height:1.2}
+html.fit .fit-head h2{font-size:clamp(22px,4.2vh,38px)!important;line-height:1.1!important;margin:0}
+html.fit .fit-head>div:not(:last-child){margin-block:2px;transform:scaleX(.7);transform-origin:left}
+html.fit .fit-head>p{font-size:clamp(12px,1.8vh,16px);line-height:1.35;margin:0!important}
+@media(max-height:640px){html.fit .fit-head>p,html.fit .fit-head>div:not(:last-child){display:none}}
+html.fit :where(.fit-wrap) :where(article,.rounded-DEFAULT)[class*="p-"]{padding:clamp(8px,1.5vh,20px) clamp(10px,1.6vw,20px)!important}
+html.fit :where(.fit-wrap) :where(.grid){gap:clamp(8px,1.4vh,16px)!important;padding:0!important}
+html.fit .fit-wrap p,html.fit .fit-wrap li{margin-block:0}
+
+/* ---- Home ---- */
+html.fit #home .fit-wrap{gap:clamp(8px,2vw,40px)!important}
+html.fit #home h1{font-size:clamp(30px,7.2vh,60px)!important;line-height:1.05!important}
+html.fit #home .order-2{gap:clamp(6px,1.4vh,18px)!important}
+html.fit #home .order-1>div{max-width:min(350px,42vh)!important}
+html.fit #home .order-1 img{max-height:46vh;object-fit:cover}
+html.fit #home .order-1 :is(p,figcaption){font-size:clamp(10px,1.4vh,13px)!important;margin-top:4px!important}
+html.fit #home .order-1 [class*="p-3"]{padding:clamp(4px,1vh,12px)!important}
+html.fit section[aria-label="Quick Facts"]>div{max-width:1140px;margin-inline:auto;padding:clamp(6px,1.4vh,18px) clamp(14px,3vw,28px)!important;gap:clamp(6px,1vw,16px)!important}
+html.fit section[aria-label="Quick Facts"]>div>div{padding:clamp(6px,1.2vh,14px)!important}
+html.fit section[aria-label="Quick Facts"]>div>div>:first-child{width:clamp(28px,4.4vh,40px)!important;height:clamp(28px,4.4vh,40px)!important}
+
+/* ---- Contact ---- */
+html.fit #contact .fit-wrap{align-items:center}
+html.fit #contact form{gap:clamp(6px,1.3vh,14px)!important}
+html.fit #contact form :is(input,textarea){padding:clamp(6px,1.1vh,12px) 12px!important}
+html.fit #contact textarea{height:clamp(54px,11vh,130px);min-height:0;resize:none}
+html.fit #contact form label{gap:2px!important}
+html.fit #contact form label>span{font-size:clamp(11px,1.5vh,13px)}
+html.fit #contact .fit-info{gap:clamp(6px,1.3vh,14px)!important}
+html.fit #contact a[class*="p-gutter-md"],html.fit #contact div[class*="p-gutter-md"]{padding:clamp(6px,1.1vh,14px) 12px!important}
+html.fit #contact .fit-wrap>div{padding:0!important}
+html.fit #contact .fit-wrap>div:last-child{padding:clamp(10px,2vh,24px)!important}
+
+/* ---- Skills / Experience / Education: compact cards ---- */
+html.fit #skills .grid{align-items:start}
+html.fit #skills .grid>div{gap:clamp(6px,1.2vh,14px)!important}
+html.fit #skills .grid>div>div:first-child{padding-bottom:0!important}
+html.fit #skills .flex-wrap{gap:clamp(4px,.8vh,8px)!important}
+html.fit #skills .flex-wrap>span{padding:clamp(3px,.6vh,6px) clamp(8px,1vw,12px)!important;font-size:clamp(11px,1.6vh,14px)}
+html.fit #experience .fit-wrap>div:last-child{display:grid!important;grid-template-columns:1fr;gap:clamp(6px,1.2vh,14px)!important;padding:0!important}
+@media(min-width:900px){html.fit #experience .fit-wrap>div:last-child{grid-template-columns:1fr 1fr}}
+html.fit #experience article{padding-left:0!important}
+html.fit #experience article>span.absolute{display:none}
+html.fit #experience article>div{height:100%}
+html.fit #experience article p{font-size:clamp(11px,1.6vh,14px);line-height:1.4}
+html.fit #experience article h3{font-size:clamp(14px,2.1vh,18px)!important;line-height:1.25!important}
+html.fit #education .fit-wrap p{font-size:clamp(11px,1.7vh,15px);line-height:1.4}
+html.fit #education .fit-wrap h3{font-size:clamp(15px,2.4vh,22px)!important}
+
+/* ===== Carousels (achievements / projects / seminars) ===== */
+html.fit .fit-car{--sw:86vw}
+@media(min-width:768px){html.fit #projects{--sw:min(78vw,1020px)}html.fit #seminars{--sw:min(62vw,760px)}html.fit #achievements{--sw:min(34vw,420px)}}
+html.fit .fit-car .fit-wrap{max-width:none;padding-inline:0!important;height:100%;justify-content:flex-start;gap:clamp(6px,1.4vh,14px)!important;display:flex!important}
+html.fit .fit-car .fit-head{width:100%;max-width:1140px;margin-inline:auto;padding-inline:clamp(14px,3vw,28px);box-sizing:border-box}
+html.fit .fit-chain{display:flex!important;flex-direction:column;flex:1 1 0;min-height:0;min-width:0;width:100%!important;max-width:none!important;margin:0!important;padding:0!important;gap:0!important;grid-column:auto!important}
+html.fit .fit-contents{display:contents!important}
+html.fit .fit-track{display:flex!important;flex-direction:row!important;flex:1 1 0;min-height:0;min-width:0;width:100%;box-sizing:border-box;
+  overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scroll-behavior:smooth;overscroll-behavior-x:contain;scrollbar-width:none;position:relative;
+  gap:clamp(12px,2vw,24px)!important;align-items:stretch!important;
+  padding:6px calc((100vw - var(--sw))/2)!important;scroll-padding-inline:calc((100vw - var(--sw))/2);margin:0!important;grid-template-columns:none!important}
+html.fit .fit-track::-webkit-scrollbar{display:none}
+html.fit .fit-slide{flex:0 0 var(--sw)!important;width:var(--sw)!important;max-width:none!important;min-width:0;height:100%!important;min-height:0;margin:0!important;box-sizing:border-box;
+  scroll-snap-align:center;scroll-snap-stop:always;overflow:hidden;
+  transform:scale(.93);opacity:.5;transition:transform .35s ease,opacity .35s ease}
+html.fit .fit-slide.is-active{transform:none;opacity:1}
+@media(prefers-reduced-motion:reduce){html.fit .fit-slide,html.fit .fit-track{transition:none;scroll-behavior:auto}}
+html.fit article.fit-slide{display:flex!important;flex-direction:column;padding:0!important}
+html.fit .fit-slide .fit-media{flex:1 1 34%;min-height:64px;padding:clamp(6px,1vh,12px)!important;display:flex!important;flex-direction:column;grid-column:auto!important;aspect-ratio:auto!important;box-sizing:border-box;min-width:0}
+html.fit .fit-slide .fit-media div:not(:has(img)){flex:none;height:auto!important;min-height:0}
+html.fit .fit-slide .fit-media div:has(img){flex:1 1 0;min-height:0;display:flex!important;flex-direction:column;aspect-ratio:auto!important;height:auto!important;width:100%;max-width:none}
+html.fit .fit-slide .fit-media img{flex:1 1 0;min-height:0;width:100%;height:auto;max-height:none;object-fit:cover;transform:none!important}
+html.fit .fit-slide .fit-body{flex:0 1 auto;min-height:0;padding:clamp(8px,1.6vh,20px) clamp(12px,1.6vw,22px)!important;grid-column:auto!important;overflow:hidden;gap:clamp(4px,.9vh,10px)!important;justify-content:flex-start!important}
+html.fit .fit-slide .fit-body>*{gap:clamp(4px,.9vh,10px)!important}
+html.fit .fit-slide h3{font-size:clamp(18px,3.2vh,28px)!important;line-height:1.15!important}
+html.fit .fit-slide p{font-size:clamp(12px,1.9vh,16px);line-height:1.4}
+html.fit .fit-slide .fit-body a{min-height:36px}
+@media(min-width:900px) and (min-height:480px){
+  html.fit #projects article.fit-slide{flex-direction:row}
+  html.fit #projects .fit-media{flex:0 0 46%;padding:clamp(8px,1.4vh,16px)!important}
+  html.fit #projects .fit-body{flex:1 1 0;justify-content:center!important}
+}
+html.fit #seminars .fit-media{flex:1 1 60%}
+/* achievement cards */
+html.fit .fit-slide[data-group]{display:flex!important;flex-direction:column;align-items:flex-start!important;justify-content:center;gap:clamp(8px,1.8vh,18px)!important;
+  height:min(100%,380px)!important;align-self:center;padding:clamp(14px,3vh,32px)!important}
+html.fit .fit-slide[data-group]::before{content:attr(data-group);order:-3;font-size:clamp(10px,1.5vh,13px);letter-spacing:.14em;text-transform:uppercase;opacity:.75;font-weight:700}
+html.fit .fit-slide[data-group]>.tabular-nums,html.fit .fit-slide[data-group]>span:last-child{order:-2;font-size:clamp(34px,8vh,64px);line-height:1;font-weight:800;letter-spacing:-.02em}
+html.fit .fit-slide[data-group]>div,html.fit .fit-slide[data-group]>div *{font-size:clamp(15px,2.6vh,22px);line-height:1.3}
+html.fit .fit-slide[data-group]>div{order:-1;align-items:flex-start}
+html.fit .fit-slide[data-group] p+p{font-size:clamp(12px,1.9vh,16px);opacity:.8}
+html.fit .fit-group-h{display:none!important}
+
+/* carousel controls */
+html.fit .fit-ctl{flex:none;display:flex;align-items:center;justify-content:center;gap:clamp(10px,2vw,18px);width:100%;max-width:680px;margin-inline:auto;box-sizing:border-box;padding:0 clamp(14px,3vw,28px)}
+html.fit .fit-ctl button{flex:none;width:44px;height:44px;border-radius:999px;border:1.5px solid currentColor;background:transparent;color:inherit;display:grid;place-items:center;cursor:pointer;transition:transform .15s,opacity .15s,background .15s}
+html.fit .fit-ctl button:hover:not(:disabled){background:var(--fit-accent,currentColor);color:var(--fit-on-accent,#fff);border-color:transparent}
+html.fit .fit-ctl button:active:not(:disabled){transform:scale(.92)}
+html.fit .fit-ctl button:disabled{opacity:.28;cursor:default}
+html.fit .fit-ctl button:focus-visible{outline:2px solid var(--fit-accent,currentColor);outline-offset:2px}
+html.fit .fit-ctl svg{width:20px;height:20px}
+html.fit .fit-prog{flex:1;min-width:0;display:flex;flex-direction:column;align-items:center;gap:5px;text-align:center}
+html.fit .fit-count{font-variant-numeric:tabular-nums;font-weight:800;letter-spacing:.1em;font-size:clamp(13px,1.9vh,16px)}
+html.fit .fit-count small{opacity:.6;font-weight:600}
+html.fit .fit-now{font-size:clamp(11px,1.6vh,13px);opacity:.8;max-width:100%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+html.fit .fit-dots{display:flex;gap:6px;justify-content:center;flex-wrap:nowrap}
+html.fit .fit-dots button{width:auto;height:auto;border:0;padding:6px 2px;background:none;border-radius:0;display:block}
+html.fit .fit-dots button i{display:block;width:8px;height:8px;border-radius:99px;background:currentColor;opacity:.28;transition:all .25s}
+html.fit .fit-dots button[aria-current="true"] i{width:26px;opacity:1;background:var(--fit-accent,currentColor)}
+html.fit .fit-dots button:hover:not(:disabled){background:none}
+@media(max-width:480px){html.fit .fit-now{display:none}}
+
+/* bottom page bar */
+html.fit #fit-bar{flex:none;display:flex;align-items:center;justify-content:space-between;gap:8px;box-sizing:border-box;
+  height:clamp(46px,7vh,56px);padding:0 max(60px,env(safe-area-inset-right)) env(safe-area-inset-bottom,0px) max(12px,env(safe-area-inset-left));
+  border-top:1px solid rgb(128 128 128/.3);background:var(--fit-bar-bg,transparent);position:relative;z-index:5}
+html.fit #fit-bar a{display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:0 10px;font-size:14px;font-weight:600;text-decoration:none;color:inherit;border-radius:8px;white-space:nowrap;min-width:0}
+html.fit #fit-bar a:hover{background:rgb(128 128 128/.14)}
+html.fit #fit-bar a.pl-empty{visibility:hidden}
+html.fit #fit-dots{display:flex;gap:2px;align-items:center}
+html.fit #fit-dots a{padding:0;min-height:0;width:22px;height:30px;justify-content:center}
+html.fit #fit-dots a i{display:block;width:7px;height:7px;border-radius:99px;background:currentColor;opacity:.3;transition:all .2s}
+html.fit #fit-dots a[aria-current="page"] i{width:20px;opacity:1;background:var(--fit-accent,currentColor)}
+@media(max-width:420px){html.fit #fit-dots a{width:16px}html.fit #fit-bar a span.lbl{display:none}}
+html.fit :focus-visible{outline-offset:2px}
+
+/* ===== phones & narrow screens ===== */
+@media(max-width:767px){
+  html.fit #home .fit-wrap{display:grid!important;grid-template-columns:minmax(0,1fr) clamp(88px,26vw,120px);grid-template-rows:auto;align-items:center;gap:6px 12px!important;padding-top:6px!important;padding-bottom:6px!important}
+  html.fit #home .order-2{display:contents!important}
+  html.fit #home .order-2>*{grid-column:1/-1}
+  html.fit #home .order-2>:nth-child(1){grid-column:1;grid-row:1;justify-self:start;font-size:11px;padding:3px 10px!important}
+  html.fit #home .order-2>:nth-child(2){grid-column:1;grid-row:2;gap:2px!important}
+  html.fit #home .order-1{grid-column:2;grid-row:1/3;display:flex;align-self:center}
+  html.fit #home .order-1>div{max-width:100%!important;width:100%}
+  html.fit #home .order-1 img{max-height:20vh}
+  html.fit #home .order-1 :is(p,figcaption){display:none!important}
+  html.fit #home .order-1 [class*="absolute"]{display:none}
+  html.fit #home h1{font-size:clamp(26px,4.2vh,36px)!important}
+  html.fit #home .order-2>:nth-child(2) p{font-size:clamp(12px,1.7vh,14px)!important;line-height:1.3!important}
+  html.fit #home .order-2>:nth-child(2) p:nth-of-type(2){font-size:clamp(14px,2.1vh,18px)!important}
+  html.fit #home .order-2>:nth-child(3)>span{display:none}
+  html.fit #home .order-2>:nth-child(3)>div{gap:4px!important}
+  html.fit #home .order-2>:nth-child(3)>div>span{padding:2px 8px!important;font-size:11px;gap:4px!important}
+  html.fit #home .order-2>:nth-child(4){gap:8px!important}
+  html.fit #home .order-2>:nth-child(4) a{padding:8px 6px!important;white-space:nowrap;font-size:13px}
+  html.fit #home .order-2>:nth-child(5) a{width:38px!important;height:34px!important}
+  html.fit #home .order-2>:nth-child(5){gap:6px!important;justify-content:space-between}
+  html.fit section[aria-label="Quick Facts"]>div{display:grid!important;grid-template-columns:1fr 1fr;gap:6px!important;padding:6px 14px!important}
+  html.fit section[aria-label="Quick Facts"]>div>div{flex-direction:row!important;align-items:center!important;gap:8px!important;padding:5px 8px!important}
+  html.fit section[aria-label="Quick Facts"]>div>div>:first-child{width:26px!important;height:26px!important;flex:none;margin:0!important}
+  html.fit section[aria-label="Quick Facts"] :is(div,span):not(:first-child){font-size:11px;line-height:1.25}
+  html.fit section[aria-label="Quick Facts"]>div>div>div>span:first-child{font-size:14px;line-height:1.2}
+  /* contact */
+  html.fit #contact .fit-wrap{display:flex!important;flex-direction:column;gap:8px!important;justify-content:center}
+  html.fit #contact .fit-info{gap:6px!important}
+  html.fit #contact .fit-info>div:last-child{display:grid;grid-template-columns:1fr 1fr;gap:6px!important}
+  html.fit #contact .fit-info>div:last-child>*{padding:6px 8px!important;gap:8px!important;min-width:0}
+  html.fit #contact .fit-info>div:last-child>*>span:first-child{width:28px!important;height:28px!important;flex:none}
+  html.fit #contact .fit-info>div:last-child p{font-size:11px;line-height:1.25;overflow:hidden;text-overflow:ellipsis}
+  html.fit #contact .fit-info>div:last-child p.break-all{word-break:normal;white-space:nowrap}
+  html.fit #contact .fit-head>p{display:none}
+  html.fit #contact form .grid{grid-template-columns:1fr 1fr}
+  html.fit #contact textarea{height:clamp(44px,9vh,90px)}
+  html.fit #contact .fit-wrap>div:last-child{padding:8px!important}
+  html.fit .fit-wrap h2{font-size:clamp(20px,3.4vh,28px)!important}
+  /* skills: two columns */
+  html.fit #skills .grid{grid-template-columns:1fr 1fr!important}
+  /* achievements card full height on phones */
+  html.fit .fit-slide[data-group]{height:min(100%,300px)!important}
+}
+html.fit #contact .fit-wrap>div{min-width:0;max-width:100%}
+html.fit #contact form{min-width:0}
+html.fit #contact form :is(input,textarea){width:100%;min-width:0;box-sizing:border-box}
+html.fit #contact form .grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+html.fit #skills .grid>div{min-width:0}
+
+/* themes whose wrapper is a side-by-side grid (e.g. minimalist): always stack heading above content */
+html.fit :is(#education,#skills,#experience,#achievements,#projects,#seminars) .fit-wrap{display:flex!important;flex-direction:column!important}
+html.fit :is(#education,#skills,#experience,#achievements,#projects,#seminars) .fit-wrap>:not(.fit-ctl){grid-column:auto!important;width:100%;max-width:none;min-width:0}
+html.fit .fit-car .fit-wrap>.fit-head{max-width:1140px}
+@media(max-width:767px){
+  html.fit #experience .fit-wrap>div:last-child{gap:6px!important}
+  html.fit #experience article>div{padding:7px 10px!important;gap:3px!important}
+  html.fit #experience article p{font-size:11.5px;line-height:1.3}
+  html.fit #experience article h3{font-size:14px!important}
+  html.fit #experience article>div>div:first-child{gap:4px!important}
+  html.fit #education article,html.fit #education .grid>div{gap:4px!important}
+}
+html.fit article.fit-slide{align-items:stretch!important}
+html.fit article.fit-slide{border-bottom-width:1px}
+@media(max-width:767px){
+  html.fit #skills .grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+  html.fit #skills .grid>div>div:first-child{gap:6px!important;min-width:0}
+  html.fit #skills .grid>div>div:first-child>span:first-child{width:28px!important;height:28px!important;flex:none}
+  html.fit #skills .grid h3{font-size:14px!important;line-height:1.2!important;min-width:0;overflow-wrap:anywhere}
+  html.fit #skills .grid>div{padding:8px!important}
+}
