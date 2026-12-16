@@ -1,0 +1,49 @@
+/* ===== home.css: landing page. One centred block; shared by all 8 themes ===== */
+html.fit main:has(>#home.fit-current){justify-content:safe center;overflow-y:auto}
+html.fit main>#home.fit-current{flex:none;background:none!important}
+html.fit main>section[aria-label="Quick Facts"].fit-current{background:none!important;border:0!important}
+html.fit #home>[aria-hidden]{display:none}
+html.fit body #home .fit-wrap,html.fit body section[aria-label="Quick Facts"]>div{width:100%;max-width:1040px;margin-inline:auto!important;padding-inline:32px!important;box-sizing:border-box}
+
+/* text column */
+html.fit body #home .order-2{display:flex!important;flex-flow:row wrap;align-content:center;align-items:center;gap:clamp(12px,2.6vh,24px)!important}
+html.fit body #home .order-2>*{flex:0 0 100%;margin:0;padding-top:0}
+html.fit body #home .order-2>:nth-child(1){flex:0 0 auto;margin-right:60%;background:none;border:0;padding:0!important}
+html.fit body #home .order-2>:nth-child(2) :is(svg,p>span:has(>svg)){display:none}
+html.fit body #home .order-2>:nth-child(3)>span{display:none}
+html.fit body #home .order-2>:nth-child(3)>div{gap:4px 16px!important}
+html.fit body #home .order-2>:nth-child(3)>div>span{padding:0!important;border:0!important;background:none!important;box-shadow:none!important;opacity:.75}
+html.fit body #home .order-2>:nth-child(3) svg{display:none}
+html.fit body #home .order-2>:nth-child(4){display:flex!important;flex:0 0 auto;gap:10px!important}
+html.fit body #home .order-2>:nth-child(5){display:flex;flex:0 0 auto;gap:0!important;margin-left:8px}
+html.fit body #home .order-2>:nth-child(5) a{width:36px!important;height:40px!important;border:0!important;background:none!important;box-shadow:none!important}
+
+/* photo: only the image, exactly as tall as the text */
+html.fit body #home .order-1 *:not(img){position:static!important;transform:none!important}
+html.fit body #home .order-1 *:not(img):not(:has(img)){display:none!important}
+html.fit body #home .order-1 :has(img){display:contents!important}
+html.fit body #home .order-1 img{display:block;width:100%;height:100%;max-height:none;object-fit:cover;object-position:50% 20%;border-radius:var(--photo-r,12px);transform:none!important}
+
+/* facts: one quiet row on the same edges */
+html.fit body section[aria-label="Quick Facts"]>div{display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr));gap:0 24px!important;padding-block:0!important}
+html.fit body section[aria-label="Quick Facts"]>div>div{border:0!important;border-top:1px solid rgb(128 128 128/.3)!important;border-radius:0!important;background:none!important;box-shadow:none!important;transform:none!important;padding:clamp(10px,2vh,18px) 0 0!important;display:block!important}
+html.fit body section[aria-label="Quick Facts"]>div>div>:first-child{display:none!important}
+
+@media(min-width:1024px){
+  html.fit body #home .fit-wrap{display:grid!important;grid-template-columns:minmax(0,1fr) 320px!important;align-items:stretch;gap:64px!important;padding-block:0 clamp(20px,5vh,48px)!important}
+  html.fit body #home .order-2{grid-column:1;grid-row:1}
+  html.fit body #home .order-1{grid-column:2;grid-row:1;position:relative;display:block;min-height:360px}
+  html.fit body #home .order-1 img{position:absolute;inset:0}
+}
+@media(max-width:1023px){
+  html.fit body #home .fit-wrap{display:grid!important;grid-template-columns:minmax(0,1fr) clamp(96px,26vw,220px)!important;gap:clamp(12px,2.4vh,24px) 16px!important;padding:16px 20px clamp(16px,3vh,32px)!important}
+  html.fit body #home .order-2{display:contents!important}
+  html.fit body #home .order-2>*{grid-column:1/-1;grid-row:auto}
+  html.fit body #home .order-2>:nth-child(1){grid-row:1;justify-self:start;margin:0}
+  html.fit body #home .order-2>:nth-child(2){grid-column:1;grid-row:2;align-self:center}
+  html.fit body #home .order-1{grid-column:2;grid-row:2;align-self:center;display:block;aspect-ratio:4/5}
+  html.fit body #home .order-2>:nth-child(4){display:grid!important;grid-template-columns:1fr 1fr}
+  html.fit body #home .order-2>:nth-child(5){margin:-4px 0 0 -8px;justify-content:flex-start!important}
+  html.fit body section[aria-label="Quick Facts"]>div{grid-template-columns:1fr 1fr;gap:10px 16px!important;padding-inline:20px!important}
+}
+:root{--photo-r:4px}
