@@ -60,6 +60,69 @@ main.pl-on>section[data-page]>div>div:first-child h2{margin:0}
 #page-pager{padding-bottom:12px}
 }
 </style>
+<style id="mobile-fit">
+/* Landing page fits one phone screen. Phones in portrait only; no content removed. */
+@media (max-width:767px) and (min-height:560px){
+body{min-height:0!important}
+header>div:first-child{height:50px!important}
+#page-tabs a{min-height:38px}
+body:has(#home.pl-current) main{min-height:0}
+body:has(#home.pl-current) main~div:not([class*="fixed"]):not([id]):empty,
+body:has(#home.pl-current) main>div:empty{display:none}
+main>#home.pl-current{padding:8px 0!important}
+#home div:has(>.order-2){display:grid;grid-template-columns:minmax(0,1fr) 112px;gap:8px 12px!important;padding-left:14px;padding-right:14px;align-items:center}
+#home .order-2{display:contents}
+#home .order-2>*{grid-column:1/-1;padding-top:0}
+#home .order-2>:nth-child(1){grid-row:1;padding:3px 10px;justify-self:start}
+#home .order-2>:nth-child(2){grid-row:2;grid-column:1;gap:3px}
+#home .order-1{grid-row:2;grid-column:2;display:flex;min-width:0}
+#home .order-1>div{max-width:104px!important}
+#home .order-1 .p-3,#home .order-1>.p-4{padding:5px!important}
+#home .order-1 [class*="py-2.5"]{padding:4px!important}
+#home .order-1 :is(p,span,div,figcaption){font-size:9px!important;line-height:1.25!important;letter-spacing:0!important}
+#home .order-1 p{margin-top:4px!important;padding:0!important}
+#home .order-1 [class*="rounded-full"][class*="absolute"]{display:none}
+#home .order-1 [class*="h-8"],#home .order-1 [class*="h-9"]{height:18px!important;padding-top:0!important;padding-bottom:0!important}
+#home h1{font-size:30px!important}
+#home .order-2>:nth-child(2) p{margin:0;padding:0;font-size:13px!important;line-height:1.35!important}
+#home .order-2>:nth-child(2) p:nth-of-type(2){font-size:17px!important}
+#home .order-2>:nth-child(3){gap:5px}
+#home .order-2>:nth-child(3)>div{gap:5px}
+#home .order-2>:nth-child(3)>div>span{padding:3px 8px;font-size:11px;line-height:16px;gap:4px}
+body:has(#home.pl-current) main>div:not(#page-pager){display:none}
+#home .order-2>:nth-child(4){gap:10px}
+#home .order-2>:nth-child(4) a{padding:8px 6px;white-space:nowrap}
+#home .order-1 [class*="justify-between"] span{font-size:7px!important;white-space:nowrap}
+#home .order-1 [class*="justify-between"]>:first-child:not(:only-child){display:none}
+#home .order-2>:nth-child(5){justify-content:space-between}
+#home .order-2>:nth-child(5) a{width:40px;height:34px}
+main>#home+section.pl-current{padding:8px 0!important}
+#home+section>div{gap:8px!important;padding-left:14px;padding-right:14px}
+#home+section>div>div{display:flex!important;flex-direction:row!important;align-items:center!important;gap:8px!important;padding:6px 8px!important}
+#home+section>div>div>:first-child:not(:last-child){width:28px!important;height:28px!important;flex:none;margin:0!important}
+#home+section>div>div>div:last-child :first-child{font-size:14px!important;line-height:18px!important;margin:0}
+#home+section>div>div>div:last-child :last-child:not(:first-child){font-size:10px!important;line-height:13px!important;margin:0}
+body:has(#home.pl-current) #page-pager{padding:4px 14px 8px!important;justify-content:flex-start;min-height:52px}
+body:has(#home.pl-current) #page-pager a{min-height:40px}
+body:has(#home.pl-current) #page-pager a.pl-empty{display:none}
+body:has(#home.pl-current) [aria-label*="top" i]{display:none!important}
+}
+/* shorter phones */
+@media (max-width:767px) and (min-height:560px) and (max-height:700px){
+header>div:first-child{height:46px!important}
+#page-tabs a{min-height:34px}
+main>#home.pl-current,main>#home+section.pl-current{padding:6px 0!important}
+#home div:has(>.order-2){row-gap:5px!important}
+#home h1{font-size:27px!important}
+#home .order-2>:nth-child(3)>span{display:none}
+#home .order-2>:nth-child(4) a{padding-top:6px;padding-bottom:6px}
+#home .order-2>:nth-child(5) a{height:30px}
+#home+section>div{gap:6px!important}
+#home+section>div>div{padding:4px 8px!important}
+body:has(#home.pl-current) #page-pager{padding-top:0!important;padding-bottom:4px!important;min-height:44px}
+body:has(#home.pl-current) #page-pager a{min-height:36px}
+}
+</style>
 </head>
 <body class="min-h-[1024px] bg-surface text-on-surface font-body antialiased selection:bg-primary selection:text-on-primary" data-stitch-vh="min-h-[1024px]===min-h-screen">
 
