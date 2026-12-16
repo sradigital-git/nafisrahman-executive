@@ -148,7 +148,7 @@ html.fit #fit-dots a[aria-current="page"] i{width:20px;opacity:1;background:var(
 html.fit :focus-visible{outline-offset:2px}
 
 /* ===== phones & narrow screens ===== */
-@media(max-width:767px){
+@media(max-width:1023px){
   html.fit #home .fit-wrap{display:grid!important;grid-template-columns:minmax(0,1fr) clamp(88px,26vw,120px);grid-template-rows:auto;align-items:center;gap:6px 12px!important;padding-top:6px!important;padding-bottom:6px!important}
   html.fit #home .order-2{display:contents!important}
   html.fit #home .order-2>*{grid-column:1/-1}
@@ -227,3 +227,27 @@ html.fit article.fit-slide{border-bottom-width:1px}
   html.fit #experience article svg{width:12px;height:12px}
   html.fit #experience article [class*="rounded-full"]{padding-block:1px!important;font-size:10px}
 }
+
+/* ===== always-visible menu: top nav >=1280px, labelled tab bar below ===== */
+html.fit #fit-tabs{display:none}
+@media(max-width:1279px){
+  html.fit #fit-bar{display:none!important}
+  html.fit #fit-tabs{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));flex:none;box-sizing:border-box;border-top:1px solid rgb(128 128 128/.3);background:var(--fit-bar-bg,transparent);padding-bottom:env(safe-area-inset-bottom,0px);position:relative;z-index:5}
+  html.fit #fit-tabs a{display:flex;align-items:center;justify-content:center;min-height:46px;padding:0 2px;box-sizing:border-box;font-size:clamp(11px,1.5vw,14px);font-weight:600;line-height:1.1;text-align:center;text-decoration:none;color:inherit;border-top:3px solid transparent;overflow-wrap:anywhere}
+  html.fit #fit-tabs a:hover{background:rgb(128 128 128/.12)}
+  html.fit #fit-tabs a[aria-current="page"]{border-top-color:var(--fit-accent,currentColor);font-weight:800}
+  html.fit div.fixed.bottom-4.right-4{bottom:calc(env(safe-area-inset-bottom,0px) + 58px)!important}
+}
+@media(max-width:599px){
+  html.fit #fit-tabs{grid-template-columns:repeat(4,minmax(0,1fr))}
+  html.fit #fit-tabs a{min-height:36px;font-size:12px;border-top-width:2px}
+  html.fit div.fixed.bottom-4.right-4{display:none!important}
+}
+
+@media(min-width:768px) and (max-width:1023px){
+  html.fit #home .fit-wrap{grid-template-columns:minmax(0,1fr) clamp(160px,28vw,260px)}
+  html.fit #home .order-1 img{max-height:30vh}
+  html.fit #home h1{font-size:clamp(36px,5vh,52px)!important}
+  html.fit #home .order-2>:nth-child(2) p{font-size:clamp(14px,1.8vh,18px)!important}
+}
+@media(max-width:1279px){html.fit #fit-tabs a[aria-current="page"]{background:rgb(128 128 128/.18)}}

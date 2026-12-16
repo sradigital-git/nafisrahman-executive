@@ -140,6 +140,11 @@
   bar.id = 'fit-bar'; bar.setAttribute('aria-label', 'Pages');
   bar.innerHTML = '<a href="#" data-dir="-1"></a><div id="fit-dots"></div><a href="#" data-dir="1"></a>';
   main.after(bar);
+  /* permanent labelled menu for screens narrower than the header nav (<1280px) */
+  var tabs = document.createElement('nav');
+  tabs.id = 'fit-tabs'; tabs.setAttribute('aria-label', 'Main menu');
+  tabs.innerHTML = ids.map(function (id) { return '<a href="#' + id + '" data-p="' + id + '">' + LABEL[id] + '</a>'; }).join('');
+  bar.after(tabs);
   var dotsEl = bar.querySelector('#fit-dots');
   dotsEl.innerHTML = ids.map(function (id) { return '<a href="#' + id + '" data-p="' + id + '" aria-label="' + LABEL[id] + '"><i></i></a>'; }).join('');
 
@@ -155,7 +160,7 @@
       a.innerHTML = left ? '<span aria-hidden="true">←</span><span class="lbl">' + LABEL[tid] + '</span>' : '<span class="lbl">' + LABEL[tid] + '</span><span aria-hidden="true">→</span>';
     }
     set(pv, ids[i - 1], true); set(nx, ids[i + 1], false);
-    [].forEach.call(document.querySelectorAll('.nav-link,#fit-dots a'), function (a) {
+    [].forEach.call(document.querySelectorAll('.nav-link,#fit-dots a,#fit-tabs a'), function (a) {
       var h = a.getAttribute('href'); if (!h || h.charAt(0) !== '#') return;
       var on = h === '#' + id; a.setAttribute('data-active', on ? 'true' : 'false');
       if (on) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current');
