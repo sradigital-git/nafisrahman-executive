@@ -165,6 +165,8 @@
       var on = h === '#' + id; a.setAttribute('data-active', on ? 'true' : 'false');
       if (on) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current');
     });
+    var ta = tabs.querySelector('[aria-current="page"]');
+    if (ta && tabs.scrollWidth > tabs.clientWidth) tabs.scrollTo({ left: ta.offsetLeft - (tabs.clientWidth - ta.offsetWidth) / 2, behavior: 'auto' });
     var base = document.title.split(' | ').pop();
     document.title = id === 'home' ? base : LABEL[id] + ' | ' + base;
     main.style.backgroundColor = getComputedStyle(pages[id][0]).backgroundColor;

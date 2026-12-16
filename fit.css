@@ -251,3 +251,14 @@ html.fit #fit-tabs{display:none}
   html.fit #home .order-2>:nth-child(2) p{font-size:clamp(14px,1.8vh,18px)!important}
 }
 @media(max-width:1279px){html.fit #fit-tabs a[aria-current="page"]{background:rgb(128 128 128/.18)}}
+
+/* ===== single-row menu: one nav only (no hamburger, no second row) ===== */
+@media(max-width:1279px){
+  html.fit #mobile-menu-btn,html.fit #mobile-menu{display:none!important}
+  html.fit #fit-tabs{display:flex!important;flex-wrap:nowrap;overflow-x:auto;overflow-y:hidden;scrollbar-width:none;overscroll-behavior-x:contain;-webkit-overflow-scrolling:touch}
+  html.fit #fit-tabs::-webkit-scrollbar{display:none}
+  html.fit #fit-tabs a{flex:1 0 auto;white-space:nowrap;overflow-wrap:normal;min-height:46px;padding:0 clamp(10px,2vw,18px);font-size:clamp(12px,1.6vw,14px);border-top-width:3px}
+}
+@media(max-width:599px){
+  html.fit #fit-tabs a{min-height:46px;font-size:13px;border-top-width:3px;padding:0 14px}
+}
