@@ -127,6 +127,11 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
     .no-scrollbar { scrollbar-width: none; }
   </style>
 <style>body{height:100vh;height:100dvh;min-height:0}main .page-panel{overflow-y:auto;justify-content:safe center}main .page-panel>*{flex-shrink:0}</style>
+<style>main .page-panel{justify-content:flex-start!important;padding-top:12px!important;gap:12px}
+main .page-panel>*{margin-top:0!important;justify-content:flex-start}
+footer #linear-dots,footer #page-counter{display:none!important}
+footer #next-page-btn{background:#111111;color:#FFFFFF;min-height:44px;padding-left:20px;padding-right:20px}
+footer #next-page-btn:disabled{visibility:hidden}</style>
 </head>
 <body class="h-screen overflow-hidden flex flex-col bg-surface text-on-surface font-body antialiased selection:bg-primary selection:text-on-primary" data-stitch-vh="min-h-[884px]===min-h-screen|||h-[884px]===h-screen">
 
@@ -703,6 +708,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         });
         counter.textContent = '0' + (curIdx + 1) + ' / 0' + ORDER.length;
         prevBtn.disabled = curIdx === 0;
+        nextBtn.querySelector('span').textContent = curIdx < ORDER.length - 1 ? 'Next: ' + ORDER[curIdx + 1].charAt(0).toUpperCase() + ORDER[curIdx + 1].slice(1) : 'Next';
         nextBtn.disabled = curIdx === ORDER.length - 1;
       }
 
