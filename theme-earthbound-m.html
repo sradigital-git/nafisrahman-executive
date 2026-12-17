@@ -1,4 +1,7 @@
 <!DOCTYPE html><html lang="en"><head>
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <script>(function(){
 if(matchMedia("(min-width: 768px)").matches){location.replace("theme-earthbound.html"+location.search+location.hash);return}
 if(/[?&]preview/.test(location.search))return;
@@ -8,8 +11,6 @@ fetch("https://jjyynshpgqoizexywxml.supabase.co/rest/v1/portfolio_content?id=eq.
 .then(function(r){return r.json()}).then(function(x){var t=x[0]&&x[0].theme;
 if(T[t]&&t!=="nature-lover")location.replace("theme-"+T[t]+".html"+location.hash);else d.style.visibility=""})
 .catch(function(){d.style.visibility=""})})()</script>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Nafis Rahman — Earthbound Linear (Mobile)</title>
   <link rel="icon" type="image/svg+xml" href="favicon-earthbound.svg">
   <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
