@@ -1,0 +1,861 @@
+<!DOCTYPE html><html lang="en"><head>
+<script>(function(){
+if(matchMedia("(min-width: 768px)").matches){location.replace("theme-creative.html"+location.search+location.hash);return}
+if(/[?&]preview/.test(location.search))return;
+var T={"tech-enthusiast": "innovator", "nature-lover": "earthbound", "joyful-energetic": "vibrant", "elegant-sophisticated": "classic", "dreamy-imaginative": "creative", "corporate-professional": "executive", "minimal-contemporary": "minimalist", "the-developer": "developer"},d=document.documentElement,c=new AbortController();
+d.style.visibility="hidden";setTimeout(function(){c.abort()},2500);
+fetch("https://jjyynshpgqoizexywxml.supabase.co/rest/v1/portfolio_content?id=eq.main&select=theme:data->>activeTheme",{headers:{apikey:"sb_publishable_C2nirxCSj2YoNVk_jAk0Og_2DIFKhs6"},cache:"no-store",signal:c.signal})
+.then(function(r){return r.json()}).then(function(x){var t=x[0]&&x[0].theme;
+if(T[t]&&t!=="dreamy-imaginative")location.replace("theme-"+T[t]+".html"+location.hash);else d.style.visibility=""})
+.catch(function(){d.style.visibility=""})})()</script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nafis Rahman — Creative Linear (Mobile)</title>
+  <link rel="icon" type="image/svg+xml" href="favicon-creative.svg">
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#6B57A8',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#EBE4FA',
+        'on-primary-container': '#3B2D66',
+        'secondary': '#8B5CF6',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#EDE9FE',
+        'on-secondary-container': '#4C1D95',
+        'accent': '#8B5CF6',
+        'on-accent': '#FFFFFF',
+        'accent-container': '#EDE9FE',
+        'on-accent-container': '#4C1D95',
+        'surface': '#F9F6FD',
+        'surface-container-low': '#F3EEFA',
+        'surface-container': '#E9E0F7',
+        'surface-container-high': '#DDD1F0',
+        'on-surface': '#3F3455',
+        'on-surface-variant': '#675B7E',
+        'outline': '#DDD1F0',
+        'outline-variant': '#EAE2F7',
+        'success': '#166534',
+        'on-success': '#FFFFFF',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ["Outfit", 'sans-serif'],
+        'headline': ["Outfit", 'sans-serif'],
+        'title': ["Outfit", 'sans-serif'],
+        'body': ["Manrope", 'sans-serif'],
+        'label': ["Manrope", 'sans-serif'],
+        'mono': ['"JetBrains Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-1px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['34px', { lineHeight: '42px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '32px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '30px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '23px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '19px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '140ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&amp;family=Outfit:wght@500;600;700&amp;family=JetBrains+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { scrollbar-width: none; }
+  </style>
+<style>body{height:100vh;height:100dvh;min-height:0}main .page-panel{overflow-y:auto;justify-content:safe center}main .page-panel>*{flex-shrink:0}</style>
+</head>
+<body class="h-screen overflow-hidden flex flex-col bg-surface text-on-surface font-body antialiased selection:bg-primary selection:text-on-primary" data-stitch-vh="min-h-[884px]===min-h-screen|||h-[884px]===h-screen">
+
+  <!-- Mobile Top Header + Always-Visible Navigation Bar -->
+  <header class="shrink-0 bg-primary text-on-primary border-b border-outline z-40">
+    <div class="px-gutter-md h-14 flex items-center justify-between gap-gutter-sm">
+      <a href="#home" data-go="home" class="flex items-center gap-gutter-sm shrink-0">
+        <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiB4bWxuczpjMnBhPSJodHRwOi8vYzJwYS5vcmcvbWFuaWZlc3QiPgogIDxyZWN0IHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgcng9IjEyIiBmaWxsPSIjMTQyQjRBIi8+CiAgPHJlY3QgeD0iMTQiIHk9IjM0IiB3aWR0aD0iOCIgaGVpZ2h0PSIxNiIgcng9IjIiIGZpbGw9IiM1NTdGQTYiLz4KICA8cmVjdCB4PSIyOCIgeT0iMjQiIHdpZHRoPSI4IiBoZWlnaHQ9IjI2IiByeD0iMiIgZmlsbD0iI0ZGRkZGRiIvPgogIDxyZWN0IHg9IjQyIiB5PSIxNCIgd2lkdGg9IjgiIGhlaWdodD0iMzYiIHJ4PSIyIiBmaWxsPSIjNTU3RkE2Ii8+CjxtZXRhZGF0YT48YzJwYTptYW5pZmVzdD5BQUFXZ21wMWJXSUFBQUFlYW5WdFpHTXljR0VBRVFBUWdBQUFxZ0E0bTNFRFl6SndZUUFBQUJaY2FuVnRZZ0FBQUVkcWRXMWtZekp0WVFBUkFCQ0FBQUNxQURpYmNRTjFjbTQ2WXpKd1lUbzFNRGd3WkRsbU9TMDRZall4TFRSaFpHTXRPREJsTkMweE1UWTVNV1k1T1RRd09Ea0FBQUFEbDJwMWJXSUFBQUFwYW5WdFpHTXlZWE1BRVFBUWdBQUFxZ0E0bTNFRFl6SndZUzVoYzNObGNuUnBiMjV6QUFBQUFMeHFkVzFpQUFBQVJHcDFiV1JqWW05eUFCRUFFSUFBQUtvQU9KdHhFMk15Y0dFdWFXNW5jbVZrYVdWdWRDNTJNd0FBQUFBWVl6SnphUENxQUFkaXJGUzQ1L0piOFU4bGtzQUFBQUJ3WTJKdmNxTnBaR002Wm05eWJXRjBiV2x0WVdkbEwzTjJaeXQ0Yld4cWFXNXpkR0Z1WTJWSlJIZ3NlRzF3T21scFpEbzNZbVptTVRjMVlTMDVOVGc1TFRSaE9XRXRPR0UxTXkwNFpXTXhZVFE0TXpRNU1XVnNjbVZzWVhScGIyNXphR2x3YUhCaGNtVnVkRTltQUFBQjRtcDFiV0lBQUFCQmFuVnRaR05pYjNJQUVRQVFnQUFBcWdBNG0zRVRZekp3WVM1aFkzUnBiMjV6TG5ZeUFBQUFBQmhqTW5Ob1BQS2NXSmJHQm5oRzVUR2V2QVB0T1FBQUFabGpZbTl5b21kaFkzUnBiMjV6Z3FKbVlXTjBhVzl1YTJNeWNHRXViM0JsYm1Wa2FuQmhjbUZ0WlhSbGNuT2hhMmx1WjNKbFpHbGxiblJ6Z2FKamRYSnNlQzF6Wld4bUkycDFiV0ptUFdNeWNHRXVZWE56WlhKMGFXOXVjeTlqTW5CaExtbHVaM0psWkdsbGJuUXVkak5rYUdGemFGZ2dpbWtUZzlQbzZhRStGbWgwNUNISGpkMjgvOVk3WFU5UWNRMi9KY0RpMlNXa1ptRmpkR2x2Ym5nZFkyOXRMbUZ1ZEdoeWIzQnBZeTVqYkdGMVpHVXVjSEp2ZG1sa1pXUnFjR0Z5WVcxbGRHVnljNkY0SDJOdmJTNWhiblJvY205d2FXTXViM0pwWjJsdUxXTnZibVpwWkdWdVkyVm5kVzVyYm05M2JtdGtaWE5qY21sd2RHbHZibmhtUTJ4aGRXUmxJSEJ5YjNacFpHVmtJSFJvYVhNZ1ptbHNaU0JoZENCMGFHVWdjbVZ4ZFdWemRDQnZaaUJoSUhWelpYSWdZVzVrSUcxaGVTQm9ZWFpsSUdOeVpXRjBaV1FnYjNJZ2JXOWthV1pwWldRZ2RHaGxJR1pwYkdVZ1kyOXVkR1Z1ZEhNdWJYTnZablIzWVhKbFFXZGxiblNoWkc1aGJXVm1RMnhoZFdSbGNtRnNiRUZqZEdsdmJuTkpibU5zZFdSbFpQVUFBQURJYW5WdFlnQUFBRUJxZFcxa1kySnZjZ0FSQUJDQUFBQ3FBRGliY1JOak1uQmhMbWhoYzJndVpHRjBZUUFBQUFBWVl6SnphTUhGd2hLNVJZYWl4bHVPVGJpTytNd0FBQUNBWTJKdmNxVmpZV3huWm5Ob1lUSTFObU53WVdSTUFBQUFBQUFBQUFBQUFBQUFaR2hoYzJoWUlQdUViYlBKM25FbTVNbTZSUDJ2REp1b2h0dVQ1L2s2UDVNeXdTeWIzNmtsWkc1aGJXVnVhblZ0WW1ZZ2JXRnVhV1psYzNScVpYaGpiSFZ6YVc5dWM0R2laWE4wWVhKMEdRR1habXhsYm1kMGFCa2VCQUFBQWo1cWRXMWlBQUFBSjJwMWJXUmpNbU5zQUJFQUVJQUFBS29BT0p0eEEyTXljR0V1WTJ4aGFXMHVkaklBQUFBQ0QyTmliM0tsWTJGc1oyWnphR0V5TlRacGMybG5ibUYwZFhKbGVFMXpaV3htSTJwMWJXSm1QUzlqTW5CaEwzVnlianBqTW5CaE9qVXdPREJrT1dZNUxUaGlOakV0TkdGa1l5MDRNR1UwTFRFeE5qa3haams1TkRBNE9TOWpNbkJoTG5OcFoyNWhkSFZ5WldwcGJuTjBZVzVqWlVsRWVDeDRiWEE2YVdsa09qQTFabVptT0RneExUZGpZVFl0TkdWbE5TMDVNR0poTFRRNFkySmhaRFUzWmpZM09YSmpjbVZoZEdWa1gyRnpjMlZ5ZEdsdmJuT0RvbU4xY214NExYTmxiR1lqYW5WdFltWTlZekp3WVM1aGMzTmxjblJwYjI1ekwyTXljR0V1YVc1bmNtVmthV1Z1ZEM1Mk0yUm9ZWE5vV0NDS2FST0QwK2pwb1Q0V2FIVGtJY2VOM2J6LzFqdGRUMUJ4RGI4bHdPTFpKYUpqZFhKc2VDcHpaV3htSTJwMWJXSm1QV015Y0dFdVlYTnpaWEowYVc5dWN5OWpNbkJoTG1GamRHbHZibk11ZGpKa2FHRnphRmdnMkY0cytoNzg4UVBvTnFLTmFEOTBXVHQwVDgwUzMxU2pqVXI0U2VtZGFRNmlZM1Z5YkhncGMyVnNaaU5xZFcxaVpqMWpNbkJoTG1GemMyVnlkR2x2Ym5Ndll6SndZUzVvWVhOb0xtUmhkR0ZrYUdGemFGZ2dtcXVBWnc3QlRNeVdaeXYvWCt0OWZWWVVadzBRVGtzQ24zMTB0U3F2ejBwMFkyeGhhVzFmWjJWdVpYSmhkRzl5WDJsdVptK2paRzVoYldWdlFXNTBhSEp2Y0dsaklFWnBiR1Z6WjNabGNuTnBiMjVsTVM0d0xqQnJjM0JsWTFabGNuTnBiMjVsTWk0MExqQUFBQkE0YW5WdFlnQUFBQ2hxZFcxa1l6Smpjd0FSQUJDQUFBQ3FBRGliY1FOak1uQmhMbk5wWjI1aGRIVnlaUUFBQUJBSVkySnZjdEtFV1FJU29nRW1HQ0ZaQWdvd2dnSUdNSUlCamFBREFnRUNBaFJBNWFBSzdzSTUwTDY0Zy9vR1FnVTlaMVVUQURBS0JnZ3Foa2pPUFFRREF6QkpNUmN3RlFZRFZRUUtFdzVCYm5Sb2NtOXdhV01zSUZCQ1F6RXVNQ3dHQTFVRUF4TWxRVzUwYUhKdmNHbGpJRU52Ym5SbGJuUWdRM0psWkdWdWRHbGhiSE1nVW05dmRDQkRRVEFlRncweU5qQTRNRGN4T0RRek5UWmFGdzB5T0RBNE1EWXhPVFF6TlRaYU1FUXhGekFWQmdOVkJBb1REa0Z1ZEdoeWIzQnBZeXdnVUVKRE1Ta3dKd1lEVlFRREV5QkJiblJvY205d2FXTWdRMnhoZFdSbElFTnZiblJsYm5RZ1UybG5ibWx1WnpCWk1CTUdCeXFHU000OUFnRUdDQ3FHU000OUF3RUhBMElBQkpoNkNtdkxVQmdGRk5VMHZVS2xPVnRFNmRqZDE3TDVTdXdYMExlbUZpc0JNM2RrZC8zY3lqeEZBM1FvNVM0NmZYMC9paFkwVlo3bWZiOUtGNzAzdDVPaldEQldNQTRHQTFVZER3RUIvd1FFQXdJSGdEQVZCZ05WSFNVRURqQU1CZ29yQmdFRUFZUG9YZ0lCTUF3R0ExVWRFd0VCL3dRQ01BQXdId1lEVlIwakJCZ3dGb0FVemxIaUJJRk9aRnNqK09QRXo1bytuTUhYWE1Jd0NnWUlLb1pJemowRUF3TURad0F3WkFJd01YTWRGSjRCZXRMTFZZN09SdUU5bm9xYmJBWk9abi9hQXJYeVR3RkFaZktyUHp4RjJ2UG9KTmYxK1VDZGcxWEdBakJ3WDF6ZDlXR3FZa3FtTDVTRnF3MVF5U2pyMXpKZnBKTTkrMXJkRHdTUExNT1BPakt1aVhqb1UvcFVVZUc5UndtaFkzQmhaRmtObmdBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFQWllRQUpRbk53anRkT3Y1QW9PL1J4V21CZFdpQllXaUcwckVmb3U5WWVQU0J4UktjUTVMY3laUHpkSTRQZExrWEtORjhCcjlYR3J2azlyU2xHaTI5TTdGWGc9PC9jMnBhOm1hbmlmZXN0PjwvbWV0YWRhdGE+PC9zdmc+Cg==" alt="Nafis Rahman logo" width="28" height="28" class="w-7 h-7 rounded-sm">
+        <span class="font-headline text-title-md text-on-primary">Nafis Rahman</span>
+      </a>
+      <div class="flex items-center gap-gutter-xs shrink-0">
+        <a href="admin.html" aria-label="Admin Login" class="w-9 h-9 rounded-DEFAULT border border-on-primary/30 text-on-primary flex items-center justify-center">
+          <span class="material-symbols-outlined text-base" aria-hidden="true">lock</span>
+        </a>
+        <a href="https://example.com/files/nafis-rahman-cv.pdf" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-DEFAULT bg-surface text-primary font-label text-label-sm">
+          <span class="material-symbols-outlined text-sm" aria-hidden="true">download</span>
+          <span>CV</span>
+        </a>
+      </div>
+    </div>
+
+    <!-- Visible Phone Navigation Bar -->
+    <nav id="phone-nav" aria-label="Phone Section Navigation" class="flex items-center overflow-x-auto no-scrollbar border-t border-on-primary/15 bg-primary px-gutter-sm">
+      <a href="#home" data-go="home" data-active="true" aria-current="page" class="phone-nav-link shrink-0 px-3 py-2.5 font-label text-label-sm text-on-primary border-b-2 border-transparent data-[active=true]:text-on-primary data-[active=true]:border-on-primary whitespace-nowrap">Home</a>
+      <a href="#education" data-go="education" class="phone-nav-link shrink-0 px-3 py-2.5 font-label text-label-sm text-on-primary border-b-2 border-transparent data-[active=true]:text-on-primary data-[active=true]:border-on-primary whitespace-nowrap">Education</a>
+      <a href="#skills" data-go="skills" class="phone-nav-link shrink-0 px-3 py-2.5 font-label text-label-sm text-on-primary border-b-2 border-transparent data-[active=true]:text-on-primary data-[active=true]:border-on-primary whitespace-nowrap">Skills</a>
+      <a href="#experience" data-go="experience" class="phone-nav-link shrink-0 px-3 py-2.5 font-label text-label-sm text-on-primary border-b-2 border-transparent data-[active=true]:text-on-primary data-[active=true]:border-on-primary whitespace-nowrap">Experience</a>
+      <a href="#achievements" data-go="achievements" class="phone-nav-link shrink-0 px-3 py-2.5 font-label text-label-sm text-on-primary border-b-2 border-transparent data-[active=true]:text-on-primary data-[active=true]:border-on-primary whitespace-nowrap">Achievements</a>
+      <a href="#projects" data-go="projects" class="phone-nav-link shrink-0 px-3 py-2.5 font-label text-label-sm text-on-primary border-b-2 border-transparent data-[active=true]:text-on-primary data-[active=true]:border-on-primary whitespace-nowrap">Projects</a>
+      <a href="#seminars" data-go="seminars" class="phone-nav-link shrink-0 px-3 py-2.5 font-label text-label-sm text-on-primary border-b-2 border-transparent data-[active=true]:text-on-primary data-[active=true]:border-on-primary whitespace-nowrap">Seminars</a>
+      <a href="#contact" data-go="contact" class="phone-nav-link shrink-0 px-3 py-2.5 font-label text-label-sm text-on-primary border-b-2 border-transparent data-[active=true]:text-on-primary data-[active=true]:border-on-primary whitespace-nowrap">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Single-Viewport Non-Scrolling Stage -->
+  <main class="flex-1 min-h-0 relative overflow-hidden bg-surface">
+
+    <!-- PAGE 1: HOME -->
+    <section id="home" data-page="home" class="page-panel h-full flex flex-col justify-evenly gap-gutter-sm px-gutter-md py-gutter-md bg-surface-container-low">
+      <!-- Navy Executive Identity Card -->
+      <div class="rounded-lg bg-primary text-on-primary p-gutter-md shadow-sm relative overflow-hidden flex flex-col gap-gutter-sm">
+        <div aria-hidden="true" class="absolute top-2.5 right-2.5 w-8 h-8 border-t-2 border-r-2 border-accent rounded-tr-DEFAULT pointer-events-none"></div>
+        <div class="flex items-center gap-gutter-md">
+          <div class="relative w-24 h-28 shrink-0">
+            <img src="images/portrait.jpg" alt="Portrait of Nafis Rahman" width="896" height="1200" class="w-full h-full object-cover object-top rounded-t-full rounded-b-md border-2 border-accent/60">
+          </div>
+          <div class="flex flex-col gap-1 min-w-0">
+            <div class="inline-flex items-center gap-1.5 self-start px-2.5 py-0.5 rounded-full bg-surface border border-outline">
+              <span class="w-2 h-2 rounded-full bg-success shrink-0"></span>
+              <span class="font-label text-label-sm text-on-surface">Open to Roles</span>
+            </div>
+            <h1 class="font-display text-display-lg-mobile text-on-primary leading-tight">Nafis Rahman</h1>
+            <p class="font-headline text-title-md text-on-primary">Full Stack Developer</p>
+            <p class="font-body text-body-sm text-on-primary flex items-center gap-1">
+              <span class="material-symbols-outlined text-sm shrink-0" aria-hidden="true">school</span>
+              <span>Dept. of CSE • Univ. of Dhaka</span>
+            </p>
+          </div>
+        </div>
+
+        <div class="pt-gutter-sm border-t border-on-primary/15 flex items-center justify-between gap-gutter-sm">
+          <p class="font-body text-body-sm text-on-primary italic">“Learn continuously. Build thoughtfully.”</p>
+          <div class="flex items-center gap-1.5 shrink-0">
+            <a href="https://www.linkedin.com/in/nafis-rahman-demo" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" class="w-8 h-8 rounded-DEFAULT bg-surface/10 border border-on-primary/20 flex items-center justify-center text-on-primary">
+              <svg aria-hidden="true" class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"></path></svg>
+            </a>
+            <a href="https://github.com/nafis-rahman-demo" target="_blank" rel="noopener noreferrer" aria-label="GitHub" class="w-8 h-8 rounded-DEFAULT bg-surface/10 border border-on-primary/20 flex items-center justify-center text-on-primary">
+              <svg aria-hidden="true" class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z"></path></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Core Stack Card -->
+      <div class="rounded-md bg-surface border border-outline p-gutter-md flex flex-col gap-gutter-sm shadow-sm">
+        <div class="flex items-center justify-between gap-2">
+          <span class="font-mono text-mono-sm text-on-surface-variant">CORE STACK</span>
+          <a href="#skills" data-go="skills" class="font-label text-label-sm text-primary flex items-center gap-0.5">
+            <span>All Skills</span>
+            <span class="material-symbols-outlined text-sm" aria-hidden="true">chevron_right</span>
+          </a>
+        </div>
+        <div class="flex flex-wrap gap-1.5">
+          <span class="px-2.5 py-1 rounded-full bg-surface-container-low border border-outline font-label text-label-sm text-on-surface">React</span>
+          <span class="px-2.5 py-1 rounded-full bg-surface-container-low border border-outline font-label text-label-sm text-on-surface">Node.js</span>
+          <span class="px-2.5 py-1 rounded-full bg-surface-container-low border border-outline font-label text-label-sm text-on-surface">Python</span>
+          <span class="px-2.5 py-1 rounded-full bg-surface-container-low border border-outline font-label text-label-sm text-on-surface">JavaScript</span>
+          <span class="px-2.5 py-1 rounded-full bg-surface-container-low border border-outline font-label text-label-sm text-on-surface">MySQL</span>
+          <span class="px-2.5 py-1 rounded-full bg-surface-container-low border border-outline font-label text-label-sm text-on-surface">Git</span>
+          <span class="px-2.5 py-1 rounded-full bg-surface-container-low border border-outline font-label text-label-sm text-on-surface">Figma</span>
+        </div>
+      </div>
+
+      <!-- Primary Action Buttons -->
+      <div class="grid grid-cols-2 gap-gutter-sm">
+        <a href="#projects" data-go="projects" class="inline-flex items-center justify-center gap-1.5 px-3 py-3 rounded-DEFAULT bg-primary text-on-primary font-label text-label-sm shadow-sm">
+          <span>View My Work</span>
+          <span class="material-symbols-outlined text-base" aria-hidden="true">arrow_forward</span>
+        </a>
+        <a href="https://example.com/files/nafis-rahman-cv.pdf" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-1.5 px-3 py-3 rounded-DEFAULT border border-outline bg-surface text-primary font-label text-label-sm shadow-sm">
+          <span class="material-symbols-outlined text-base" aria-hidden="true">download</span>
+          <span>Download CV</span>
+        </a>
+      </div>
+
+      <!-- Interactive 2x2 Quick Facts -->
+      <div class="grid grid-cols-2 gap-gutter-sm">
+        <a href="#experience" data-go="experience" class="p-gutter-sm rounded-md bg-surface border border-outline shadow-sm flex items-center gap-gutter-sm">
+          <span class="w-9 h-9 rounded-DEFAULT bg-primary-container text-primary flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-lg" aria-hidden="true">code</span>
+          </span>
+          <div>
+            <p class="font-headline text-label-lg text-on-surface">Full Stack</p>
+            <p class="font-body text-body-sm text-on-surface-variant">Builder</p>
+          </div>
+        </a>
+        <a href="#education" data-go="education" class="p-gutter-sm rounded-md bg-surface border border-outline shadow-sm flex items-center gap-gutter-sm">
+          <span class="w-9 h-9 rounded-DEFAULT bg-primary-container text-primary flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-lg" aria-hidden="true">school</span>
+          </span>
+          <div>
+            <p class="font-headline text-label-lg text-on-surface tabular-nums">2024–2028</p>
+            <p class="font-body text-body-sm text-on-surface-variant">DU CSE</p>
+          </div>
+        </a>
+        <a href="#achievements" data-go="achievements" class="p-gutter-sm rounded-md bg-surface border border-outline shadow-sm flex items-center gap-gutter-sm">
+          <span class="w-9 h-9 rounded-DEFAULT bg-accent-container text-on-accent-container flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-lg" aria-hidden="true">workspace_premium</span>
+          </span>
+          <div>
+            <p class="font-headline text-label-lg text-on-surface tabular-nums">GPA 5.00</p>
+            <p class="font-body text-body-sm text-on-surface-variant">SSC &amp; HSC</p>
+          </div>
+        </a>
+        <a href="#projects" data-go="projects" class="p-gutter-sm rounded-md bg-surface border border-outline shadow-sm flex items-center gap-gutter-sm">
+          <span class="w-9 h-9 rounded-DEFAULT bg-primary-container text-primary flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-lg" aria-hidden="true">layers</span>
+          </span>
+          <div>
+            <p class="font-headline text-label-lg text-on-surface tabular-nums">3 Projects</p>
+            <p class="font-body text-body-sm text-on-surface-variant">Open Source</p>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <!-- PAGE 2: EDUCATION -->
+    <section id="education" data-page="education" class="page-panel hidden h-full flex flex-col justify-center px-gutter-md py-gutter-md bg-surface-container-low">
+      <div class="flex flex-col gap-gutter-md">
+        <div class="flex flex-col gap-gutter-xs">
+          <h2 class="font-headline text-headline-lg-mobile text-on-surface">Education</h2>
+          <p class="font-body text-body-sm text-on-surface-variant">Academic background across university, college, and school.</p>
+        </div>
+
+        <article class="p-gutter-md rounded-md bg-surface border border-outline border-t-4 border-t-primary flex flex-col gap-1.5">
+          <div class="flex items-center justify-between gap-gutter-sm">
+            <span class="px-2.5 py-0.5 rounded-full bg-primary-container text-on-primary-container font-label text-label-sm">Currently studying</span>
+            <span class="font-mono text-mono-sm text-on-surface-variant tabular-nums">2024–2028</span>
+          </div>
+          <h3 class="font-headline text-title-md text-on-surface">University of Dhaka</h3>
+          <p class="font-title text-label-lg text-primary">BSc in Computer Science &amp; Engineering</p>
+          <p class="font-body text-body-sm text-on-surface-variant">Core CS, algorithms, databases, and full-stack engineering.</p>
+        </article>
+
+        <article class="p-gutter-md rounded-md bg-surface border border-outline flex flex-col gap-1">
+          <div class="flex items-center justify-between gap-gutter-sm">
+            <h3 class="font-headline text-title-md text-on-surface">Dhaka College</h3>
+            <span class="font-mono text-mono-sm text-on-surface-variant tabular-nums">2023</span>
+          </div>
+          <p class="font-body text-body-sm text-on-surface">HSC (Science) • GPA 5.00</p>
+        </article>
+
+        <article class="p-gutter-md rounded-md bg-surface border border-outline flex flex-col gap-1">
+          <div class="flex items-center justify-between gap-gutter-sm">
+            <h3 class="font-headline text-title-md text-on-surface">Govt. Laboratory High School</h3>
+            <span class="font-mono text-mono-sm text-on-surface-variant tabular-nums">2021</span>
+          </div>
+          <p class="font-body text-body-sm text-on-surface">SSC (Science) • GPA 5.00</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- PAGE 3: SKILLS -->
+    <section id="skills" data-page="skills" class="page-panel hidden h-full flex flex-col justify-center px-gutter-md py-gutter-md bg-surface">
+      <div class="flex flex-col gap-gutter-md">
+        <div class="flex flex-col gap-gutter-xs">
+          <h2 class="font-headline text-headline-lg-mobile text-on-surface">Skills &amp; Software</h2>
+          <p class="font-body text-body-sm text-on-surface-variant">Languages, frameworks, tools, and core strengths.</p>
+        </div>
+
+        <div class="grid grid-cols-1 gap-gutter-sm">
+          <div class="p-gutter-sm rounded-md bg-surface-container-low border border-outline flex flex-col gap-1.5">
+            <h3 class="font-headline text-label-lg text-primary flex items-center gap-1.5">
+              <span class="material-symbols-outlined text-base" aria-hidden="true">code</span>
+              <span>Programming</span>
+            </h3>
+            <div class="flex flex-wrap gap-1.5">
+              <span class="px-2.5 py-0.5 rounded-full bg-surface border border-outline font-label text-label-sm">Python</span>
+              <span class="px-2.5 py-0.5 rounded-full bg-surface border border-outline font-label text-label-sm">JavaScript</span>
+              <span class="px-2.5 py-0.5 rounded-full bg-surface border border-outline font-label text-label-sm">C</span>
+              <span class="px-2.5 py-0.5 rounded-full bg-surface border border-outline font-label text-label-sm">C++</span>
+            </div>
+          </div>
+
+          <div class="p-gutter-sm rounded-md bg-surface-container-low border border-outline flex flex-col gap-1.5">
+            <h3 class="font-headline text-label-lg text-primary flex items-center gap-1.5">
+              <span class="material-symbols-outlined text-base" aria-hidden="true">public</span>
+              <span>Web Development</span>
+            </h3>
+            <div class="flex flex-wrap gap-1.5">
+              <span class="px-2.5 py-0.5 rounded-full bg-surface border border-outline font-label text-label-sm">React</span>
+              <span class="px-2.5 py-0.5 rounded-full bg-surface border border-outline font-label text-label-sm">Node.js</span>
+              <span class="px-2.5 py-0.5 rounded-full bg-surface border border-outline font-label text-label-sm">HTML</span>
+              <span class="px-2.5 py-0.5 rounded-full bg-surface border border-outline font-label text-label-sm">CSS</span>
+              <span class="px-2.5 py-0.5 rounded-full bg-surface border border-outline font-label text-label-sm">Responsive</span>
+            </div>
+          </div>
+
+          <div class="p-gutter-sm rounded-md bg-surface-container-low border border-outline flex flex-col gap-1.5">
+            <h3 class="font-headline text-label-lg text-primary flex items-center gap-1.5">
+              <span class="material-symbols-outlined text-base" aria-hidden="true">build</span>
+              <span>Software &amp; Tools</span>
+            </h3>
+            <div class="flex flex-wrap gap-1.5">
+              <span class="px-2.5 py-0.5 rounded-full bg-surface border border-outline font-label text-label-sm">VS Code</span>
+              <span class="px-2.5 py-0.5 rounded-full bg-surface border border-outline font-label text-label-sm">Git</span>
+              <span class="px-2.5 py-0.5 rounded-full bg-surface border border-outline font-label text-label-sm">GitHub</span>
+              <span class="px-2.5 py-0.5 rounded-full bg-surface border border-outline font-label text-label-sm">Figma</span>
+              <span class="px-2.5 py-0.5 rounded-full bg-surface border border-outline font-label text-label-sm">MySQL</span>
+            </div>
+          </div>
+
+          <div class="p-gutter-sm rounded-md bg-surface-container-low border border-outline flex flex-col gap-1.5">
+            <h3 class="font-headline text-label-lg text-accent flex items-center gap-1.5">
+              <span class="material-symbols-outlined text-base" aria-hidden="true">groups</span>
+              <span>Professional</span>
+            </h3>
+            <div class="flex flex-wrap gap-1.5">
+              <span class="px-2.5 py-0.5 rounded-full bg-surface border border-outline font-label text-label-sm">Problem-solving</span>
+              <span class="px-2.5 py-0.5 rounded-full bg-surface border border-outline font-label text-label-sm">Teamwork</span>
+              <span class="px-2.5 py-0.5 rounded-full bg-surface border border-outline font-label text-label-sm">Communication</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PAGE 4: EXPERIENCE -->
+    <section id="experience" data-page="experience" class="page-panel hidden h-full flex flex-col justify-center px-gutter-md py-gutter-md bg-surface-container-low">
+      <div class="flex flex-col gap-gutter-sm">
+        <div class="flex flex-col gap-gutter-xs">
+          <h2 class="font-headline text-headline-lg-mobile text-on-surface">Experience</h2>
+          <p class="font-body text-body-sm text-on-surface-variant">Competitions, volunteering, and builds.</p>
+        </div>
+
+        <div class="flex flex-col gap-gutter-sm">
+          <article class="p-gutter-sm rounded-md bg-surface border border-outline flex flex-col gap-1">
+            <div class="flex items-center justify-between gap-2">
+              <span class="px-2 py-0.5 rounded-full bg-primary-container text-on-primary-container font-label text-label-sm">Competition</span>
+              <span class="font-mono text-mono-sm text-on-surface-variant tabular-nums">2025</span>
+            </div>
+            <h3 class="font-headline text-title-md text-on-surface">University Programming Contest</h3>
+            <p class="font-body text-body-sm text-on-surface-variant">Placed as Top 20 Finalist solving algorithmic problems.</p>
+          </article>
+
+          <article class="p-gutter-sm rounded-md bg-surface border border-outline flex flex-col gap-1">
+            <div class="flex items-center justify-between gap-2">
+              <span class="px-2 py-0.5 rounded-full bg-accent-container text-on-accent-container font-label text-label-sm">Volunteering</span>
+              <span class="font-mono text-mono-sm text-on-surface-variant tabular-nums">2025–Present</span>
+            </div>
+            <h3 class="font-headline text-title-md text-on-surface">Student Volunteer</h3>
+            <p class="font-body text-body-sm text-on-surface-variant">Organising coding sessions and mentoring peers.</p>
+          </article>
+
+          <article class="p-gutter-sm rounded-md bg-surface border border-outline flex flex-col gap-1">
+            <div class="flex items-center justify-between gap-2">
+              <span class="px-2 py-0.5 rounded-full bg-primary-container text-on-primary-container font-label text-label-sm">Competition</span>
+              <span class="font-mono text-mono-sm text-on-surface-variant tabular-nums">2023</span>
+            </div>
+            <h3 class="font-headline text-title-md text-on-surface">Science &amp; Tech Fair Presenter</h3>
+            <p class="font-body text-body-sm text-on-surface-variant">Pitched student web prototype; earned Presentation Award.</p>
+          </article>
+
+          <article class="p-gutter-sm rounded-md bg-surface border border-outline flex flex-col gap-1">
+            <div class="flex items-center justify-between gap-2">
+              <span class="px-2 py-0.5 rounded-full bg-surface-container text-on-surface font-label text-label-sm">Work / Practice</span>
+              <span class="font-mono text-mono-sm text-on-surface-variant tabular-nums">2023–Present</span>
+            </div>
+            <h3 class="font-headline text-title-md text-on-surface">Full Stack Practice &amp; Open-Source</h3>
+            <p class="font-body text-body-sm text-on-surface-variant">Building responsive web apps with React, Node.js &amp; MySQL.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PAGE 5: ACHIEVEMENTS -->
+    <section id="achievements" data-page="achievements" class="page-panel hidden h-full flex flex-col justify-center px-gutter-md py-gutter-md bg-surface">
+      <div class="flex flex-col gap-gutter-md">
+        <div class="flex flex-col gap-gutter-xs">
+          <h2 class="font-headline text-headline-lg-mobile text-on-surface">Achievements</h2>
+          <p class="font-body text-body-sm text-on-surface-variant">Honors, awards, and verified certifications.</p>
+        </div>
+
+        <div class="flex flex-col gap-gutter-sm">
+          <div class="p-gutter-sm rounded-DEFAULT bg-surface-container-low border border-outline flex items-center justify-between gap-2">
+            <div class="flex items-center gap-2">
+              <span class="material-symbols-outlined text-success text-lg shrink-0" aria-hidden="true">check_circle</span>
+              <span class="font-body text-body-sm text-on-surface">DU Programming Contest — Top 20 Finalist</span>
+            </div>
+            <span class="font-mono text-mono-sm text-on-surface-variant tabular-nums shrink-0">2025</span>
+          </div>
+          <div class="p-gutter-sm rounded-DEFAULT bg-surface-container-low border border-outline flex items-center justify-between gap-2">
+            <div class="flex items-center gap-2">
+              <span class="material-symbols-outlined text-success text-lg shrink-0" aria-hidden="true">check_circle</span>
+              <span class="font-body text-body-sm text-on-surface">Inter-College Science Fair — Presentation Award</span>
+            </div>
+            <span class="font-mono text-mono-sm text-on-surface-variant tabular-nums shrink-0">2023</span>
+          </div>
+          <div class="p-gutter-sm rounded-DEFAULT bg-surface-container-low border border-outline flex items-center justify-between gap-2">
+            <div class="flex items-center gap-2">
+              <span class="material-symbols-outlined text-success text-lg shrink-0" aria-hidden="true">check_circle</span>
+              <span class="font-body text-body-sm text-on-surface">SSC &amp; HSC Academic Results — GPA 5.00</span>
+            </div>
+            <span class="font-mono text-mono-sm text-on-surface-variant tabular-nums shrink-0">2023</span>
+          </div>
+          <div class="p-gutter-sm rounded-DEFAULT bg-surface-container-low border border-outline flex items-center justify-between gap-2">
+            <div class="flex items-center gap-2">
+              <span class="material-symbols-outlined text-primary text-lg shrink-0" aria-hidden="true">verified</span>
+              <span class="font-body text-body-sm text-on-surface">Responsive Web Design (freeCodeCamp)</span>
+            </div>
+            <span class="font-mono text-mono-sm text-on-surface-variant tabular-nums shrink-0">2025</span>
+          </div>
+          <div class="p-gutter-sm rounded-DEFAULT bg-surface-container-low border border-outline flex items-center justify-between gap-2">
+            <div class="flex items-center gap-2">
+              <span class="material-symbols-outlined text-primary text-lg shrink-0" aria-hidden="true">verified</span>
+              <span class="font-body text-body-sm text-on-surface">Python for Everybody &amp; Git/GitHub</span>
+            </div>
+            <span class="font-mono text-mono-sm text-on-surface-variant tabular-nums shrink-0">2024</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PAGE 6: PROJECTS (Inline Card Switcher) -->
+    <section id="projects" data-page="projects" class="page-panel hidden h-full flex flex-col justify-between px-gutter-md py-gutter-md bg-surface-container-low">
+      <div class="flex items-center justify-between gap-gutter-sm">
+        <div>
+          <h2 class="font-headline text-headline-lg-mobile text-on-surface">Featured Projects</h2>
+          <p class="font-body text-body-sm text-on-surface-variant">Swipe or tap to browse builds.</p>
+        </div>
+        <span id="proj-counter" class="font-mono text-mono-sm text-primary tabular-nums">01 / 03</span>
+      </div>
+
+      <div class="flex-1 min-h-0 flex flex-col justify-center py-gutter-sm">
+        <article class="proj-slide rounded-md bg-surface border border-outline shadow-sm overflow-hidden flex flex-col">
+          <div class="aspect-video w-full overflow-hidden bg-surface-container">
+            <img src="images/campusconnect.jpg" alt="CampusConnect student portal" class="w-full h-full object-cover">
+          </div>
+          <div class="p-gutter-md flex flex-col gap-gutter-sm">
+            <div class="flex items-center justify-between gap-2">
+              <h3 class="font-headline text-title-lg text-on-surface">CampusConnect</h3>
+              <span class="px-2.5 py-0.5 rounded-full bg-surface-container font-label text-label-sm text-on-surface-variant">Web App</span>
+            </div>
+            <p class="font-body text-body-sm text-on-surface-variant">A student-focused platform bringing campus announcements, resources, and event schedules into one workspace.</p>
+            <div class="grid grid-cols-2 gap-gutter-sm pt-1">
+              <a href="https://example.com/campusconnect" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-1 px-3 py-2 rounded-DEFAULT bg-primary text-on-primary font-label text-label-sm">Live Demo</a>
+              <a href="https://github.com/nafis-rahman-demo/campusconnect" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-1 px-3 py-2 rounded-DEFAULT border border-outline text-on-surface font-label text-label-sm">Source Code</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="proj-slide hidden rounded-md bg-surface border border-outline shadow-sm overflow-hidden flex flex-col">
+          <div class="aspect-video w-full overflow-hidden bg-surface-container">
+            <img src="images/greensteps.jpg" alt="GreenSteps sustainability tracker" class="w-full h-full object-cover">
+          </div>
+          <div class="p-gutter-md flex flex-col gap-gutter-sm">
+            <div class="flex items-center justify-between gap-2">
+              <h3 class="font-headline text-title-lg text-on-surface">GreenSteps</h3>
+              <span class="px-2.5 py-0.5 rounded-full bg-surface-container font-label text-label-sm text-on-surface-variant">Sustainability</span>
+            </div>
+            <p class="font-body text-body-sm text-on-surface-variant">An interactive sustainability tracker encouraging students to build eco-friendly daily habits through challenges.</p>
+            <div class="grid grid-cols-2 gap-gutter-sm pt-1">
+              <a href="https://example.com/greensteps" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-1 px-3 py-2 rounded-DEFAULT bg-primary text-on-primary font-label text-label-sm">Live Demo</a>
+              <a href="https://github.com/nafis-rahman-demo/greensteps" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-1 px-3 py-2 rounded-DEFAULT border border-outline text-on-surface font-label text-label-sm">Source Code</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="proj-slide hidden rounded-md bg-surface border border-outline shadow-sm overflow-hidden flex flex-col">
+          <div class="aspect-video w-full overflow-hidden bg-surface-container">
+            <img src="images/studymate.jpg" alt="StudyMate study planner" class="w-full h-full object-cover">
+          </div>
+          <div class="p-gutter-md flex flex-col gap-gutter-sm">
+            <div class="flex items-center justify-between gap-2">
+              <h3 class="font-headline text-title-lg text-on-surface">StudyMate</h3>
+              <span class="px-2.5 py-0.5 rounded-full bg-surface-container font-label text-label-sm text-on-surface-variant">Productivity</span>
+            </div>
+            <p class="font-body text-body-sm text-on-surface-variant">A streamlined weekly study planner helping students organise coursework, goals, and revision sprints.</p>
+            <div class="grid grid-cols-2 gap-gutter-sm pt-1">
+              <a href="https://example.com/studymate" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-1 px-3 py-2 rounded-DEFAULT bg-primary text-on-primary font-label text-label-sm">Live Demo</a>
+              <a href="https://github.com/nafis-rahman-demo/studymate" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-1 px-3 py-2 rounded-DEFAULT border border-outline text-on-surface font-label text-label-sm">Source Code</a>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="flex items-center justify-center gap-gutter-md">
+        <button type="button" data-car="proj" data-dir="-1" aria-label="Previous project" class="w-10 h-10 rounded-full border border-outline bg-surface flex items-center justify-center text-on-surface">
+          <span class="material-symbols-outlined" aria-hidden="true">chevron_left</span>
+        </button>
+        <span class="font-label text-label-sm text-on-surface-variant">Project Slide</span>
+        <button type="button" data-car="proj" data-dir="1" aria-label="Next project" class="w-10 h-10 rounded-full border border-outline bg-surface flex items-center justify-center text-on-surface">
+          <span class="material-symbols-outlined" aria-hidden="true">chevron_right</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- PAGE 7: SEMINARS (Inline Card Switcher) -->
+    <section id="seminars" data-page="seminars" class="page-panel hidden h-full flex flex-col justify-between px-gutter-md py-gutter-md bg-surface">
+      <div class="flex items-center justify-between gap-gutter-sm">
+        <div>
+          <h2 class="font-headline text-headline-lg-mobile text-on-surface">Seminars Attended</h2>
+          <p class="font-body text-body-sm text-on-surface-variant">Forums and summits attended.</p>
+        </div>
+        <span id="sem-counter" class="font-mono text-mono-sm text-primary tabular-nums">01 / 03</span>
+      </div>
+
+      <div class="flex-1 min-h-0 flex flex-col justify-center py-gutter-sm">
+        <article class="sem-slide rounded-md bg-surface-container-low border border-outline shadow-sm overflow-hidden flex flex-col">
+          <div class="aspect-video w-full overflow-hidden bg-surface-container">
+            <img src="images/seminar-bunmun.webp" alt="BUNMUN seminar audience" class="w-full h-full object-cover">
+          </div>
+          <div class="p-gutter-md flex flex-col gap-gutter-xs">
+            <div class="flex items-center justify-between gap-2">
+              <h3 class="font-headline text-title-lg text-on-surface">BUNMUN</h3>
+              <span class="px-2.5 py-0.5 rounded-full bg-surface border border-outline font-label text-label-sm text-on-surface-variant">Model UN</span>
+            </div>
+            <p class="font-body text-body-sm text-on-surface-variant">Bangladesh University National Model United Nations</p>
+          </div>
+        </article>
+
+        <article class="sem-slide hidden rounded-md bg-surface-container-low border border-outline shadow-sm overflow-hidden flex flex-col">
+          <div class="aspect-video w-full overflow-hidden bg-surface-container">
+            <img src="images/seminar-bupf.webp" alt="BUPF seminar audience" class="w-full h-full object-cover">
+          </div>
+          <div class="p-gutter-md flex flex-col gap-gutter-xs">
+            <div class="flex items-center justify-between gap-2">
+              <h3 class="font-headline text-title-lg text-on-surface">BUPF</h3>
+              <span class="px-2.5 py-0.5 rounded-full bg-surface border border-outline font-label text-label-sm text-on-surface-variant">Policy Forum</span>
+            </div>
+            <p class="font-body text-body-sm text-on-surface-variant">Bangladesh University Policy Forum</p>
+          </div>
+        </article>
+
+        <article class="sem-slide hidden rounded-md bg-surface-container-low border border-outline shadow-sm overflow-hidden flex flex-col">
+          <div class="aspect-video w-full overflow-hidden bg-surface-container">
+            <img src="images/seminar-buys.webp" alt="BUYS seminar audience" class="w-full h-full object-cover">
+          </div>
+          <div class="p-gutter-md flex flex-col gap-gutter-xs">
+            <div class="flex items-center justify-between gap-2">
+              <h3 class="font-headline text-title-lg text-on-surface">BUYS</h3>
+              <span class="px-2.5 py-0.5 rounded-full bg-surface border border-outline font-label text-label-sm text-on-surface-variant">Youth Summit</span>
+            </div>
+            <p class="font-body text-body-sm text-on-surface-variant">Bangladesh University Youth Summit</p>
+          </div>
+        </article>
+      </div>
+
+      <div class="flex items-center justify-center gap-gutter-md">
+        <button type="button" data-car="sem" data-dir="-1" aria-label="Previous seminar" class="w-10 h-10 rounded-full border border-outline bg-surface-container-low flex items-center justify-center text-on-surface">
+          <span class="material-symbols-outlined" aria-hidden="true">chevron_left</span>
+        </button>
+        <span class="font-label text-label-sm text-on-surface-variant">Seminar Slide</span>
+        <button type="button" data-car="sem" data-dir="1" aria-label="Next seminar" class="w-10 h-10 rounded-full border border-outline bg-surface-container-low flex items-center justify-center text-on-surface">
+          <span class="material-symbols-outlined" aria-hidden="true">chevron_right</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- PAGE 8: CONTACT -->
+    <section id="contact" data-page="contact" class="page-panel hidden h-full flex flex-col justify-center px-gutter-md py-gutter-md bg-surface-container-low">
+      <div class="flex flex-col gap-gutter-md">
+        <div class="flex flex-col gap-gutter-xs">
+          <h2 class="font-headline text-headline-lg-mobile text-on-surface">Contact Me</h2>
+          <p class="font-body text-body-sm text-on-surface-variant">Have an opportunity or idea? Send a message.</p>
+        </div>
+
+        <div class="grid grid-cols-2 gap-gutter-sm">
+          <a href="mailto:nafis.rahman.demo@example.com" class="p-gutter-sm rounded-DEFAULT bg-surface border border-outline flex items-center gap-2 min-w-0">
+            <span class="material-symbols-outlined text-primary text-lg shrink-0" aria-hidden="true">mail</span>
+            <span class="font-label text-label-sm text-on-surface truncate">Email</span>
+          </a>
+          <a href="https://wa.me/8801700123456" target="_blank" rel="noopener noreferrer" class="p-gutter-sm rounded-DEFAULT bg-surface border border-outline flex items-center gap-2 min-w-0">
+            <span class="material-symbols-outlined text-success text-lg shrink-0" aria-hidden="true">chat</span>
+            <span class="font-label text-label-sm text-on-surface truncate">WhatsApp</span>
+          </a>
+        </div>
+
+        <form id="contact-form" class="p-gutter-md rounded-md bg-surface border border-outline flex flex-col gap-gutter-sm">
+          <input type="text" name="name" required placeholder="Your Name" aria-label="Your Name" class="rounded-DEFAULT bg-surface-container-low border border-outline px-3 py-2 text-body-lg text-on-surface">
+          <input type="email" name="email" required placeholder="Your Email" aria-label="Your Email" class="rounded-DEFAULT bg-surface-container-low border border-outline px-3 py-2 text-body-lg text-on-surface">
+          <input type="text" name="subject" required placeholder="Subject" aria-label="Subject" class="rounded-DEFAULT bg-surface-container-low border border-outline px-3 py-2 text-body-lg text-on-surface">
+          <textarea name="message" rows="2" required placeholder="Your Message..." aria-label="Your Message" class="rounded-DEFAULT bg-surface-container-low border border-outline px-3 py-2 text-body-lg text-on-surface"></textarea>
+          <button type="submit" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-2.5 rounded-DEFAULT bg-primary text-on-primary font-label text-label-lg">
+            <span>Send Message</span>
+            <span class="material-symbols-outlined text-base" aria-hidden="true">send</span>
+          </button>
+          <div id="form-success" role="status" aria-live="polite" class="hidden p-gutter-xs rounded-DEFAULT bg-surface-container-low border border-success text-on-surface font-body text-body-sm">
+            Thank you! Your message has been sent.
+          </div>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Mobile Linear Stepper Bottom Bar -->
+  <footer class="h-14 shrink-0 border-t border-outline bg-surface z-40">
+    <div class="h-full px-gutter-md flex items-center justify-between gap-gutter-sm">
+      <button id="prev-page-btn" type="button" class="inline-flex items-center gap-1 px-3 py-2 rounded-DEFAULT font-label text-label-sm text-on-surface disabled:opacity-30">
+        <span class="material-symbols-outlined text-lg" aria-hidden="true">arrow_back</span>
+        <span>Prev</span>
+      </button>
+
+      <div class="flex items-center gap-gutter-sm">
+        <span id="page-counter" class="font-mono text-mono-sm text-on-surface-variant tabular-nums">01 / 08</span>
+        <div id="linear-dots" class="flex items-center gap-1" role="tablist" aria-label="Section progress"></div>
+      </div>
+
+      <button id="next-page-btn" type="button" class="inline-flex items-center gap-1 px-3 py-2 rounded-DEFAULT font-label text-label-sm text-primary disabled:opacity-30">
+        <span>Next</span>
+        <span class="material-symbols-outlined text-lg" aria-hidden="true">arrow_forward</span>
+      </button>
+    </div>
+  </footer>
+
+  <!-- Admin Login Modal -->
+  
+
+  <script>
+    (function () {
+      var ORDER = ['home', 'education', 'skills', 'experience', 'achievements', 'projects', 'seminars', 'contact'];
+      var LABEL = { home: 'Home', education: 'Education', skills: 'Skills', experience: 'Experience', achievements: 'Achievements', projects: 'Projects', seminars: 'Seminars', contact: 'Contact' };
+      var curIdx = 0;
+      var panels = ORDER.map(function (id) { return document.getElementById(id); });
+      var navLinks = Array.from(document.querySelectorAll('.phone-nav-link'));
+      var phoneNav = document.getElementById('phone-nav');
+      var prevBtn = document.getElementById('prev-page-btn');
+      var nextBtn = document.getElementById('next-page-btn');
+      var counter = document.getElementById('page-counter');
+      var dotsWrap = document.getElementById('linear-dots');
+
+      dotsWrap.innerHTML = ORDER.map(function (id, i) {
+        return '<button type="button" data-idx="' + i + '" aria-label="Go to ' + LABEL[id] + '" class="h-1.5 rounded-full ' + (i === 0 ? 'w-4 bg-primary' : 'w-1.5 bg-outline') + '"></button>';
+      }).join('');
+      var dots = Array.from(dotsWrap.querySelectorAll('button'));
+
+      function showPage(idx) {
+        curIdx = Math.max(0, Math.min(ORDER.length - 1, idx));
+        var activeId = ORDER[curIdx];
+        panels.forEach(function (p, i) { p.classList.toggle('hidden', i !== curIdx); });
+        navLinks.forEach(function (a) {
+          var on = a.getAttribute('data-go') === activeId;
+          a.setAttribute('data-active', on ? 'true' : 'false');
+          if (on) {
+            a.setAttribute('aria-current', 'page');
+            if (phoneNav) phoneNav.scrollTo({ left: a.offsetLeft - (phoneNav.clientWidth - a.offsetWidth) / 2, behavior: 'smooth' });
+          } else {
+            a.removeAttribute('aria-current');
+          }
+        });
+        dots.forEach(function (d, i) {
+          d.className = 'h-1.5 rounded-full ' + (i === curIdx ? 'w-4 bg-primary' : 'w-1.5 bg-outline');
+        });
+        counter.textContent = '0' + (curIdx + 1) + ' / 0' + ORDER.length;
+        prevBtn.disabled = curIdx === 0;
+        nextBtn.disabled = curIdx === ORDER.length - 1;
+      }
+
+      document.querySelectorAll('[data-go]').forEach(function (el) {
+        el.addEventListener('click', function (e) {
+          var id = el.getAttribute('data-go');
+          var idx = ORDER.indexOf(id);
+          if (idx !== -1) { e.preventDefault(); showPage(idx); }
+        });
+      });
+      dotsWrap.addEventListener('click', function (e) {
+        var b = e.target.closest('button[data-idx]');
+        if (b) showPage(+b.getAttribute('data-idx'));
+      });
+      prevBtn.addEventListener('click', function () { showPage(curIdx - 1); });
+      nextBtn.addEventListener('click', function () { showPage(curIdx + 1); });
+
+      var carIdx = { proj: 0, sem: 0 };
+      function updateCar(name) {
+        var slides = Array.from(document.querySelectorAll('.' + name + '-slide'));
+        var i = carIdx[name];
+        slides.forEach(function (s, idx) { s.classList.toggle('hidden', idx !== i); });
+        var c = document.getElementById(name + '-counter');
+        if (c) c.textContent = '0' + (i + 1) + ' / 0' + slides.length;
+      }
+      document.querySelectorAll('[data-car]').forEach(function (b) {
+        b.addEventListener('click', function () {
+          var name = b.getAttribute('data-car');
+          var dir = +b.getAttribute('data-dir');
+          var len = document.querySelectorAll('.' + name + '-slide').length;
+          carIdx[name] = (carIdx[name] + dir + len) % len;
+          updateCar(name);
+        });
+      });
+
+      var form = document.getElementById('contact-form');
+      var success = document.getElementById('form-success');
+      if (form && success) {
+        form.addEventListener('submit', function (e) { e.preventDefault(); success.classList.remove('hidden'); form.reset(); });
+      }
+
+      var adminModal = document.getElementById('admin-modal');
+      var adminClose = document.getElementById('admin-modal-close');
+      var adminForm = document.getElementById('admin-login-form');
+      var adminStatus = document.getElementById('admin-login-status');
+      document.querySelectorAll('[data-open-admin]').forEach(function (el) {
+        el.addEventListener('click', function () { if (adminModal) adminModal.classList.remove('hidden'); });
+      });
+      if (adminClose && adminModal) {
+        adminClose.addEventListener('click', function () { adminModal.classList.add('hidden'); });
+        adminModal.addEventListener('click', function (e) { if (e.target === adminModal) adminModal.classList.add('hidden'); });
+      }
+      if (adminForm && adminStatus) {
+        adminForm.addEventListener('submit', function (e) { e.preventDefault(); adminStatus.classList.remove('hidden'); });
+      }
+
+      showPage(0);
+    })();
+  </script>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
+  <script>// Supabase > Project Settings > API. Use the anon/publishable key, never service_role.
+window.SUPABASE_URL = 'https://jjyynshpgqoizexywxml.supabase.co';
+window.SUPABASE_ANON_KEY = 'sb_publishable_C2nirxCSj2YoNVk_jAk0Og_2DIFKhs6';
+</script>
+  <script>(async () => {
+const O = {"activeTheme": "tech-enthusiast", "person": {"name": "Nafis Rahman", "title": "Full Stack Developer", "department": "Department of Computer Science & Engineering", "university": "University of Dhaka", "availability": "Open to Full Stack Roles & Internships", "location": "Dhaka, Bangladesh", "email": "nafis.rahman.demo@example.com", "phone": "+880 1700 123456", "cvUrl": "https://example.com/files/nafis-rahman-cv.pdf", "motto": "Learn continuously. Build thoughtfully. Create impact.", "portrait": "images/portrait.jpg", "heroStack": ["React", "Node.js", "Python", "JavaScript", "MySQL", "Git", "Figma", "Visual Studio Code"]}, "projects": [{"title": "CampusConnect", "category": "Web Application", "role": "Full Stack & UI Developer", "description": "A student-focused platform bringing campus announcements, resources, and event schedules into one clean workspace.", "stack": ["React", "Node.js", "CSS"], "image": "images/campusconnect.jpg", "liveDemo": "https://example.com/campusconnect", "sourceCode": "https://github.com/nafis-rahman-demo/campusconnect"}, {"title": "GreenSteps", "category": "Sustainability / Social Impact", "role": "Full Stack Concept & Interface", "description": "An interactive sustainability tracker encouraging students to build eco-friendly daily habits through challenges.", "stack": ["HTML", "CSS", "JavaScript"], "image": "images/greensteps.jpg", "liveDemo": "https://example.com/greensteps", "sourceCode": "https://github.com/nafis-rahman-demo/greensteps"}, {"title": "StudyMate", "category": "Productivity Tool", "role": "Front-End & UX Developer", "description": "A streamlined weekly study planner helping students organise coursework, goals, and revision sprints.", "stack": ["JavaScript", "HTML", "CSS"], "image": "images/studymate.jpg", "liveDemo": "https://example.com/studymate", "sourceCode": "https://github.com/nafis-rahman-demo/studymate"}], "seminars": [{"title": "Contestant — University Programming Contest", "type": "Competition", "organisation": "University of Dhaka", "duration": "2025", "description": "Solved algorithmic and data-structure problems under timed contest conditions, placing as a Top 20 Finalist.", "image": ""}, {"title": "Student Volunteer", "type": "Volunteering", "organisation": "University Tech Community", "duration": "2025–Present", "description": "Organise beginner-friendly coding sessions, coordinate tech events, and mentor peers in collaborative builds.", "image": ""}, {"title": "Project Presenter — Science & Technology Fair", "type": "Competition", "organisation": "Inter-College Technology Fair", "duration": "2023", "description": "Built and pitched a student web prototype before technical judges, earning Project Presentation Recognition.", "image": ""}, {"title": "Full Stack Practice & Open-Source Builds", "type": "Work / Practice", "organisation": "Independent Development", "duration": "2023–Present", "description": "Building responsive web applications with React, Node.js, Python, and MySQL while refining UI/UX craft.", "image": ""}, {"title": "BUNMUN", "type": "Model UN", "organisation": "Bangladesh University National Model United Nations", "duration": "", "description": "", "image": "images/seminar-bunmun.webp"}, {"title": "BUPF", "type": "Policy Forum", "organisation": "Bangladesh University Policy Forum", "duration": "", "description": "", "image": "images/seminar-bupf.webp"}, {"title": "BUYS", "type": "Youth Summit", "organisation": "Bangladesh University Youth Summit", "duration": "", "description": "", "image": "images/seminar-buys.webp"}], "education": [{"institution": "University of Dhaka", "degree": "Bachelor of Science (BSc) in Computer Science and Engineering (CSE)", "duration": "2024–2028", "result": "Currently studying"}, {"institution": "Dhaka College", "degree": "Higher Secondary Certificate (HSC) • Science Group", "duration": "2023", "result": "GPA 5.00"}, {"institution": "Government Laboratory High School", "degree": "Secondary School Certificate (SSC) • Science Group", "duration": "2021", "result": "GPA 5.00"}], "skills": [{"category": "Programming", "items": ["Python", "JavaScript", "C", "C++"]}, {"category": "Web Development", "items": ["React", "Node.js", "HTML", "CSS", "Responsive Web Design"]}, {"category": "Software & Tools", "items": ["Visual Studio Code", "Git", "GitHub", "Figma", "MySQL"]}, {"category": "Professional Skills", "items": ["Problem-solving", "Teamwork", "Communication", "Time management", "Critical thinking"]}], "achievements": [{"title": "University Programming Contest — Top 20 Finalist", "year": "2025"}, {"title": "Inter-College Science & Technology Fair — Project Presentation Award", "year": "2023"}, {"title": "HSC Academic Result — GPA 5.00 (Science)", "year": "2023"}, {"title": "SSC Academic Result — GPA 5.00 (Science)", "year": "2021"}]};
+const db = supabase.createClient(window.SUPABASE_URL, window.SUPABASE_ANON_KEY);
+const $ = id => document.getElementById(id);
+const st = document.createElement('style');
+document.head.append(st);
+const cf0 = $('contact-form');
+if (cf0) {
+  const cf = cf0.cloneNode(true); cf0.replaceWith(cf);
+  const ok = $('form-success'); let okPrev = null;
+  const trap = document.createElement('input');
+  trap.type = 'text'; trap.name = 'website'; trap.tabIndex = -1; trap.autocomplete = 'off';
+  trap.setAttribute('aria-hidden', 'true'); trap.style.cssText = 'position:absolute;left:-9999px;width:1px;height:1px;opacity:0';
+  cf.append(trap);
+  cf.addEventListener('submit', async e => {
+    e.preventDefault();
+    const f = cf.elements, btn = cf.querySelector('[type=submit]');
+    if (btn) btn.disabled = true;
+    let failed = false;
+    if (!trap.value) {
+      const { error } = await db.from('messages').insert({ name: f.name.value.trim(), email: f.email.value.trim(), subject: f.subject.value.trim(), message: f.message.value.trim() });
+      failed = !!error;
+    }
+    if (btn) btn.disabled = false;
+    if (ok) { if (failed) { if (okPrev === null) okPrev = ok.innerHTML; ok.textContent = 'Sorry, your message could not be sent. Please try again or email me directly.'; } else if (okPrev !== null) { ok.innerHTML = okPrev; okPrev = null; } ok.classList.remove('hidden'); }
+    if (!failed) cf.reset();
+  });
+}
+
+const { data: row } = await db.from('portfolio_content').select('data').eq('id', 'main').single();
+if (!row || !row.data.text) return;
+const d = row.data;
+const OLD = { 'Thank you! Your message preview has been recorded in this interactive prototype.': 'Thank you! Your message has been sent.', 'Prototype form (demo preview only)': 'Your message goes straight to my inbox.' };
+for (const k in OLD) if (d.text[k] === k) d.text[k] = OLD[k];
+const texts = root => { const w = document.createTreeWalker(root, 4), a = []; while (w.nextNode()) if (!w.currentNode.parentElement.closest('script,style,#admin-modal')) a.push(w.currentNode); return a; };
+const safe = v => /^\s*(javascript|data|vbscript):/i.test(v) ? '#' : v;
+function fill(root, map) {
+  const keys = Object.keys(map).filter(k => k && map[k] !== undefined && map[k] !== k).sort((a, b) => b.length - a.length);
+  if (!keys.length) return;
+  const re = new RegExp(keys.map(k => k.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|'), 'g');
+  const swap = s => s.replace(re, m => map[m]);
+  texts(root).forEach(t => t.nodeValue = swap(t.nodeValue));
+  [root, ...root.querySelectorAll('[src],[href],[alt]')].forEach(el => ['src', 'href', 'alt'].forEach(a => {
+    const v = el.getAttribute(a);
+    if (v && swap(v) !== v) el.setAttribute(a, safe(swap(v)));
+  }));
+}
+function chips(root, from, to) {
+  let c = texts(root).find(t => t.nodeValue.trim() === from[0])?.parentElement;
+  if (!c) return false;
+  while (c.parentElement !== root && c.parentElement.textContent.trim() === from[0]) c = c.parentElement;
+  c.parentElement.replaceChildren(...to.map(v => { const n = c.cloneNode(true); fill(n, { [from[0]]: v }); return n; }));
+}
+function list(root, o, n, key) {
+  const els = o.map((item, i) => {
+    const other = (o[i + 1] || o[i - 1])[key];
+    let el = texts(root).find(t => t.nodeValue.includes(item[key]))?.parentElement;
+    while (el && !el.parentElement.textContent.includes(other)) el = el.parentElement;
+    return el;
+  });
+  if (els.some(e => !e)) return;
+  const tpl = els[els.length - 1].cloneNode(true);
+  for (let i = els.length; i < n.length; i++) { const c = tpl.cloneNode(true); els[i - 1].after(c); els.push(c); }
+  els.forEach((el, i) => {
+    const x = n[i], was = o[Math.min(i, o.length - 1)];
+    if (!x) return el.remove();
+    const map = {};
+    for (const k in was) if (typeof was[k] === 'string') map[was[k]] = x[k] ?? '';
+    if (was.stack && chips(el, was.stack, x.stack) === false) [', ', ' • '].forEach(s => map[was.stack.join(s)] = x.stack.join(s));
+    fill(el, map);
+  });
+}
+const exp = x => x.section ? x.section === 'experience' : /experience|competition|volunteer|work|practice/i.test(x.type);
+list($('education'), O.education, d.education, 'institution');
+list($('experience'), O.seminars.filter(exp), d.seminars.filter(exp), 'title');
+list($('seminars'), O.seminars.filter(x => !exp(x)), d.seminars.filter(x => !exp(x)), 'title');
+list($('projects'), O.projects, d.projects, 'title');
+list($('achievements'), O.achievements, d.achievements, 'title');
+[...$('skills').querySelectorAll('h3')].map(h => { let c = h; while (c.parentElement.querySelectorAll('h3').length === 1) c = c.parentElement; return c; })
+  .forEach((card, i) => { if (O.skills[i] && d.skills[i]) chips(card, O.skills[i].items, d.skills[i].items); });
+chips($('home'), O.person.heroStack, d.person.heroStack);
+const map = {}, digits = v => v.replace(/\D/g, '');
+for (const k in O.person) if (typeof O.person[k] === 'string') map[O.person[k]] = d.person[k];
+map[digits(O.person.phone)] = digits(d.person.phone);
+fill(document.body, map);
+document.title = document.title.replace(O.person.name, d.person.name);
+texts(document.body).forEach(n => { const k = n.nodeValue.trim(); if (Object.hasOwn(d.text, k) && d.text[k] !== k) n.nodeValue = n.nodeValue.replace(k, () => d.text[k]); });
+document.querySelectorAll('a[href],img[src]').forEach(el => { const a = el.tagName === 'A' ? 'href' : 'src', k = el.getAttribute(a); if (Object.hasOwn(d.text, k) && d.text[k] !== k) el.setAttribute(a, safe(d.text[k])); });
+})();
+</script>
+
+
+</body></html>
