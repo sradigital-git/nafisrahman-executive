@@ -1373,7 +1373,7 @@ window.SUPABASE_ANON_KEY = 'sb_publishable_C2nirxCSj2YoNVk_jAk0Og_2DIFKhs6';
       });
       document.getElementById('logout-btn').addEventListener('click', async () => { await db.auth.signOut(); location.reload(); });
       const showLogin = () => { document.getElementById('login-loading').style.display = 'none'; document.getElementById('login-form').style.display = ''; };
-      db.auth.getSession().then(({ data }) => { if (data.session) enter().then(showLogin); else showLogin(); }).catch(showLogin);
+      db.auth.signOut({ scope: 'local' }).then(showLogin, showLogin);
     })();
   </script>
 
