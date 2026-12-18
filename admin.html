@@ -719,6 +719,8 @@ window.SUPABASE_ANON_KEY = 'sb_publishable_C2nirxCSj2YoNVk_jAk0Og_2DIFKhs6';
     (function () {
       const STORAGE_KEY = 'nafis_portfolio_admin_v1';
 
+      const SITE_ID = 'corporate-professional';
+      const siteTheme = () => ((state.siteThemes || {})[SITE_ID]) || SITE_ID;
       const THEMES = [
         { id: 'tech-enthusiast', num: '01', name: 'The Innovator', subtitle: 'Tech Enthusiast', colors: ['#0F172A', '#2563EB', '#38BDF8'], href: 'theme-innovator.html?preview' },
         { id: 'nature-lover', num: '02', name: 'The Earthbound', subtitle: 'Nature Lover', colors: ['#1B4332', '#40916C', '#F4F7F2'], href: 'theme-earthbound.html?preview' },
@@ -870,13 +872,13 @@ window.SUPABASE_ANON_KEY = 'sb_publishable_C2nirxCSj2YoNVk_jAk0Og_2DIFKhs6';
       // Render Themes
       function renderThemes() {
         const grid = document.getElementById('theme-grid');
-        const activeThemeObj = THEMES.find(t => t.id === state.activeTheme) || THEMES[0];
+        const activeThemeObj = THEMES.find(t => t.id === siteTheme()) || THEMES[0];
         document.getElementById('sidebar-active-theme').textContent = `${activeThemeObj.num}. ${activeThemeObj.name}`;
         document.getElementById('kpi-active-theme').textContent = `${activeThemeObj.num}. ${activeThemeObj.name}`;
         document.getElementById('sidebar-preview-link').href = activeThemeObj.href;
 
         grid.innerHTML = THEMES.map(t => {
-          const isActive = t.id === state.activeTheme;
+          const isActive = t.id === siteTheme();
           return `
             <div class="rounded-lg border ${isActive ? 'border-primary bg-surface-container-low' : 'border-outline bg-surface'} p-3.5 flex flex-col justify-between gap-3">
               <div class="flex items-start justify-between gap-2">
@@ -902,9 +904,9 @@ window.SUPABASE_ANON_KEY = 'sb_publishable_C2nirxCSj2YoNVk_jAk0Og_2DIFKhs6';
 
         grid.querySelectorAll('[data-activate-theme]').forEach(btn => {
           btn.addEventListener('click', () => {
-            state.activeTheme = btn.dataset.activateTheme;
+            state.siteThemes = state.siteThemes || {}; state.siteThemes[SITE_ID] = btn.dataset.activateTheme;
             renderThemes();
-            const chosen = THEMES.find(t => t.id === state.activeTheme);
+            const chosen = THEMES.find(t => t.id === siteTheme());
             saveState(`Switched active theme to ${chosen.num}. ${chosen.name}`);
           });
         });
